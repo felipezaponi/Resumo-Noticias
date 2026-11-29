@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29T02:13:08.876369+00:00",
+ "atualizado_em": "2026-11-29T17:41:11.887494+00:00",
  "fontes": [
   "g1 · Geral",
   "g1 · Campinas",
@@ -78,53 +78,21 @@
    "resumo": "O concurso 3.091 da Mega-Sena pode pagar um prêmio estimado em R$ 75 milhões nesta quinta-feira, após o sorteio anterior ter acumulado. As dezenas serão sorteadas a partir das 21h, em São Paulo, com transmissão ao vivo realizada pelos canais do portal g1. Os interessados em concorrer à bolada têm até as 20h para registrar seus jogos nas lotéricas credenciadas ou pelas plataformas digitais oficiais da Caixa Econômica Federal. A aposta mínima da modalidade custa R$ 6 e permite a escolha de seis números no volante.",
    "imagem": "https://s2-g1.glbimg.com/qy4fKjxagQL_B-wFUYEdO2hUGeg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/j/P/SWmVpCSYe2ZiGlHFWwmQ/mega.jpeg",
    "data": "2026-11-26T03:00:00+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/11/22/mega-sena-3089-confira-os-numeros-sorteados.ghtml",
-   "titulo": "Mega-Sena 3089 acumula e prêmio vai a R$ 65 milhões; confira os números sorteados",
-   "resumo": "O concurso 3.089 da Mega-Sena, realizado em São Paulo, acumulou após nenhuma aposta acertar as seis dezenas sorteadas (17 - 18 - 27 - 36 - 58 - 59). Com isso, a estimativa do prêmio principal para o próximo sorteio, que acontece na terça-feira, subiu para R$ 65 milhões. Na faixa de cinco acertos, 26 apostadores foram contemplados com R$ 51.466,57 cada, enquanto a quadra registrou 2.971 ganhadores que receberão R$ 643,42. As apostas mínimas custam R$ 6 e podem ser feitas em lotéricas ou pela internet.",
-   "imagem": "https://s2-g1.glbimg.com/iZhcWFwxbQkGi-rFNCwkCL6HrcU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/Z/WyyfKZSXiUMGvXMR4GBg/captura-de-tela-2026-11-22-110233.png",
-   "data": "2026-11-22T14:05:01+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/22/ovelhas-entre-paineis-solares-entenda-a-tendencia-que-une-geracao-de-energia-e-criacao-de-animais.ghtml",
-   "titulo": "Ovelhas entre painéis solares? Entenda a tendência que une geração de energia e criação de animais",
-   "resumo": "A combinação entre criação de animais e usinas de energia solar, conhecida como estratégia agrivoltaica, tem crescido globalmente. Nos Estados Unidos, cerca de 10% das fazendas solares já contam com rebanhos de ovelhas pastando sob as estruturas. A prática gera benefícios mútuos: além de os animais aproveitarem a sombra e abrigo contra intempéries, a presença da vegetação e o processo de transpiração das plantas resfriam o solo e os próprios painéis solares, o que aumenta a eficiência na geração elétrica.",
-   "imagem": "https://s2-g1.glbimg.com/jc9N2urk6CGMt-0pwtVJmRhR9rA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/j/0AQ7HPQcSij6QWT83cxg/dw-painel-solar-ovelhas-1-.png",
-   "data": "2026-11-22T07:00:01+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/11/22/nova-especie-de-perereca-e-descoberta-em-minas-gerais-apos-cientista-ouvir-canto-incomum.ghtml",
-   "titulo": "Nova espécie de perereca é descoberta em Minas Gerais após cientista ouvir canto incomum",
-   "resumo": "Uma nova espécie de perereca, batizada de Ololygon cataguas, foi descrita na Zona da Mata mineira após mais de dez anos de estudos. A descoberta começou quando o biólogo Clodoaldo Lopes notou um canto incomum em um riacho preservado de Cataguases. Os anfíbios têm tamanho diminuto, com fêmeas medindo até 33,8 milímetros e machos até 24,7 milímetros. A confirmação da nova espécie ocorreu por meio da análise morfológica, como a presença de uma mancha em formato de “W” entre os olhos, combinada com exames de DNA.",
-   "imagem": "https://s2-g1.glbimg.com/-Ox_y49CwNDyVJdHEsBfSEZGWiw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/m/uelD0zThyCAGYTIzmM0g/captura-de-tela-2026-11-16-105259.png",
-   "data": "2026-11-22T07:00:00+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/22/a-falha-critica-descoberta-na-linguagem-de-programacao-usada-por-90-das-grandes-empresas-do-mundo.ghtml",
-   "titulo": "A falha crítica descoberta na linguagem de programação usada por 90% das grandes empresas do mundo",
-   "resumo": "A startup de cibersegurança Calif utilizou ferramentas de inteligência artificial para identificar uma vulnerabilidade crítica nas funções de memória do Java, uma das linguagens de programação mais populares do mundo. Utilizada amplamente por corporações como Apple e Amazon, além de bancos e instituições governamentais, a tecnologia gerencia tarefas vitais de infraestrutura. A revelação ocorre em meio a alertas sobre a estabilidade de sistemas globais após falhas e manutenções em grandes empresas.",
-   "imagem": "https://s2-g1.glbimg.com/JNsP1ukfk2kSyj-_z56k2F2ljQ4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/M/INRa9jRRWJGwhAvJ4z0w/videoframe-1208605.png",
-   "data": "2026-11-22T06:00:00+00:00"
   }
  ],
  "bloqueados": [
-  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
-  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
   "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
+  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
   "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
-  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
+  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
+  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
+  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
+  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
   "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
   "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
-  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
   "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
   "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
-  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml"
+  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
+  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml"
  ]
 }
