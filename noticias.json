@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T18:03:02.795320+00:00",
+ "atualizado_em": "2026-12-05T02:59:12.680778+00:00",
  "fontes": [
   "g1 · Geral",
   "g1 · Campinas",
@@ -15,6 +15,230 @@
   "r/PathOfExile2"
  ],
  "itens": [
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/04/incendio-dentro-de-tunel-deixa-22-mortos-na-china.ghtml",
+   "titulo": "Incêndio dentro de túnel deixa 22 mortos na China",
+   "resumo": "Um caminhão pegou fogo dentro de um túnel na província de Fujian, no sudeste da China, resultando na morte de 22 pessoas nesta sexta-feira. De acordo com a imprensa estatal chinesa, 26 indivíduos ficaram presos no local devido às chamas, muitos deles em veículos que trafegavam logo atrás do caminhão. Equipes de socorro conseguiram resgatar quatro pessoas com vida, que foram encaminhadas para atendimento hospitalar. As causas que provocaram o início do incêndio ainda não foram divulgadas pelas autoridades locais.",
+   "imagem": null,
+   "data": "2026-12-05T02:18:18+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/04/cupula-do-mercosul-termina-sem-acordo-sobre-impasse-comercial-e-lula-faz-defesa-firme-sobre-uniao-do-bloco.ghtml",
+   "titulo": "Cúpula do Mercosul termina sem acordo sobre impasse comercial, e Lula faz defesa firme sobre união do bloco",
+   "resumo": "A cúpula do Mercosul encerrou seus trabalhos nesta sexta-feira sem alcançar uma solução para o impasse comercial sobre negociações individuais conduzidas por países membros. No encontro, a presidência temporária foi transferida do Paraguai para a Argentina, marcando também o distanciamento entre o presidente Lula e Javier Milei. Em seu discurso, Lula criticou duramente os acordos paralelos negociados fora do bloco e declarou que, por reciprocidade, o Brasil também passará a buscar negociações com outros parceiros internacionais.",
+   "imagem": "https://s2-g1.glbimg.com/NFKOdfAhv7W4nYriq-_feMPqPY8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/n/EqayeeSrmZoapkF22Rfg/globo-canal-4-20261204-2000-frame-133552.jpeg",
+   "data": "2026-12-05T02:13:17+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/04/prefeitura-de-manaus-abre-inscricoes-para-treinamento-gratuito-de-vendas-e-planejamento-financeiro.ghtml",
+   "titulo": "Prefeitura de Manaus abre inscrições para treinamento gratuito de vendas e planejamento financeiro",
+   "resumo": "A Prefeitura de Manaus disponibilizou 60 vagas para o treinamento presencial e gratuito intitulado “Venda Mais, Lucre Melhor: Gestão e Planejamento Financeiro”. A capacitação ocorrerá no dia 9 de dezembro, no Shopping Phelippe Daou, localizado na Zona Norte da capital amazonense. A iniciativa tem como público-alvo microempreendedores individuais, autônomos e comerciantes que buscam otimizar suas vendas e lucros nas festas de fim de ano. Os interessados devem realizar a inscrição por meio de formulário no site oficial do município.",
+   "imagem": "https://s2-g1.glbimg.com/VXserF4PPQulv1nxZcPj85rNdmg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/w/OfARACRU2eMvN2k1JUCg/sala-semtepi.jpeg",
+   "data": "2026-12-05T02:10:32+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/04/potassio-do-brasil-ainda-busca-financiamento-e-preve-concluir-estudos-para-projeto-em-autazes-em-2027.ghtml",
+   "titulo": "Potássio do Brasil ainda busca financiamento e prevê concluir estudos para projeto em Autazes em 2027",
+   "resumo": "A empresa Potássio do Brasil anunciou que pretende concluir até o final do primeiro trimestre de 2027 os estudos de engenharia voltados ao projeto de extração de potássio em Autazes, no Amazonas. A informação foi confirmada pelo presidente da companhia, Sérgio Leite. Segundo a organização, a finalização desses levantamentos técnicos e orçamentários é indispensável para avançar nas negociações de financiamento com bancos e investidores, etapas necessárias antes do efetivo início das obras de implantação da mina.",
+   "imagem": "https://s2-g1.glbimg.com/8wquEDyXilPTGv48n4xhYP-E7g8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/2/k/oJ9w74TGyGlBzVtnqAWw/aerea-do-municipio-de-autazes-potassio-do-brasil.jpg",
+   "data": "2026-12-05T02:06:57+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/04/aliados-da-ucrania-pretendem-transformar-necessidade-da-russia-de-importar-combustivel-em-instrumento-de-pressao.ghtml",
+   "titulo": "Aliados da Ucrânia pretendem transformar necessidade da Rússia de importar combustível em instrumento de pressão",
+   "resumo": "Representantes de mais de 40 nações reuniram-se em Paris para articular novas sanções econômicas contra a Rússia, focando em sua recente necessidade de importar combustíveis. Ataques da Ucrânia contra refinarias reduziram em 25% a produção russa de gasolina em novembro, gerando escassez e filas em postos locais. Como Moscou passou a comprar combustível de países como Índia, Turquia e Marrocos, aliados ocidentais pretendem utilizar essa vulnerabilidade logística e de abastecimento como meio de pressão diplomática para tentar pôr fim à guerra.",
+   "imagem": "https://s2-g1.glbimg.com/vPQYoT1VFUq1AcrpElW_j9aeo1I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/5/20B1rPSiahxijurlwhrQ/globo-canal-4-20261204-2000-frame-139612.jpeg",
+   "data": "2026-12-05T02:00:02+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/04/lula-alckmin-janones-prerrogativas.ghtml",
+   "titulo": "Lula, Alckmin e Janones participam de jantar do grupo Prerrogativas em São Paulo",
+   "resumo": "O presidente Luiz Inácio Lula da Silva participou de um jantar promovido pelo grupo Prerrogativas em São Paulo nesta sexta-feira, acompanhado da primeira-dama Janja, do vice-presidente Geraldo Alckmin e de diversos parlamentares. Lula compareceu após viagem oficial ao Uruguai para a cúpula do Mercosul e não discursou nem conversou com a imprensa. O evento homenageou o deputado federal André Janones e contou com a presença de ministros, parlamentares e autoridades do Judiciário, em clima de confraternização política.",
+   "imagem": "https://s2-g1.glbimg.com/r9tsERYDSrI7nw8BeEnjPyVOGv0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/k/dYamKmROi71MEn4Cw1Xg/montagem-horizontal-1280x720px-4-.jpg",
+   "data": "2026-12-05T01:58:54+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/04/eleitores-de-7-cidades-vao-voltar-as-urnas-para-eleger-novos-prefeitos-no-domingo-6.ghtml",
+   "titulo": "Eleitores de 7 cidades vão voltar às urnas para eleger novos prefeitos no domingo (6)",
+   "resumo": "Eleitores de sete municípios brasileiros voltam às urnas no próximo domingo para eleições suplementares que definirão prefeitos e vices com mandatos até o final de 2028. As votações ocorrem em cidades de Minas Gerais, São Paulo, Maranhão e Rio Grande do Norte. A realização do novo pleito foi determinada pela Justiça Eleitoral após a anulação dos resultados de 2024 e a cassação de chapas anteriores por irregularidades como compra de votos e abuso de poder político ou econômico. Os eleitos tomarão posse logo após a diplomação.",
+   "imagem": "https://s2-g1.glbimg.com/9ekSPPdOBbaLxspVC_4kbB4p3l4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/L/5eDOW7RWyFp0BejRPTfw/globo-canal-4-20261204-2000-frame-123982.jpeg",
+   "data": "2026-12-05T01:52:58+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/04/espetaculo-de-drones-ilumina-ceu-sobre-o-teatro-amazonas-em-manaus-video.ghtml",
+   "titulo": "Espetáculo de drones ilumina céu sobre o Teatro Amazonas, em Manaus; VÍDEO",
+   "resumo": "Um espetáculo com dezenas de drones iluminou o céu no entorno do Teatro Amazonas, em Manaus, na noite desta sexta-feira. A exibição sincronizada misturou celebrações natalinas com elementos da cultura amazônica, projetando formas luminosas no céu como onça, boto e os tradicionais bois de Parintins, que depois deram lugar à figura do Papai Noel. O evento atraiu moradores e turistas ao Largo de São Sebastião e terá novas edições no Parque Gigantes da Floresta e na praia da Ponta Negra ao longo do fim de semana.",
+   "imagem": "https://s2-g1.glbimg.com/6HU3OMbEVayVNmvjvMSR4PFL3f8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/G/GJH8JDQBu5vAnCCcpXvg/captura-de-tela-2026-12-04-214546.png",
+   "data": "2026-12-05T01:50:58+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/04/quatro-ministros-do-supremo-validam-lei-que-pode-reduzir-penas-de-condenados-por-atos-golpistas-incluindo-a-de-jair-bolsonaro.ghtml",
+   "titulo": "Quatro ministros do Supremo validam lei que pode reduzir penas de condenados por atos golpistas, incluindo a de Jair Bolsonaro",
+   "resumo": "O Supremo Tribunal Federal iniciou o julgamento em plenário virtual sobre a constitucionalidade da Lei da Dosimetria, aprovada pelo Congresso. Quatro ministros, incluindo o relator Alexandre de Moraes, votaram pela validade integral da norma. A lei em questão prevê a redução de penas para crimes contra o Estado Democrático de Direito cometidos em multidão, além de vedar a soma de penas para determinados crimes cometidos sob as mesmas circunstâncias, o que pode beneficiar réus dos atos golpistas, inclusive o ex-presidente Jair Bolsonaro.",
+   "imagem": "https://s2-g1.glbimg.com/q4zy7mI6TVhhQ2V-8wQbrn7yBMo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/Y/YMlXrNSIqG8kPTJVtEqQ/globo-canal-4-20261204-2000-frame-113453.jpeg",
+   "data": "2026-12-05T01:43:45+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/pa/para/noticia/2026/12/04/mancha-verde-no-xingu-mpf-pede-na-justica-agua-limpa-e-comida-para-indigenas-e-ribeirinhos.ghtml",
+   "titulo": "Mancha verde no Xingu: MPF pede na Justiça água limpa e comida para indígenas e ribeirinhos",
+   "resumo": "O Ministério Público Federal acionou a Justiça Federal para exigir o fornecimento emergencial de água potável, alimentos e informações a comunidades ribeirinhas e indígenas na região da Volta Grande do Xingu, no Pará. Uma mancha verde de 30 quilômetros, provocada pela proliferação de cianobactérias tóxicas, tornou as águas dos rios Bacajá e Xingu impróprias para consumo humano e pesca. A ação mira a União, Funai, Ibama, o governo paraense, o município de Anapu e a concessionária Norte Energia.",
+   "imagem": "https://s2-g1.glbimg.com/M_LSRC1RTSTiouzfj0e0iRjsLZQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/w/EUVrA8SV2a2EgFwhVrbw/encontro-pariaxa-bacaja-27-outubro-2026-credito-josiel-juruna-mati-vgx.jpg",
+   "data": "2026-12-05T01:40:49+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/04/sandy-e-junior-anunciam-seis-novas-datas-de-shows-em-sp-em-2027.ghtml",
+   "titulo": "Sandy e Junior anunciam seis novas datas de shows em SP em 2027 após ingressos esgotarem",
+   "resumo": "Após o rápido esgotamento dos ingressos para os shows da turnê \"Nada É Por Acaso\" em 2027, Sandy e Junior anunciaram seis novas apresentações na cidade de São Paulo. Duas datas extras ocorrerão no Nubank Parque e outras quatro no Estádio MorumBIS, entre julho e outubro. A venda geral dos novos ingressos terá início no dia 9 de dezembro pela plataforma Ticketmaster. Segundo a dupla, os espetáculos contarão com banda, balé e estrutura com palco italiano, reunindo sucessos marcantes da carreira.",
+   "imagem": "https://s2-g1.glbimg.com/OqYoV3glGv-MXMXd0wm8boB9aIA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/b/wihDq6QsifTAMabl3H0Q/sandy-jr.png",
+   "data": "2026-12-04T22:58:29+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/04/comunicado-conjunto-do-mercosul-deixa-de-fora-divergencia-entre-lula-e-milei-sobre-negociacoes-fora-do-bloco.ghtml",
+   "titulo": "Comunicado conjunto do Mercosul não inclui divergência entre Lula e Milei sobre negociações fora do bloco",
+   "resumo": "A cúpula do Mercosul foi encerrada sem consenso sobre a permissão para que países-membros negociem acordos comerciais bilaterais de forma independente. A questão expôs divergências entre o presidente Lula, que ao lado do Paraguai defende negociações conjuntas para fortalecer o bloco, e Javier Milei, apoiado pelo Uruguai, que busca flexibilidade comercial. Apesar de ter sido o tema central dos discursos, a disputa ficou fora do comunicado conjunto final, que priorizou compromissos democráticos e cooperações gerais.",
+   "imagem": "https://s2-g1.glbimg.com/n8xVE5_mtocQ-yNPM0CO1gOpHzs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/B/sbSfHPRvqBMcbVBeBH3w/captura-de-tela-2026-12-04-114427.png",
+   "data": "2026-12-04T22:18:27+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/04/homem-suspeito-de-arrastar-influenciadora-por-100-metros-com-carro-e-preso-em-campinas.ghtml",
+   "titulo": "Homem suspeito de arrastar influenciadora por 100 metros com carro é preso em Campinas",
+   "resumo": "A Polícia Civil prendeu em Campinas (SP) um homem de 32 anos foragido da Justiça de Alagoas, suspeito de cometer diversas agressões contra sua ex-companheira, a influenciadora Bárbara Souza. Entre os episódios investigados, a vítima relatou ter sido arrastada por um veículo por cerca de 100 metros em outubro. O suspeito teve a prisão preventiva decretada após ter sido liberado inicialmente e vinha trocando de hospedagem frequentemente para despistar a polícia antes de ser localizado e detido.",
+   "imagem": "https://s2-g1.glbimg.com/snxSZGm1_bxcVUYSxsTbFuidPhw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/w/CcZ1IKTxawnJ1dUfJAhQ/preso-arrasta-influenciadora.png",
+   "data": "2026-12-04T21:25:37+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/04/descobrir-quem-nao-segue-de-volta-instagram.ghtml",
+   "titulo": "IA da Meta pode dedurar quem não te segue de volta no Instagram; veja como fazer",
+   "resumo": "O Muse, novo assistente de inteligência artificial da Meta lançado no Brasil, permite identificar rapidamente quais contas não seguem o usuário de volta no Instagram. Antes dependente de checagens manuais ou aplicativos de terceiros, a função agora requer apenas o envio de um comando direto no aplicativo do Muse, disponível para Android e iPhone. A ferramenta cruza as listas de seguidores e seguidos para apontar as ausências. O recurso exige conexão prévia com a conta da Meta para operar nas redes sociais da empresa.",
+   "imagem": "https://s2-g1.glbimg.com/9NOf7RF8-zrm3vVCh1G_7cofKOQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/j/vMqepCTcGsEzGYJSorOA/og-image.jpg",
+   "data": "2026-12-04T20:03:13+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/04/descobrir-quem-nao-segue-de-volta-instagram.ghtml",
+   "titulo": "IA da Meta pode dedurar quem não te segue de volta no Instagram; veja como fazer",
+   "resumo": "O Muse, assistente de inteligência artificial da Meta recém-lançado no Brasil, conta com um recurso capaz de identificar e listar contas que não seguem o usuário de volta no Instagram. A funcionalidade dispensa aplicativos de terceiros e é acionada por comando de texto simples no aplicativo do assistente, bastando conectar as credenciais da Meta. Disponível para Android e iOS em português, a ferramenta compara as listas de conexões do perfil, embora possa apresentar instabilidades momentâneas por limite de consultas.",
+   "imagem": "https://s2-g1.glbimg.com/9NOf7RF8-zrm3vVCh1G_7cofKOQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/j/vMqepCTcGsEzGYJSorOA/og-image.jpg",
+   "data": "2026-12-04T20:03:13+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml",
+   "titulo": "Após fala de Lula, Milei assume presidência do Mercosul defendendo negociar acordos fora do bloco",
+   "resumo": "Ao assumir a presidência rotativa do Mercosul em Montevidéu, o presidente argentino Javier Milei defendeu autonomia para que os países do bloco possam negociar acordos comerciais fora do grupo. O posicionamento contrasta frontalmente com a declaração do presidente Lula, que momentos antes havia criticado negociações individuais sem alinhamento prévio. Milei pregou maior liberdade comercial e a efetivação de uma zona de livre comércio, sustentando que nações prontas para abrir mercados devem avançar mesmo sem os parceiros.",
+   "imagem": "https://s2-g1.glbimg.com/n8xVE5_mtocQ-yNPM0CO1gOpHzs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/B/sbSfHPRvqBMcbVBeBH3w/captura-de-tela-2026-12-04-114427.png",
+   "data": "2026-12-04T19:11:53+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/lula-carne-mercosul.ghtml",
+   "titulo": "Lula acusa Europa de difamar carne do Mercosul para mascarar baixa competitividade",
+   "resumo": "Durante a cúpula do Mercosul em Montevidéu, o presidente Lula afirmou que a Europa difama a carne do bloco para mascarar a baixa competitividade de sua própria agricultura. Lula criticou as barreiras comerciais impostas pela União Europeia sobre produtos como carnes, mel, açúcar e aço, afirmando que tais medidas enfraquecem as negociações bilaterais. Ele destacou negativamente a Lei Antidesmatamento e o Mecanismo de Ajuste de Carbono europeus, apontando que exigências e custos adicionais afetam injustamente os exportadores sul-americanos que cumprem as exigências vigentes no mercado internacional.",
+   "imagem": "https://s2-g1.glbimg.com/go9GoEa9MKJRliYoTD5e48-3vCE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/b/3GAgGLTHuRObj9zxiutg/design-sem-nome-2026-12-03t073808.907.jpg",
+   "data": "2026-12-04T18:57:38+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-77-bilhoes-em-novembro-alta-de-33percent.ghtml",
+   "titulo": "Balança comercial tem superávit de US$ 7,7 bilhões em novembro, alta de 33%",
+   "resumo": "A balança comercial do Brasil registrou um superávit expressivo de US$ 7,66 bilhões em novembro de 2026, representando um crescimento de 33% em comparação ao mesmo período do ano anterior. O resultado foi impulsionado pelo avanço de 24,4% nas exportações, totalizando US$ 35,04 bilhões, enquanto as importações subiram 22,2%, chegando a US$ 27,37 bilhões. O destaque positivo ficou por conta da indústria extrativa, cujas vendas ao exterior saltaram 55,9%, além de avanços consistentes na agropecuária e na indústria de transformação, elevando a corrente de comércio total para US$ 62,41 bilhões.",
+   "imagem": "https://s2-g1.glbimg.com/eNoSmb1JNqGDoc-8Y2bDwNU81ps=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/I/dQfgCUR02GXdqCigc8uQ/foto-abastecimento-porto.jpg",
+   "data": "2026-12-04T18:26:09+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/04/presidente-forum-economico-mundial.ghtml",
+   "titulo": "Christine Lagarde é eleita presidente do Fórum Econômico Mundial após saída de Klaus Schwab",
+   "resumo": "Christine Lagarde, presidente do Banco Central Europeu, foi eleita para assumir o comando do Fórum Econômico Mundial após a renúncia do fundador Klaus Schwab. A expectativa é que Lagarde inicie sua gestão na segunda metade de março de 2027, dependendo da aprovação do Comitê de Ética da autoridade monetária europeia. Até a transição ser concluída, Larry Fink e André Hoffmann continuarão atuando como copresidentes. O Fórum Econômico Mundial é a organização responsável pelo encontro anual em Davos, que reúne governantes, empresários e especialistas internacionais para discutir a economia.",
+   "imagem": "https://s2-g1.glbimg.com/LFJq3oADR6pQHNP4WlwELuZXY7Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/C/mHvnpdTz2OAFgf89S8vg/2026-07-23t161059z-1628526678-rc2qjma3ti4v-rtrmadp-3-ecb-policy-banknote.jpg",
+   "data": "2026-12-04T17:37:36+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml",
+   "titulo": "Cúpula do Mercosul é marcada por discurso duro de Lula e 'foto de família' sem interação",
+   "resumo": "A Cúpula de Chefes de Estado do Mercosul, realizada em Montevidéu, refletiu um clima de tensão política e divergências entre Brasil e Argentina. Em discurso contundente, o presidente Lula advertiu contra negociações paralelas individuais e rechaçou tentativas de burlar regras internas do bloco sul-americano. O atrito entre as lideranças ficou evidente durante a solenidade, que marcou a transferência da presidência para os argentinos: Lula e Javier Milei evitaram interagir na tradicional foto oficial, com mudanças no protocolo de chegada feitas para evitar um encontro direto entre ambos.",
+   "imagem": "https://s2-g1.glbimg.com/VsOZ_z8Jmmkb-xfR3atAY2erUHI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/V/uPrfYfSgWYfIBT4KJ5bw/captura-de-tela-2026-12-04-110059.png",
+   "data": "2026-12-04T17:33:26+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/04/trump-defende-jensen-huang-um-dia-apos-ceo-da-nvidia-ser-interrogado-no-congresso-americano.ghtml",
+   "titulo": "Trump defende Jensen Huang um dia após CEO da Nvidia ser interrogado no Congresso americano",
+   "resumo": "O presidente dos Estados Unidos, Donald Trump, saiu em defesa de Jensen Huang, CEO da Nvidia, após o executivo ser interrogado no Congresso americano. Senadores questionaram Huang sobre um caso extraconjugal com uma mulher chinesa e suspeitas sobre o fornecimento de chips avançados à China, tratando o assunto como potencial risco à segurança nacional. Trump declarou que não viu irregularidades criminais na audiência e externou preocupação quanto ao futuro da fabricante de semicondutores caso o executivo seja afastado.",
+   "imagem": "https://s2-g1.glbimg.com/forRN9rlDUcHB84ldaIR1uG_j_k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/v/uqe9eHQWqGuB30Id6gmg/2026-09-29t201800z-1438856549-rc28tna5x2sz-rtrmadp-3-usa-trump.jpg",
+   "data": "2026-12-04T16:04:21+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/04/australia-supermercado-ataque-hacker.ghtml",
+   "titulo": "Supermercado australiano diz que dados de até 14 milhões de clientes podem ter sido expostos em ataque hacker",
+   "resumo": "A rede australiana de supermercados Woolworths revelou que uma base com até 14 milhões de dados de clientes foi acessada indevidamente em um ataque hacker. As informações violadas incluem nomes, datas de nascimento, e-mails, telefones e números do programa de fidelidade Everyday Rewards. Dados bancários e senhas não foram comprometidos, e clientes da Nova Zelândia não foram afetados. Como medida preventiva, a empresa suspendeu temporariamente o app e o site do programa de fidelidade enquanto conduz investigações.",
+   "imagem": "https://s2-g1.glbimg.com/6Fzf0I2-uZFWNi1qWFzeqr9foGU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/A/ONP9buQVqQnBgAeXj2xw/afp-20160825-fl557-v1-mockup-australiaretailearningswoolworths.jpg",
+   "data": "2026-12-04T12:17:06+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/04/bitcoin-atinge-minima-em-dois-anos-em-meio-a-temores-sobre-criptografia-por-ia.ghtml",
+   "titulo": "Bitcoin atinge mínima em dois anos em meio a temores sobre criptografia por IA",
+   "resumo": "O Bitcoin registrou queda superior a 14% e atingiu a menor cotação em dois anos, sendo negociado em torno de US$ 50.700. O recuo foi desencadeado por alertas de grandes companhias de tecnologia, como OpenAI, Microsoft e Google, sobre os riscos que o avanço da inteligência artificial representa para os atuais modelos de segurança digital. O mercado teme que ferramentas potencializadas por IA consigam quebrar sistemas de criptografia que protegem transações financeiras e carteiras virtuais de criptomoedas.",
+   "imagem": "https://s2-g1.glbimg.com/JCf9bsWNeZ-vQSj5ZOxRa5ppz0g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/M/gd7umNQa63R19PVgmorA/2026-02-07t090548z-627419622-rc22pgamqkxp-rtrmadp-3-fintech-crypto-bitcoin-outlook.jpg",
+   "data": "2026-12-04T10:54:40+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/educacao/noticia/2026/12/04/ia-ajuda-a-provar-hipotese-de-riemann.ghtml",
+   "titulo": "IA ajuda a provar hipótese matemática de 167 anos e reacende debate sobre o papel humano nos avanços intelectuais",
+   "resumo": "Com o auxílio da inteligência artificial Claude, o matemático Levent Alpöge anunciou uma demonstração para a Hipótese de Riemann, desafio matemático em aberto há mais de 160 anos. A comprovação gerou cerca de 17 milhões de linhas de código escritas em Lean, linguagem desenvolvida pelo cientista brasileiro Leonardo de Moura, permitindo a checagem automática por computadores. A comunidade ligada à ferramenta confirmou a confiança na solução, marcando um avanço expressivo no papel da IA na matemática.",
+   "imagem": "https://s2-g1.glbimg.com/ZhLroVMDeX1cC3QwiIdGVxtjnX0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/E/gAqlu3RFCaN1M7vyGSHQ/a-hipotese-de-riemann-em-destaque.png",
+   "data": "2026-12-04T07:00:00+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/inovacao/noticia/2026/12/04/de-conflitos-de-interesse-a-resistencia-da-china-o-que-pode-barrar-a-fusao-entre-tesla-e-spacex.ghtml",
+   "titulo": "De conflitos de interesse à resistência da China: o que pode barrar a fusão entre Tesla e SpaceX",
+   "resumo": "Uma potencial fusão entre a Tesla e a SpaceX começou a movimentar Wall Street, com a possibilidade de o negócio ser concluído em breve. Caso se concretize, a união formará um gigante de tecnologia avaliado em cerca de US$ 3,4 trilhões, equiparando-se a empresas líderes como Apple e Microsoft. Especialistas apontam que a integração pode unir áreas como inteligência artificial, robótica e comunicação via satélite, embora também envolva desafios operacionais e riscos de dispersão estratégica.",
+   "imagem": "https://s2-g1.glbimg.com/e8ALRBoXDLJZlgYFmfSIWlfTI2g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/2/YrqHg6RB6vzwrDEksQqw/fotojet-9-.jpg",
+   "data": "2026-12-04T06:00:00+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/04/o-escandalo-da-nvidia-e-a-guerra-tecnologica-entre-estados-unidos-e-china-o-assunto-1859.ghtml",
+   "titulo": "O escândalo da Nvidia e a guerra tecnológica entre Estados Unidos e China - O Assunto #1859",
+   "resumo": "O presidente da Nvidia, Jensen Huang, foi ouvido no Senado dos Estados Unidos em meio a um escândalo que engloba suspeitas de espionagem e a rivalidade tecnológica com a China. O caso trata de uma relação com uma empresária chinesa, gerando preocupações de segurança nacional pelo fato de a empresa produzir chips vitais para a inteligência artificial. O episódio analisa os impactos dessa disputa geopolítica pelo controle tecnológico e como a tensão entre as duas potências pode afetar outros países.",
+   "imagem": "https://s2-g1.glbimg.com/eST-fjbfVOtRL7983dWF5hu94jc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/t/xdZBW3RWeDC1x52jcijA/2026-11-24t130310z-1-lynxnpeman147-rtroptp-4-nvidia-ceo-taiwan.jpg",
+   "data": "2026-12-04T03:30:00+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/03/justica-discord-lives.ghtml",
+   "titulo": "Justiça autoriza Discord a retomar lives para maiores de 18 anos",
+   "resumo": "A Justiça Federal autorizou o Discord a retomar as transmissões ao vivo no Brasil exclusivamente para maiores de 18 anos, após quatro meses de suspensão determinada pela ANPD. A restrição havia sido imposta depois da exibição da morte de uma adolescente na plataforma. Para reativar o serviço, o aplicativo terá de implementar sistemas rigorosos de verificação etária, sob pena de multas severas caso novas infrações contra crianças e adolescentes sejam registradas em suas transmissões ao vivo.",
+   "imagem": "https://s2-g1.glbimg.com/G9FqRhGEi6XbpjI7aPBEXs4fnMY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/8/buPHArRkWwcvnTMZussQ/discord-1200.jpg",
+   "data": "2026-12-04T00:22:06+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/pr/parana/noticia/2026/12/03/seed-processo-anpd-reconhecimento-facial-frequencia-escolar.ghtml",
+   "titulo": "Secretaria de Educação do Paraná é alvo de processo administrativo da ANPD por uso de reconhecimento facial dos estudantes para registrar frequência",
+   "resumo": "A Agência Nacional de Proteção de Dados (ANPD) instaurou um Processo Administrativo Sancionador contra a Secretaria de Estado da Educação do Paraná (Seed) para investigar possíveis violações à LGPD no uso de reconhecimento facial para controle de frequência escolar. O governo estadual tem até 15 de dezembro para apresentar defesa. Em resposta, a Seed afirmou que os dados biométricos do projeto-piloto eram criptografados, que as imagens não ficavam salvas e que o serviço foi descontinuado em junho deste ano.",
+   "imagem": "https://s2-g1.glbimg.com/k1r97kYgoSH-PPAkMYZHKCWIqh8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/R/vwtVj6Rfm3Buhm1Ehpiw/reconhecimento-facial-escolas-parana.jpg",
+   "data": "2026-12-03T23:42:39+00:00"
+  },
   {
    "fonte": "g1 · Geral",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/noticia/2026/12/03/mulher-morre-na-zona-oeste-do-rio.ghtml",
@@ -81,22 +305,22 @@
   }
  ],
  "bloqueados": [
-  "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
-  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
-  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
-  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
-  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
-  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
   "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
+  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
+  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
+  "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
+  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
   "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
   "https://g1.globo.com/fantastico/noticia/2026/11/29/tecnica-enfermagem-agride-idoso-alzheimer.ghtml",
   "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
   "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml"
+  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml"
  ]
 }
