@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T22:55:02.342290+00:00",
+ "atualizado_em": "2026-12-08T21:25:58.465699+00:00",
  "fontes": [
   "g1 · Geral",
   "g1 · Campinas",
@@ -15,6 +15,230 @@
   "r/PathOfExile2"
  ],
  "itens": [
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/08/camara-maioridade-penal-ccj-roubo-trafico.ghtml",
+   "titulo": "Comissão da Câmara aprova PEC que reduz maioridade penal; roubo e tráfico lideram internações de adolescentes no Brasil",
+   "resumo": "A Comissão de Constituição e Justiça da Câmara dos Deputados aprovou o texto-base da PEC 32/2015, que propõe reduzir a maioridade penal para 16 anos em casos de crimes em geral, seguindo parecer do deputado Mendonça Filho. O texto ainda passará por votação de destaques antes de ir ao Plenário. Durante o debate, dados do Sinase revelaram que roubo e tráfico de drogas representaram 57% das internações socioeducativas no país, correspondendo a mais da metade dos adolescentes apreendidos.",
+   "imagem": "https://s2-g1.glbimg.com/0gb-8KZK_3lU8RPYWSQR8RvhBwY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/v/R/RFBd0bRTi2SaxtIHG09A/degase2.jpg",
+   "data": "2026-12-08T20:59:36+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml",
+   "titulo": "Novo pacote fiscal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram IR, diz CNA",
+   "resumo": "O novo pacote fiscal do governo federal deve atingir cerca de 537 mil produtores rurais, número que representa 55% dos contribuintes do setor que declaram Imposto de Renda no Brasil, segundo estimativa da Confederação da Agricultura e Pecuária do Brasil (CNA). A proposta prevê tributar rendimentos que superem R$ 600 mil anuais, impactando principalmente quem utiliza a dedução simplificada de 20% da receita bruta ou realiza o abatimento de prejuízos de anos anteriores.",
+   "imagem": "https://s2-g1.glbimg.com/YMu2PAl6C2olY4GrqqQXtUiXqNQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/L/NbA0OaQdaVGOgeap3HfQ/armazenagem.png",
+   "data": "2026-12-08T20:55:42+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml",
+   "titulo": "Novo pacote fiscal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram IR, diz CNA",
+   "resumo": "Segundo a Confederação da Agricultura e Pecuária do Brasil (CNA), o novo pacote fiscal apresentado pelo governo federal deve atingir cerca de 537 mil produtores rurais, o que representa 55% dos que declaram Imposto de Renda no país. A medida visa tributar rendimentos anuais acima de R$ 600 mil e afeta quem usa a dedução simplificada ou abate prejuízos anteriores. A proposta integra um plano de ajuste para equilibrar as contas públicas com corte de despesas e elevação de receitas.",
+   "imagem": "https://s2-g1.glbimg.com/YMu2PAl6C2olY4GrqqQXtUiXqNQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/L/NbA0OaQdaVGOgeap3HfQ/armazenagem.png",
+   "data": "2026-12-08T20:55:42+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/08/e-fake-que-mudancas-nas-regras-previdenciarias-para-2027-tenham-a-ver-com-reeleicao-de-lula.ghtml",
+   "titulo": "É #FAKE que mudanças nas regras previdenciárias para 2027 tenham a ver com reeleição de Lula",
+   "resumo": "É falso que as alterações na idade mínima de aposentadoria previstas para os próximos anos tenham sido criadas pelo atual governo federal. Publicações nas redes sociais distorceram uma reportagem televisiva ao sugerir que novas regras foram impostas recentemente. O Ministério da Previdência Social esclareceu que as mudanças decorrem da aplicação automática das regras de transição estabelecidas pela reforma da Previdência aprovada pelo Congresso Nacional em novembro de 2019.",
+   "imagem": "https://s2-g1.glbimg.com/PK_Scx3vkUm8WOZXUVww6vAGT5E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/0/5aqGxpRCCLFIOvpLv9gQ/abre-materia-fof-79-.png",
+   "data": "2026-12-08T19:59:47+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/08/inss-divulga-calendario-de-pagamentos-de-beneficios-de-2027-veja-datas.ghtml",
+   "titulo": "INSS divulga calendário de pagamentos de benefícios de 2027; veja datas",
+   "resumo": "O Ministério da Previdência Social divulgou o calendário oficial de pagamentos dos benefícios do INSS para 2027. As datas são organizadas com base no valor recebido e no penúltimo dígito do número do cartão do segurado, desconsiderando o dígito verificador. Para os aposentados e pensionistas que recebem até um salário mínimo, os repasses de janeiro acontecem entre os dias 25 de janeiro e 5 de fevereiro, enquanto aqueles com rendimento superior começam a receber a partir de 1º de fevereiro.",
+   "imagem": "https://s2-g1.glbimg.com/PCxbWv4R4YHqdN9pZa6b6IZ1uuk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/m/AiIG0KQkiTfhNBCEhzSg/captura-de-tela-2026-12-08-160642.png",
+   "data": "2026-12-08T19:07:43+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/08/e-fake-que-jornal-nacional-anunciou-que-governo-federal-vai-substituir-carne-por-inseto-video-foi-manipulado-com-ia.ghtml",
+   "titulo": "É #FAKE que Jornal Nacional anunciou que governo federal vai substituir carne por inseto; vídeo foi manipulado com IA",
+   "resumo": "É falsa a gravação que circula nas redes sociais em que a apresentadora Renata Vasconcellos supostamente noticia que o governo federal planeja substituir o consumo de carne bovina por fungos e insetos. A verificação do Fato ou Fake comprovou que o material foi adulterado por meio de inteligência artificial, clonando a voz da jornalista sobre uma reportagem original de outubro sobre previsões do FMI. O boato distorce debates a respeito do Plano Clima para enganar o público sobre políticas alimentares.",
+   "imagem": "https://s2-g1.glbimg.com/1WF77Gs-Kwiek09m_lPSe0EyOhU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/e/vy4A0IRS2XYgK7UgDFvQ/fake-insetos.jpg",
+   "data": "2026-12-08T18:44:03+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/08/brb-governo-df-celina-leao-camara-legislativa-federalizar-privatizar-banco.ghtml",
+   "titulo": "Crise do BRB: governo do DF pede aval da Câmara Legislativa para federalizar ou privatizar o banco",
+   "resumo": "O governo do Distrito Federal enviou à Câmara Legislativa um pedido de autorização para privatizar ou federalizar o Banco de Brasília (BRB). O governo do DF detém cerca de 53% do capital e propõe transferir o controle preferencialmente a instituições federais, como Caixa ou Banco do Brasil, ou negociar com o setor privado caso a federalização não ocorra. O banco passa pela maior crise de sua história e não atualiza dados financeiros há mais de um ano. A operação ainda exigirá o aval do Banco Central.",
+   "imagem": "https://s2-g1.glbimg.com/h17vyzc6LoqFRR6BDj14acDfS5c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/x/DluzHPQnKvygDxMN56AQ/globo-canal-4-20260331-1600-frame-415460.jpeg",
+   "data": "2026-12-08T18:29:55+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/carros/noticia/2026/12/08/ceo-da-ferrari-admite-erro-na-cor-do-primeiro-carro-eletrico-da-marca-luce-erramos.ghtml",
+   "titulo": "CEO da Ferrari admite erro na cor do primeiro carro elétrico da marca, Luce: 'Erramos'",
+   "resumo": "O CEO da Ferrari, Benedetto Vigna, reconheceu publicamente que a montadora errou na escolha da cor de apresentação do seu primeiro veículo elétrico, batizado de Luce. O modelo familiar de luxo, com valor avaliado em 550 mil euros e visual controverso desenhado por ex-designers da Apple, foi exibido em tom azul-claro, gerando críticas. Apesar da repercussão negativa sobre a cor, Vigna defendeu o conceito do carro, afirmando que inovações levam tempo para serem compreendidas pelo mercado.",
+   "imagem": "https://s2-g1.glbimg.com/70TvX0wyjrAMS5VNEiZ8b4YeV4w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/d/v0JPVXRi6Dd3AubANZoA/6a146ac467dd400020abdeb2-ferrari-luce-front-3q-v2-16x9-rgb-web-socials.avif",
+   "data": "2026-12-08T18:24:37+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/08/base-corpo-bombeiros-americana-alaga-equipes-transferidas-santa-barbara-doeste.ghtml",
+   "titulo": "Base do Corpo de Bombeiros em Americana alaga e equipes são transferidas para Santa Bárbara d'Oeste",
+   "resumo": "Após fortes temporais na região, a base do Corpo de Bombeiros em Americana (SP) foi inundada pelo transbordamento do Ribeirão Quilombo, forçando a transferência de 20 bombeiros para o quartel de Santa Bárbara d'Oeste. Segundo a corporação, a mudança provisória dificulta as operações e eleva o tempo de resposta aos chamados. Bairros vizinhos ao ribeirão também sofreram alagamentos, exigindo o resgate com bote de animais ilhados em um estabelecimento comercial no Centro.",
+   "imagem": "https://s2-g1.glbimg.com/C6sLuOFaXhIQx6VpvEm7rMKaWOQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/B/76l7GFShCtAIXMD87q0w/vlcsnap-2026-12-08-14h58m10s964.png",
+   "data": "2026-12-08T18:04:54+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/08/brasil-registra-320-casos-de-passageiros-indisciplinados-em-voos-desde-setembro.ghtml",
+   "titulo": "Brasil registra 320 casos de passageiros indisciplinados em voos desde setembro",
+   "resumo": "O Brasil contabilizou 320 casos de indisciplina cometidos por passageiros em voos entre setembro e novembro, segundo levantamento da Abear com a Anac. O período coincide com a implementação de novas punições, que incluem multas de até R$ 17,5 mil e banimento temporário de viagens por até 12 meses. Ao todo, foram 48 casos graves e três gravíssimos. As medidas visam coibir comportamentos como agressões e danos materiais, permitindo a inserção de reincidentes severos em uma lista de impedimento de embarque.",
+   "imagem": "https://s2-g1.glbimg.com/JtYFfywFBaOMjNx11tHTjZJbE9w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/u/o/MX8bI8QfGtqoTsFkkJng/whatsapp-image-2025-12-17-at-15.39.08.jpeg",
+   "data": "2026-12-08T17:46:37+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/08/aviao-motor-aberto-passageira.ghtml",
+   "titulo": "Avião voou 20 minutos com a tampa do motor aberta no interior de SP: 'Ficamos apreensivos', diz passageira",
+   "resumo": "Um avião da companhia aérea Azul que partiu de Campinas com destino a Araçatuba (SP) voou durante 20 minutos com a carenagem do motor aberta. Uma passageira notou a tampa da estrutura solta logo após a decolagem e alertou a tripulação. Diante do problema técnico, o piloto decidiu retornar por precaução ao Aeroporto Internacional de Viracopos para garantir a segurança dos viajantes e aproveitar a melhor infraestrutura do local. O pouso ocorreu de maneira tranquila, sem feridos.",
+   "imagem": "https://s2-g1.glbimg.com/RPbvskwMcBkydcvjBYY4zVP-P3s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/q/VQaIeaRViSB32RNbIYvw/fotog18-ezgif.com-resize.gif",
+   "data": "2026-12-08T17:08:53+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/08/apos-ter-casa-alagada-moradora-chora-ao-lembrar-pedido-da-filha-por-arvore-de-natal-como-vou-montar.ghtml",
+   "titulo": "Com casa alagada, moradora chora após pedido da filha por árvore de Natal: 'Como vou montar?'",
+   "resumo": "As fortes chuvas em Sumaré (SP) causaram grandes alagamentos, atingindo cerca de 500 residências e deixando 40 moradores desabrigados. Em meio aos estragos, uma moradora se emocionou ao relatar a dor de ver sua casa inundada e não poder atender ao pedido da filha para montar a árvore de Natal. A cidade contabilizou 181 milímetros de chuva em 24 horas, figurando entre os maiores volumes registrados no estado de São Paulo. Diante da situação, a Defesa Civil estadual e o Fundo Social iniciaram o envio de ajuda humanitária e suporte emergencial às famílias que foram severamente afetadas pela enchente.",
+   "imagem": "https://s2-g1.glbimg.com/0tEFtS4sWzPJMB_umxEW_2mAR6g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/g/b4BlJXT3SVX14gRBsDnA/vlcsnap-2026-12-08-13h45m11s091.png",
+   "data": "2026-12-08T16:56:17+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/08/o-que-e-a-lista-cinza-e-por-que-projeto-sobre-contas-bancarias-de-politicos-pode-colocar-brasil-nela.ghtml",
+   "titulo": "O que é a 'lista cinza' e por que projeto sobre contas bancárias de políticos pode colocar Brasil nela?",
+   "resumo": "Um projeto de lei em tramitação no Senado prevê penalidades e até prisão para bancos que rejeitarem atendimento ou encerrarem contas de políticos e pessoas investigadas judicialmente. Especialistas alertam que a medida pode colocar o Brasil na \"lista cinza\" do Grupo de Ação Financeira Internacional (Gafi), que reúne países com falhas no combate à lavagem de dinheiro. Essa eventual classificação negativa traria prejuízos à reputação internacional do país e elevaria os custos financeiros externos.",
+   "imagem": "https://s2-g1.glbimg.com/DQUqkjtqFUmxTtUXG66Y_W6DsBA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/w/sB1BL7SUuNBfCSC6ksPg/globo-canal-4-20261203-2000-frame-129363.jpeg",
+   "data": "2026-12-08T16:22:54+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/08/executivo-chines-desviou-chips-da-nvidia-para-a-china-diz-governo-dos-eua.ghtml",
+   "titulo": "Executivo chinês desviou chips da Nvidia para a China, diz governo dos EUA",
+   "resumo": "O Departamento de Justiça dos Estados Unidos acusou um executivo chinês ligado à empresa Megaspeed de desviar servidores contendo chips avançados de inteligência artificial da Nvidia para a China. A Megaspeed, sediada em Singapura, era chefiada por Alice Huang, suspeita de espionagem e envolvida em um escândalo conjugal com o CEO da Nvidia, Jensen Huang. O processo representa a acusação mais forte do governo norte-americano sobre o contrabando desses componentes tecnológicos restritos para o país asiático.",
+   "imagem": "https://s2-g1.glbimg.com/jwR05MirddZvHRoULVuxRjrLmXM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/R/wkN0NxTzOt1aa7WLk76g/2026-12-03t162030z-1078411527-rc2f0pahr3kg-rtrmadp-3-nvidia-ceo-congress.jpg",
+   "data": "2026-12-08T16:22:46+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/08/executivo-chines-desviou-chips-da-nvidia-para-a-china-diz-governo-dos-eua.ghtml",
+   "titulo": "Executivo chinês desviou chips da Nvidia para a China, diz governo dos EUA",
+   "resumo": "O Departamento de Justiça dos Estados Unidos acusou formalmente um executivo chinês de conspirar para desviar à China servidores equipados com chips avançados de inteligência artificial da Nvidia, por meio da empresa Megaspeed. O caso representa a denúncia mais contundente do governo norte-americano sobre contrabando de semicondutores. O episódio envolve também Alice Huang, ex-líder da Megaspeed suspeita de espionagem, cujo relacionamento com o presidente-executivo da Nvidia, Jensen Huang, causou repercussão internacional e crise interna na companhia.",
+   "imagem": "https://s2-g1.glbimg.com/jwR05MirddZvHRoULVuxRjrLmXM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/R/wkN0NxTzOt1aa7WLk76g/2026-12-03t162030z-1078411527-rc2f0pahr3kg-rtrmadp-3-nvidia-ceo-congress.jpg",
+   "data": "2026-12-08T16:22:46+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/08/accenture-demite-chefe-das-americas-apos-investigacao-revelar-relacionamento-mantido-em-segredo.ghtml",
+   "titulo": "Accenture demite chefe das Américas após investigação revelar relacionamento mantido em segredo com funcionária",
+   "resumo": "A multinacional de tecnologia Accenture demitiu por justa causa o diretor-presidente para as Américas, John Walsh, após uma investigação independente apontar que ele violou políticas internas da empresa ao manter um relacionamento pessoal não informado com uma funcionária. Como consequência da dispensa, o executivo perdeu o direito a indenizações e a ações pendentes da companhia. Para substituí-lo no comando regional com efeito imediato, o conselho de administração nomeou Manish Sharma, que já atuava na diretoria de Estratégia e acumulará os cargos.",
+   "imagem": "https://s2-g1.glbimg.com/2J4F-mq4Pr6q9pE2SiDm9yHi7b4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/1/InOQhDRAONhW6Ts2cQZw/1757255599528.jpg",
+   "data": "2026-12-08T16:17:44+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/08/o-mundo-nunca-esteve-tao-endividado-divida-global-bate-recorde-de-us-372-trilhoes.ghtml",
+   "titulo": "O mundo nunca esteve tão endividado: dívida global bate recorde de US$ 372 trilhões",
+   "resumo": "A dívida global atingiu o recorde histórico de US$ 372 trilhões no terceiro trimestre, crescendo mais de US$ 6 trilhões no período, segundo relatório divulgado pelo Instituto de Finanças Internacionais. O avanço representa quase 311% do PIB mundial e foi impulsionado principalmente pela tomada de empréstimos por governos dos Estados Unidos e da China. O aumento da demanda por capital ocorre em um momento de custos elevados de financiamento, impulsionado por investimentos corporativos em inteligência artificial e gastos estatais com defesa, saúde e segurança.",
+   "imagem": "https://s2-g1.glbimg.com/Dth21ZOoIFM1Z0ZYXMhJEJu-MFI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/B/Zbu3fHT8WSVU55aHKYMw/dividas.png",
+   "data": "2026-12-08T15:54:19+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/08/executivos-de-companhia-citada-no-escandalo-da-nvidia-mantiveram-contato-com-agencia-de-espionagem-da-china-diz-jornal.ghtml",
+   "titulo": "Executivos de companhia citada no escândalo da Nvidia mantiveram contato com agência de espionagem da China, diz jornal",
+   "resumo": "Uma investigação revelada pelo jornal The New York Times aponta que executivos da Megaspeed mantiveram contatos frequentes com a principal agência de espionagem da China. A empresa de data centers, baseada em Singapura, está no centro da polêmica envolvendo a Nvidia e sua ex-líder Alice Huang. Autoridades dos Estados Unidos suspeitam que funcionários tenham atuado a serviço da inteligência chinesa na tentativa de obter tecnologias de chips da Nvidia, contornando sanções e proibições impostas por Washington.",
+   "imagem": "https://s2-g1.glbimg.com/5yXrZf8cWxGM_rUHWT0qt-zuhuA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/k/x3PIaHRbOAnm6HSkllHQ/79909063-1004.webp",
+   "data": "2026-12-08T15:11:31+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/08/charles-orear-fotografo-por-tras-do-famoso-papel-de-parede-do-windows-xp-morre-aos-84-anos.ghtml",
+   "titulo": "Charles O'Rear, fotógrafo por trás do famoso papel de parede do Windows XP, morre aos 84 anos",
+   "resumo": "O fotógrafo norte-americano Charles O'Rear faleceu aos 84 anos em decorrência de complicações causadas por um câncer, na Carolina do Norte. Ele ficou internacionalmente famoso por ser o autor de \"Bliss\", a icônica fotografia da colina verde sob o céu azul que serviu como papel de parede padrão do sistema Windows XP, lançado em 2001. A imagem foi registrada na região de Napa Valley, na Califórnia, utilizando uma câmera analógica e lentes especiais, sem recorrer a retoques ou manipulações digitais.",
+   "imagem": "https://s2-g1.glbimg.com/-fmjGQ2wqvez6a7FTLV6wcwrDp8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/J/cD38P3SYO6bkV8etPfug/bd764bb25d49a05105060185774ba14cd2c846f7.jpg",
+   "data": "2026-12-08T12:44:53+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/08/plantas-exclusivas-de-alcatrazes-revelam-adaptacoes-a-vida-em-ilhas-e-desafios-para-a-conservacao.ghtml",
+   "titulo": "Plantas exclusivas de Alcatrazes revelam adaptações à vida em ilhas e desafios para a conservação",
+   "resumo": "Pesquisadores da Unicamp estão estudando espécies vegetais exclusivas do arquipélago de Alcatrazes, situado a 35 quilômetros do litoral de São Sebastião, em São Paulo. O foco recai sobre bromélias e begônias endêmicas, a exemplo da Tillandsia uiraretama e da Begonia larorum, que se desenvolveram sob condições de isolamento geográfico. O objetivo é analisar a chamada Síndrome de Ilhas, fenômeno que pode originar características evolutivas singulares como o gigantismo insular, além de determinar os riscos de extinção dessas espécies para formular estratégias eficazes voltadas à sua preservação.",
+   "imagem": "https://s2-g1.glbimg.com/mYL0gD0pybLT7nYTfkmPu3jaCvw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/E/X/xzbB70QlGPhWlgJuJ40g/dsc0021.jpg",
+   "data": "2026-12-08T12:25:40+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/08/regiao-de-campinas-soma-desalojados-casas-alagadas-e-pontes-danificadas-apos-temporais.ghtml",
+   "titulo": "Região de Campinas soma desalojados, casas alagadas e pontes danificadas após temporais",
+   "resumo": "Temporais intensos causaram inundações e deixaram centenas de desalojados na região de Campinas (SP). Os municípios mais atingidos foram Monte Mor, Socorro, Estiva Gerbi e Sumaré. Em Monte Mor, a cheia do Rio Capivari e de córregos locais alagou cerca de 250 imóveis e forçou 750 moradores a saírem de casa. Em Socorro, 180 munícipes ficaram fora de seus lares após pontes e acessos viários sofrerem danos estruturais. As autoridades da Defesa Civil continuam monitorando os níveis dos rios e mantêm o alerta para novas precipitações, enquanto equipes prestam suporte imediato aos desabrigados.",
+   "imagem": "https://s2-g1.glbimg.com/HrxkaMt5DoYfW7I347jMbYihbOA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/s/pR90KQTYahBAEuXwx2rA/bdc-0812-imas-monte-mor-cp004ogb-2026-12-08-07-39-11.mxf-snapshot-00.26.703.jpg",
+   "data": "2026-12-08T10:58:38+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/fantastico/noticia/2026/12/08/deve-ser-deus-pedro-severino-conta-experiencia-que-marcou-sua-recuperacao-apos-acidente.ghtml",
+   "titulo": "'Deve ser Deus': Pedro Severino conta experiência que marcou sua recuperação após acidente",
+   "resumo": "O jogador Pedro Severino, de 21 anos, relatou sua impressionante recuperação após sofrer um grave acidente de trânsito em São Paulo, a caminho do primeiro treino pelo Red Bull Bragantino. O impacto provocou traumatismo craniano severo, levando os médicos a iniciarem o protocolo de morte cerebral. O procedimento acabou interrompido depois que o atleta tossiu inesperadamente, sinalizando atividade vital. Em entrevista, ele destacou uma experiência marcante durante a reabilitação, afirmando ter sonhado com uma figura divina que lhe assegurou a cura após passar por quatro cirurgias e 96 dias internado.",
+   "imagem": "https://s2-g1.glbimg.com/dT_sPhwPr4RsvHJPCGh7CnfFiek=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/I/ANohfuREaThUbMONSJHQ/videoframe-2223767.png",
+   "data": "2026-12-08T07:00:00+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/08/new-york-times-processa-spacex-de-elon-musk-por-copiar-artigos-para-treinar-ia.ghtml",
+   "titulo": "New York Times processa SpaceX, de Elon Musk, por copiar artigos para treinar IA",
+   "resumo": "O jornal The New York Times abriu um processo em tribunal federal contra a SpaceX, empresa de Elon Musk, sob a acusação de uso não autorizado de milhões de reportagens para treinar o chatbot de inteligência artificial Grok. O veículo de comunicação exige bilhões de dólares em indenizações por violação de direitos autorais, afirmando que a ferramenta imita seu conteúdo e redireciona tráfego digital indevidamente. O processo argumenta que a prática prejudica a viabilidade econômica do jornalismo independente.",
+   "imagem": "https://s2-g1.glbimg.com/Y5X2CZ-gjtmzR9d-jyPO1oEKxuw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/W/QrP7EnQYO7UqbMcLAokA/design-sem-nome-42-.png",
+   "data": "2026-12-08T06:37:53+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/08/como-vai-funcionar-proibicao-de-redes-sociais-para-menores-de-16-anos-no-reino-unido.ghtml",
+   "titulo": "Como vai funcionar proibição de redes sociais para menores de 16 anos no Reino Unido",
+   "resumo": "O governo britânico planeja proibir o acesso de menores de 16 anos a redes sociais a partir de maio de 2027. A estimativa é de que cerca de 200 serviços digitais sejam impactados, caso reúnam mais de um milhão de usuários ativos mensais e tenham recursos como rolagem infinita ou compartilhamento de publicações criadas por usuários. Plataformas como YouTube, TikTok, Instagram e Reddit devem ser abrangidas pela nova regra, enquanto plataformas de jogos, mensageiros e serviços de streaming ficarão isentos.",
+   "imagem": "https://s2-g1.glbimg.com/LqErIzBmqbME7pgC4GHcyxWj_70=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/b/efyCbtTKiaqEajA6z9Ig/sanket-mishra-r7abdi5ohta-unsplash.jpg",
+   "data": "2026-12-08T03:00:01+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/produtores-rurais-ricos-bancos-e-big-techs-quem-vai-pagar-mais-imposto-com-novo-pacote-de-ajuste-do-lula.ghtml",
+   "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
+   "resumo": "O governo federal divulgou um novo pacote fiscal visando equilibrar as contas públicas por meio de corte de despesas e elevação de tributos sobre bancos, grandes empresas de tecnologia e produtores rurais de alta renda. O plano projeta uma economia de R$ 78,4 bilhões em 2027 e quase R$ 298 bilhões em quatro anos, estipulando gatilhos de contenção caso a dívida pública suba. Para vigorar, as medidas dependem de aprovação no Congresso, onde propostas tributárias similares enfrentaram resistência no passado.",
+   "imagem": "https://s2-g1.glbimg.com/UsKvjiyPmmWeS40p9xVUWvse50g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/i/HJ6v2QShAfiAzvBbB3Rg/55696353560-e57da3647c-k.jpg",
+   "data": "2026-12-08T03:00:00+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/07/estragos-vias-interditadas-1-mil-desalojados-e-2-mil-casas-afetadas-veja-o-balanco-das-chuvas-nas-regioes-de-campinas-e-piracicaba.ghtml",
+   "titulo": "Estragos, vias interditadas, 1 mil desalojados e 2 mil casas afetadas: veja o balanço das chuvas nas regiões de Campinas e Piracicaba",
+   "resumo": "As fortes chuvas registradas nas regiões de Campinas e Piracicaba deixaram ao menos 1.062 pessoas desalojadas e cerca de 2 mil imóveis afetados. Cidades como Piracicaba, Monte Mor e Capivari enfrentam situações críticas devido ao transbordamento dos rios Piracicaba e Capivari, além do Ribeirão Quilombo, que alagou Sumaré, Nova Odessa e Americana. Com acumulados acima de 150 milímetros em 24 horas, vias foram bloqueadas e moradores precisaram sair de casa. A Defesa Civil apontou os temporais como os mais intensos desde 2022.",
+   "imagem": "https://s2-g1.glbimg.com/wkIOZtYWXUqhVMkgtxm-luHigE8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/I/GaEJTwRJCxFbB0BilHuw/capivari.png",
+   "data": "2026-12-08T00:05:56+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/07/apos-temporais-previsao-indica-mais-chuva-e-risco-de-tempestades-na-regiao-de-campinas.ghtml",
+   "titulo": "Após temporais, previsão indica mais chuva e risco de tempestades na região de Campinas",
+   "resumo": "A previsão meteorológica do Inmet e do Cepagri da Unicamp indica que a região de Campinas continuará enfrentando chuvas diárias e risco de tempestades ao menos até sexta-feira. A instabilidade decorre da atuação de um cavado atmosférico sobre o continente, favorecendo a formação de nuvens carregadas no interior paulista. Os dias de maior atenção serão terça e quarta-feira, com expectativa de chuvas moderadas a fortes, raios e rajadas de vento, mantendo as temperaturas amenas entre 19°C e 27°C.",
+   "imagem": "https://s2-g1.glbimg.com/p6Us9Ya4yULtRTgIS1J2_20CWJc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/i/VuoTR3QACjunVhloNPEQ/design-sem-nome-26-.png",
+   "data": "2026-12-07T23:33:57+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/07/graficos-mostram-nivel-rios-subiu-antes-enchentes-interior-sp.ghtml",
+   "titulo": "Até 3,79 metros em 24 horas: gráficos mostram como nível de rios subiu antes de enchentes no interior de SP",
+   "resumo": "O monitoramento do Consórcio das Bacias PCJ e da Fundação Centro Tecnológico de Hidráulica revelou que o nível dos rios na região de Campinas e Piracicaba subiu até 3,79 metros em apenas 24 horas. O Rio Piracicaba atingiu a cota de extravasamento, alcançando 6,45 metros no distrito de Ártemis e 6,3 metros na altura da Rua do Porto. Essa cheia histórica causou alagamentos graves, deixou moradores ilhados sobre telhados em Capivari e paralisou o comércio local em tradicionais pontos turísticos de Piracicaba.",
+   "imagem": "https://s2-g1.glbimg.com/r452lx7X7iRk4Orbv8XInjndsz4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/9/AhvSjmQ426s8ViWZALfg/vlcsnap-2026-12-07-19h26m59s276.png",
+   "data": "2026-12-07T22:30:18+00:00"
+  },
   {
    "fonte": "g1 · Geral",
    "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/07/ha-muitos-anos-nao-viamos-algo-dessa-magnitude-diz-defesa-civil-apos-temporais-e-alagamentos-nas-regioes-de-campinas-e-piracicaba.ghtml",
@@ -46,6 +270,30 @@
    "resumo": "O Conselho Municipal de Preservação do Patrimônio de São Paulo aprovou o tombamento de 31 imóveis no bairro de Pinheiros, mas decidiu excluir da proteção a área onde uma construtora pretende erguer um edifício residencial de 27 andares. O posicionamento contrariou recomendação técnica do Departamento do Patrimônio Histórico, que sugeria uma zona de proteção ampla com gabarito limitado a 12 metros de altura. Com a exclusão, abre-se caminho para destravar as obras do empreendimento imobiliário, que estavam suspensas pela Justiça.",
    "imagem": "https://s2-g1.glbimg.com/_ST1Th-7l-At3DGeJxd0TE0A9kQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/b/OU8Kg3TkWZMAF5Iu2D0Q/whatsapp-image-2026-11-30-at-15.42.23.jpeg",
    "data": "2026-12-07T22:27:11+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/07/governo-trump-vai-usar-milhoes-de-acordo-com-tiktok-para-construir-arco-do-triunfo.ghtml",
+   "titulo": "Trump vai usar R$ 2 bilhões de acordo com TikTok para construir Arco do Triunfo nos EUA",
+   "resumo": "O governo de Donald Trump pretende destinar cerca de US$ 400 milhões (aproximadamente R$ 2,28 bilhões), obtidos por meio de um acordo judicial com o TikTok, para custear a construção de um Arco do Triunfo na capital norte-americana. A ação judicial envolvia alegações de violação de privacidade de menores e coleta indevida de dados infantis pela plataforma da ByteDance. A Casa Branca afirma que o uso do dinheiro é legal, embora a arrecadação para obras enfrente questionamentos de críticos e opositores.",
+   "imagem": "https://s2-g1.glbimg.com/OiK43p6FVbjMrCYIPIXmFIQicLI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/w/2zBTe4RfuaAQbuKhAUcw/fotojet-2026-04-10t192643.047.jpg",
+   "data": "2026-12-07T20:18:16+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/07/nestle-investiga-suspeita-de-ataque-hacker.ghtml",
+   "titulo": "Nestlé investiga possível ataque hacker após série de incidentes em empresas pelo mundo",
+   "resumo": "A Nestlé anunciou a investigação de indícios de um possível incidente cibernético, sem impactos imediatos em suas operações. O caso faz parte de uma sequência global de ataques virtuais que atingiram empresas na Ásia e na África do Sul nesta segunda-feira. Entre as afetadas, a sul-coreana LG Energy Solution, fabricante de baterias, precisou paralisar 15 unidades de produção mundialmente, conseguindo restabelecer gradualmente dez fábricas após desconectar redes de sistemas para conter os danos.",
+   "imagem": "https://s2-g1.glbimg.com/wHW9-W1afcXm9mbGZtMlRK7M38Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/W/dN7rsvRp6hkVvZMUwoXg/2026-02-19t091741z-885484640-rc2wojac1722-rtrmadp-3-nestle-results.jpg",
+   "data": "2026-12-07T18:11:33+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/economia/negocios/noticia/2026/12/07/tesla-spacex-fusao.ghtml",
+   "titulo": "Tesla e SpaceX não chegam a acordo sobre fusão e encerram negociações",
+   "resumo": "A Tesla e a SpaceX, ambas lideradas por Elon Musk, encerraram as negociações que visavam uma possível fusão avaliada em cerca de US$ 3,5 trilhões. Os comitês especiais das companhias não chegaram a um acordo sobre os termos da operação e a avaliação de cada empresa. Com o cancelamento do processo, a Tesla dissolveu seu comitê de análise e encerrou contratos de consultoria, gerando uma queda superior a 9% em suas ações no mercado financeiro antes da abertura da bolsa de valores.",
+   "imagem": "https://s2-g1.glbimg.com/P0c9l_iNWY-2fRxflDX2v8I6MOA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/5/JPvhqtTfmkCDkG5yHKMA/fotojet-11-.jpg",
+   "data": "2026-12-07T11:52:22+00:00"
   },
   {
    "fonte": "g1 · Geral",
@@ -761,22 +1009,22 @@
   }
  ],
  "bloqueados": [
-  "https://g1.globo.com/fantastico/noticia/2026/11/29/tecnica-enfermagem-agride-idoso-alzheimer.ghtml",
-  "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
-  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
-  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
-  "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
   "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
-  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
-  "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
+  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
   "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
-  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
+  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
+  "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
+  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
+  "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
+  "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
   "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml"
+  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/29/tecnica-enfermagem-agride-idoso-alzheimer.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
+  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml"
  ]
 }
