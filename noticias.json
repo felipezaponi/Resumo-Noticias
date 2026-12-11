@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T00:00:29.211155+00:00",
+ "atualizado_em": "2026-12-11T02:28:42.556402+00:00",
  "fontes": [
   "g1 · Geral",
   "g1 · Campinas",
@@ -15,6 +15,286 @@
   "r/PathOfExile2"
  ],
  "itens": [
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/10/centrao-faz-manobra-e-libera-financiamento-de-campanha-por-empresas-sem-limites.ghtml",
+   "titulo": "Centrão faz manobra para liberar financiamento de campanha por empresas sem limites",
+   "resumo": "Partidos do Centrão articulam na Câmara dos Deputados a volta do financiamento de campanhas por empresas privadas sem limites, durante a votação do pacote de ajuste fiscal. O texto original previa doações apenas sob certas condições fiscais com trava de 30%, mas parlamentares tentam retirar a restrição e evitar nova análise no Senado. Proibidas desde 2015 pelo Supremo Tribunal Federal, as doações corporativas geram preocupação sobre riscos de corrupção, sendo criticadas por entidades como a Transparência Internacional.",
+   "imagem": null,
+   "data": "2026-12-11T02:12:14+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/10/contratos-de-r-118-milhoes-sem-licitacao-sao-parcialmente-liberados-pelo-tce-am-mas-seguem-sob-investigacao.ghtml",
+   "titulo": "Contratos de R$ 118 milhões sem licitação são parcialmente liberados pelo TCE-AM, mas seguem sob investigação",
+   "resumo": "O Tribunal de Contas do Amazonas autorizou a retomada de dois dos três contratos de transporte aeromédico firmados pela Secretaria de Estado de Saúde sem licitação, somando 118 milhões de reais. Apesar da liberação parcial determinada pela presidência do órgão, os acordos continuam sob investigação técnica da Secex por suspeitas de irregularidades, como a falta de comprovação de demanda real pelos serviços, possível sobreposição de lotes e ausência de critérios objetivos para a distribuição dos voos entre as empresas contratadas.",
+   "imagem": "https://s2-g1.glbimg.com/HyMBEl2mceAPuXk4L23oOLEWclo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/F/9/ekKJHRTryhko8g6qZhvQ/fachada-nova-1024x571-1.jpg",
+   "data": "2026-12-11T01:42:21+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/10/museu-chileno-e-o-comprador-do-vestido-da-vinganca-de-lady-di-vendido-por-mais-de-r-30-milhoes.ghtml",
+   "titulo": "Museu chileno é o comprador do 'vestido da vingança' de Lady Di, vendido por mais de R$ 30 milhões",
+   "resumo": "O Museu da Moda de Santiago, no Chile, adquiriu em leilão o icônico 'vestido da vingança' usado pela princesa Diana em 1994, por cerca de 33 milhões de reais (US$ 5,8 milhões), batendo recorde para peças de vestuário leiloadas. Com taxas e impostos, o valor final alcançará 41,6 milhões de reais. A instituição adquiriu o item para preservação de seu valor histórico universal e planeja expô-lo no Museu de Artes Decorativas de Paris em junho do próximo ano, em uma mostra dedicada à história e ao estilo da falecida princesa.",
+   "imagem": "https://s2-g1.glbimg.com/GmsFLps2XnwMYfY2Rc90I9lVkV0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/8/FkEfMzSyATXlcNcRKPfQ/videoframe-35974.png",
+   "data": "2026-12-11T01:41:49+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/10/fachin-se-reune-com-trabuco-e-diz-que-fiscal-precisa-respeitar-equilibrio-institucional.ghtml",
+   "titulo": "Fachin se reúne com Trabuco e diz que fiscal precisa respeitar equilibrio institucional",
+   "resumo": "O presidente do Supremo Tribunal Federal, Edson Fachin, reuniu-se com integrantes da equipe econômica do governo federal para debater o ajuste fiscal e a colaboração esperada do Poder Judiciário. Fachin ressaltou que a busca pelo equilíbrio fiscal é necessária, mas precisa respeitar as especificidades de cada Poder e a harmonia institucional, sem prejudicar os serviços prestados à população. O magistrado também integrará o futuro Conselho de Governança Fiscal, órgão proposto pelo Executivo para coordenar e acompanhar as contas públicas.",
+   "imagem": "https://s2-g1.glbimg.com/5rrj_iFLqHsJAwKKEbibfNqFNK4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/u/Sx78uHRAayauIbpB0AJQ/55631489082-d00a059e0d-k.jpg",
+   "data": "2026-12-11T01:34:24+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/10/fachin-se-reune-com-trabuco-e-diz-que-fiscal-precisa-respeitar-equilibrio-institucional.ghtml",
+   "titulo": "Fachin se reúne com Trabuco e diz que fiscal precisa respeitar equilibrio institucional",
+   "resumo": "O presidente do Supremo Tribunal Federal, ministro Edson Fachin, reuniu-se com a equipe econômica do governo, incluindo o futuro ministro da Fazenda Luiz Carlos Trabuco, para debater o ajuste fiscal. Fachin afirmou confiar no diálogo institucional com o Congresso Nacional por uma solução proporcional, ressaltando que o equilíbrio das contas públicas deve respeitar as particularidades de cada poder sem ferir a harmonia entre eles. O ministro também integrará o novo Conselho de Governança Fiscal.",
+   "imagem": "https://s2-g1.glbimg.com/5rrj_iFLqHsJAwKKEbibfNqFNK4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/u/Sx78uHRAayauIbpB0AJQ/55631489082-d00a059e0d-k.jpg",
+   "data": "2026-12-11T01:34:24+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/10/helicoptero-que-caiu-em-nova-york-se-desintegrou-apos-bater-em-aves-6-pessoas-morreram.ghtml",
+   "titulo": "Helicóptero que caiu em Nova York se desintegrou após bater em aves; 6 pessoas morreram",
+   "resumo": "Um relatório do Conselho Nacional de Segurança nos Transportes dos Estados Unidos revelou que o helicóptero turístico que caiu no rio Hudson, em Nova York, desintegrou-se no ar após colidir com pelo menos quatro aves. O acidente resultou na morte do piloto e de cinco membros de uma família espanhola. O impacto danificou o rotor principal e provocou a perda da cauda e o rompimento da cabine. O órgão de segurança recomendou que a autoridade de aviação local estabeleça normas mais rígidas de proteção.",
+   "imagem": "https://s2-g1.glbimg.com/xyy2kmDqLDUJyS7nDX1mj7MX3Jg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/Q/A/81vRa1R0KdIjB1WdrLzw/2025-04-10t205255z-2093116291-rc28vda13ceb-rtrmadp-3-new-york-crash-helicopter.jpg",
+   "data": "2026-12-11T01:24:13+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/10/mulher-e-presa-por-matar-homem-parecido-com-o-assassino-do-sobrinho-no-interior-de-roraima.ghtml",
+   "titulo": "Mulher é presa por matar homem parecido com o assassino do sobrinho no interior de Roraima",
+   "resumo": "Uma mulher de 27 anos foi presa em Caracaraí, interior de Roraima, suspeita de matar um jovem de 19 anos por vingança. As investigações da Polícia Civil apontam que a mulher atirou no peito da vítima após confundi-la visualmente com o verdadeiro autor do assassinato de seu sobrinho de 18 anos, ocorrido dois dias antes em um contexto ligado a disputas de facções. Embora tenha negado o crime inicialmente ao comparecer à delegacia com advogados, a mulher acabou detida durante o avanço do inquérito policial.",
+   "imagem": "https://s2-g1.glbimg.com/yAqytc--aSoy7LSOGQxWxM-rCSA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/5/WXTKtvT6SkJAi4TbUbng/suspeita-presa.jpg",
+   "data": "2026-12-11T01:17:58+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-quinta-feira-10-de-dezembro-de-2026.ghtml",
+   "titulo": "VÍDEOS: Jornal do Acre 2ª Edição desta quinta-feira, 10 de dezembro de 2026",
+   "resumo": "A publicação reúne os vídeos da segunda edição do Jornal do Acre, telejornal veiculado nesta quinta-feira pela emissora local. A página disponibiliza a íntegra e os principais trechos das reportagens exibidas durante a programação regional, trazendo os destaques informativos, os acontecimentos diários de relevância pública e as coberturas comunitárias produzidas para o público do estado acreano.",
+   "imagem": "https://s2-g1.glbimg.com/8-3QozQwMkglBFNZqzDZ6nzWklg=/s01.video.glbimg.com/deo/vi/33/58/15325833",
+   "data": "2026-12-11T01:14:48+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/10/fachin-marca-sessao-para-discutir-proposta-de-proibir-policiais-e-militares-como-funcionarios-de-gabinetes-de-ministros-do-stf.ghtml",
+   "titulo": "Fachin marca sessão para discutir proposta de proibir policiais e militares como funcionários de gabinetes de ministros do STF",
+   "resumo": "O presidente do Supremo Tribunal Federal, Edson Fachin, agendou para o plenário virtual a análise de uma proposta apresentada por Gilmar Mendes que proíbe policiais e militares cedidos de atuarem em gabinetes de ministros. A medida visa abranger Forças Armadas, Polícia Federal, polícias civis, militares, penais e bombeiros. A proposta surge em meio a desgastes internos e tensões recentes sobre a influência de agentes policiais nas investigações e na condução dos inquéritos supervisionados pela Corte.",
+   "imagem": "https://s2-g1.glbimg.com/8ZKQ_e_6YAIZXzUMPB8QpAEfsR0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/A/GYxzdGTpCBKkNT9RABbA/55632812910-36e9d60a0b-k.jpg",
+   "data": "2026-12-11T01:00:14+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/homem-morre-apos-acidente-entre-tres-carros-na-br-393-em-volta-redonda.ghtml",
+   "titulo": "Homem morre após acidente entre três carros na BR-393, em Volta Redonda",
+   "resumo": "Um grave acidente envolvendo três carros resultou na morte de um homem na noite desta quinta-feira (10), na BR-393, no trecho da Rodovia do Contorno, em Volta Redonda (RJ). O Corpo de Bombeiros foi acionado por volta das 19h para prestar atendimento, mas a vítima não resistiu e teve o óbito constatado ainda no local. A perícia técnica compareceu à via para coletar dados que auxiliem nas investigações sobre a dinâmica da colisão, que até então permanecia indeterminada. O corpo seguiu para o IML regional.",
+   "imagem": "https://s2-g1.glbimg.com/0vxnYI6-L6z8hVzfViasx0LMDcI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/2/kTObgcTQuuWGDj4TWn2w/whatsapp-image-2026-12-10-at-21.49.27-1-1-.jpeg",
+   "data": "2026-12-11T00:48:42+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/ac/acre/noticia/2026/12/10/briga-entre-vizinhos-por-divida-de-r-20-mil-termina-com-dono-de-bar-morto-no-acre.ghtml",
+   "titulo": "Briga entre vizinhos por dívida de R$ 20 mil termina com dono de bar morto no Acre",
+   "resumo": "Um homem de 39 anos foi assassinado a tiros na manhã de quinta-feira (10) dentro de seu bar, em Feijó, no Acre, após uma briga motivada por uma dívida de R$ 20 mil. O suspeito, um aposentado de 77 anos, foi preso horas depois e confessou o homicídio, afirmando ter emprestado o valor há cerca de sete anos sob juros e que vinha sofrendo ameaças de faccionados para cessar as cobranças. O confronto ocorreu após uma discussão no estabelecimento comercial, momento em que o idoso efetuou os disparos.",
+   "imagem": "https://s2-g1.glbimg.com/fQoxLq1FGzIQ42i7912pFGCCdqg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/e/azKaeaQBGvJdpeobAtxA/nao-apagar-montagem-estadual-1-.jpg",
+   "data": "2026-12-11T00:47:39+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/crianca-relembra-resgate-rio-levada-correnteza-segurar-arvore.ghtml",
+   "titulo": "Criança relembra resgate em rio após ser levada pela correnteza e se segurar em árvore: 'Estava ficando sem força'",
+   "resumo": "Um menino de 9 anos e seu avô de 62 anos foram resgatados pelo Corpo de Bombeiros e pelo helicóptero Águia da Polícia Militar após o barco em que pescavam virar no Rio Atibaia, em Sousas, distrito de Campinas (SP). Como ambos não sabem nadar, precisaram lutar contra a força da água e se segurar desesperadamente nos galhos de uma árvore para não serem arrastados pela correnteza. A criança relatou que já estava perdendo as forças no momento do socorro, e a família celebrou o desfecho favorável.",
+   "imagem": "https://s2-g1.glbimg.com/jPzyvFxaOcNvcZWYjLxtzkdEFPo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/b/1fwAzBThagnANIrYAbLg/vlcsnap-2026-12-10-21h10m47s248.png",
+   "data": "2026-12-11T00:23:06+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-concurso-3097-veja-os-numeros-sorteados.ghtml",
+   "titulo": "Mega-Sena 3.097 acumula e prêmio vai a R$ 12 milhões; veja os números sorteados",
+   "resumo": "O concurso 3.097 da Mega-Sena acumulou na noite desta quinta-feira após nenhuma aposta acertar as seis dezenas sorteadas (08, 12, 33, 37, 39 e 60). Com isso, a estimativa do prêmio principal para o próximo sorteio saltou para R$ 12 milhões. Na faixa de cinco acertos, 38 apostadores foram premiados com R$ 23.349,62 cada, enquanto 2.382 apostas com quatro números faturaram R$ 532,13. Os jogos para o próximo concurso podem ser registrados até as 20h do dia do sorteio em lotéricas credenciadas ou pela internet, com valor inicial de R$ 6.",
+   "imagem": "https://s2-g1.glbimg.com/qy4fKjxagQL_B-wFUYEdO2hUGeg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/j/P/SWmVpCSYe2ZiGlHFWwmQ/mega.jpeg",
+   "data": "2026-12-11T00:17:16+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/reportagem-da-eptv-vence-categoria-do-26o-premio-feac-de-jornalismo.ghtml",
+   "titulo": "Reportagem da EPTV vence categoria do 26º Prêmio Feac de Jornalismo",
+   "resumo": "A EPTV teve destaque na 26ª edição do Prêmio Fundação Feac de Jornalismo, realizada em Campinas (SP), evento focado no combate à violência de gênero. O repórter Junior Gomes conquistou o primeiro lugar na categoria televisão com o trabalho “Quantas Mais?”, focado em casos de feminicídio. Já na categoria jornalismo online, a equipe do portal g1 Campinas garantiu a segunda colocação. A premiação distribuiu 55 mil reais entre onze categorias avaliadas e obteve recorde histórico de projetos inscritos.",
+   "imagem": "https://s2-g1.glbimg.com/6k_Yt_rLryOEUD8OEgyiAQsV0Qs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/g/LqKDUNTwuNUcXB5cSNiA/design-sem-nome-2026-12-10t204547.449.jpg",
+   "data": "2026-12-10T23:50:05+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/especial-publicitario/western-union/noticia/2026/12/10/transferencia-internacional-como-enviar-dinheiro-para-outros-paises-pelo-celular.ghtml",
+   "titulo": "Transferência internacional: como enviar dinheiro para outros países pelo celular?",
+   "resumo": "O avanço das ferramentas digitais tem facilitado transferências internacionais de recursos para pessoas físicas e jurídicas diretamente por smartphones ou computadores, eliminando o deslocamento até agências físicas. Empresas do setor financeiro, como a Western Union, oferecem serviços de envio e recebimento de dinheiro entre diferentes moedas, permitindo retiradas em contas bancárias, carteiras virtuais ou espécie. A companhia destaca sua presença global em mais de duzentos países, garantindo consultas de opções de câmbio e acompanhamento em tempo real das movimentações financeiras.",
+   "imagem": "https://s2-g1.glbimg.com/AHD2Upw1-WIGfdWBWDWaHm1X2NA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/p/obPPhUTBaiFeWrYOCFpg/gb-08-corridor-destination1.jpg",
+   "data": "2026-12-10T23:45:08+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/cidade-brasileira-inspirada-na-holanda-vence-premio-da-onu-e-entra-para-lista-das-melhores-vilas-turisticas-do-mundo.ghtml",
+   "titulo": "Cidade brasileira inspirada na Holanda vence prêmio da ONU e entra para lista das melhores vilas turísticas do mundo",
+   "resumo": "A cidade de Holambra (SP) conquistou o prêmio Melhores Vilas Turísticas, concedido pela ONU Turismo, integrando a lista global de destinos reconhecidos pela preservação cultural e turismo sustentável. O município é o terceiro do Brasil a receber o selo desde sua criação em 2021, juntando-se a Testo Alto (SC) e Antônio Prado (RS). O anúncio ocorreu durante evento em Buenos Aires, onde Holambra concorreu com outras 268 localidades de diversos países, cumprindo requisitos como ter até 15 mil moradores.",
+   "imagem": "https://s2-g1.glbimg.com/NPRQJs7lg90DzdGLYtISatHthRU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2018/Z/L/LTKarsR9A0w8AZrPVhmQ/foto-2-com-arquitetura-tipica-portal-turistico-da-boas-vindas-a-quem-visita-holambra.jpg",
+   "data": "2026-12-10T22:29:01+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/acusado-matar-esposa-espancada-comprar-cerveja-crime-condenado.ghtml",
+   "titulo": "Acusado de matar esposa espancada e comprar cerveja após crime é condenado a 37 anos de prisão",
+   "resumo": "O Tribunal do Júri condenou Diego Molino da Silva a 37 anos e seis meses de prisão em regime fechado pelo feminicídio da esposa, Yasmim Evely da Silva, de 25 anos. O crime ocorreu em Sumaré (SP), onde a vítima foi espancada e esfaqueada até a morte dentro de casa. Testemunhas acionaram a polícia ao ouvirem gritos e constataram sinais de luta no local. O réu foi detido logo após o assassinato, flagrado comprando cerveja em um mercado. A defesa informou que o acusado decidiu não recorrer da decisão.",
+   "imagem": "https://s2-g1.glbimg.com/4Tqv4cW9lH26-e1dYoJ32uy5dqQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/P/C717GERWq1ZQubTpR8bQ/design-sem-nome.png",
+   "data": "2026-12-10T22:27:46+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/presidente-do-tce-sp-promete-ampliar-uso-de-ia-reforcar-fiscalizacao-e-alerta-prefeitos-para-ano-pre-eleitoral.ghtml",
+   "titulo": "Presidente do TCE-SP promete ampliar uso de IA, reforçar fiscalização e alerta prefeitos para ano pré-eleitoral",
+   "resumo": "Eleito para assumir a presidência do Tribunal de Contas do Estado de São Paulo (TCE-SP), Dimas Ramalho anunciou que pretende expandir o uso de inteligência artificial e novas tecnologias na fiscalização dos gastos públicos. Suas prioridades incluem aumentar o controle sobre concessões rodoviárias e organizações sociais, além de reforçar as orientações a prefeituras no período pré-eleitoral. Ramalho também destacou a necessidade de sanar impasses na gestão e nas previdências municipais paulistas.",
+   "imagem": "https://s2-g1.glbimg.com/AvuwUU5gcLdAJMmg4p34yxjWJ00=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/H/US9knJQQWo5I0xAHVvyw/design-sem-nome-2026-12-10t190047.250.jpg",
+   "data": "2026-12-10T22:25:38+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/corpo-de-jovem-desaparecido-em-corrego-de-campinas-e-encontrado-apos-dois-dias-de-busca.ghtml",
+   "titulo": "Corpo de jovem desaparecido em córrego de Campinas é encontrado após dois dias de buscas",
+   "resumo": "O corpo de Cauã Henrique da Silva Ferreira de Souza, de 18 anos, foi encontrado pelo Corpo de Bombeiros no Rio Capivari, a cerca de sete quilômetros do ponto onde havia desaparecido. O jovem sumiu após entrar no Córrego Piçarrão, em Campinas (SP), para salvar dois adolescentes que se afogavam. Apesar de ter conseguido resgatar com sucesso as outras pessoas que estavam na água, Cauã acabou sendo surpreendido pela forte correnteza e não conseguiu sair do córrego, mobilizando dois dias de buscas.",
+   "imagem": "https://s2-g1.glbimg.com/IVtv2GWVJt96c0QvjACggUEQUg4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/H/Bc5GIfSOCSSpId9wcYlw/foto-desaparecido-cp004ok0-2026-12-09-07-37-11.mxf-snapshot-00.09.457.jpg",
+   "data": "2026-12-10T20:56:11+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/10/itau-recebe-aval-nos-eua-para-abrir-banco-e-aguarda-ultima-autorizacao-para-operar-no-pais.ghtml",
+   "titulo": "Itaú recebe aval nos EUA para abrir banco e aguarda última autorização para operar no país",
+   "resumo": "O Itaú Unibanco obteve a aprovação da agência reguladora americana FDIC (Federal Deposit Insurance Corporation) para constituir um banco comercial nos Estados Unidos. Trata-se de um passo histórico para o maior banco privado da América Latina, que já atua no território americano desde 1979 e havia conquistado o aval preliminar do órgão supervisor OCC em agosto. Agora, para começar a operar efetivamente o Itaú Bank, resta apenas a autorização final do Federal Reserve (Fed), o banco central dos Estados Unidos, ampliando sua oferta internacional de serviços financeiros no mercado exterior.",
+   "imagem": "https://s2-g1.glbimg.com/p1wE1SVbt7CLvsD9tO4CKZW7dbM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/H/7RShsGTmadKQ5K9zMgBg/itau.jpg",
+   "data": "2026-12-10T20:47:28+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pedagoga-escancara-machismo-que-alunas-enfrentam-para-ter-acesso-a-educacao-tiveram-de-esperar-companheiros-morrerem.ghtml",
+   "titulo": "Pedagoga escancara machismo que alunas enfrentam para ter acesso à educação: ‘Tiveram de esperar companheiros morrerem’",
+   "resumo": "A coordenadora pedagógica Romilda Costa Mota, da Educação de Jovens e Adultos (EJA) em Hortolândia (SP), relatou que muitas mulheres só conseguem retomar os estudos na vida adulta após romperem relações marcadas por violência doméstica ou com a morte de companheiros abusivos. O ambiente escolar tem servido como um espaço seguro de acolhimento, no qual alunas identificam situações de agressão sofridas em casa e recebem auxílio jurídico e psicológico para superá-las e garantir o direito básico à educação.",
+   "imagem": "https://s2-g1.glbimg.com/jzXWvI_XLfkYsggFe13foedcb9o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/C/L4vPDOQ8KnukOvAo1XfA/vlcsnap-2026-12-10-16h18m10s657.png",
+   "data": "2026-12-10T19:28:42+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/10/por-que-netflix-youtube-e-redes-sociais-vao-pagar-mais-impostos-no-brasil-e-o-que-isso-muda-pra-voce.ghtml",
+   "titulo": "Por que Netflix, YouTube e redes sociais vão pagar mais impostos no Brasil — e o que isso muda pra você",
+   "resumo": "O Senado aprovou um projeto de lei que regulamenta e taxa plataformas de streaming e redes sociais no Brasil para financiar o Fundo Setorial Audiovisual. Empresas como Netflix, Globoplay, Amazon Prime Video e Disney+ pagarão uma alíquota de 3% sobre o faturamento bruto anual. Além disso, de forma pioneira no cenário global, redes como YouTube, TikTok, Facebook e Instagram também serão taxadas, com cobrança de 0,8%. A medida agora segue para sanção presidencial e entrará em vigor em um ano.",
+   "imagem": "https://s2-g1.glbimg.com/tNBCjUr_lo3Z9JIbTZaqgTUHkhI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/r/N/RxBsqtQfGvBBcnwDL0Aw/netflix.jpg",
+   "data": "2026-12-10T19:09:36+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/10/por-que-netflix-youtube-e-redes-sociais-vao-pagar-mais-impostos-no-brasil-e-o-que-isso-muda-pra-voce.ghtml",
+   "titulo": "Por que Netflix, YouTube e redes sociais vão pagar mais impostos no Brasil — e o que isso muda pra você",
+   "resumo": "O Senado aprovou o projeto de lei que regulamenta plataformas de streaming e redes sociais no Brasil, estabelecendo cobrança de tributos voltados ao Fundo Setorial do Audiovisual para fomentar produções nacionais. Serviços como Netflix, Disney+ e Amazon Prime Video pagarão uma alíquota de 3% sobre a renda bruta anual, após intensas negociações que reduziram a proposta original de 12%. Em medida inédita no mundo, plataformas e redes sociais como YouTube, TikTok e Instagram também serão tributadas, pagando 0,8%. O texto segue para sanção presidencial e entrará em vigor em um ano.",
+   "imagem": "https://s2-g1.glbimg.com/tNBCjUr_lo3Z9JIbTZaqgTUHkhI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/r/N/RxBsqtQfGvBBcnwDL0Aw/netflix.jpg",
+   "data": "2026-12-10T19:09:36+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/carros/noticia/2026/12/10/kits-chineses-ckd-anfavea.ghtml",
+   "titulo": "O impacto dos kits chineses CKD na produção de carros e por que a Anfavea vê risco para o Brasil",
+   "resumo": "A Anfavea alertou para os riscos do aumento de veículos montados no Brasil via kits importados (CKD e SKD), a maioria vinda da China. Entre janeiro e novembro de 2026, dos 190 mil carros a mais produzidos no país, 169 mil vieram desses formatos, enquanto a produção com peças nacionais avançou pouco. Segundo a entidade, esse modelo eleva os números totais da indústria, mas enfraquece a cadeia produtiva local, diminuindo a demanda por autopeças brasileiras e postos de trabalho qualificados no setor automotivo.",
+   "imagem": "https://s2-g1.glbimg.com/sOcl2rpudWYRcmJeG6tEgQD_6ss=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/8/2/6zpzaBS7aDqkrrmemLGg/gwm-horizontal-isf-0046.jpg",
+   "data": "2026-12-10T19:07:45+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/10/deepseek-mira-ipo-de-us-250-bilhoes-e-quer-entrar-para-o-grupo-das-gigantes-da-ia-ate-fevereiro-diz-agencia.ghtml",
+   "titulo": "DeepSeek mira IPO de US$ 250 bilhões e quer entrar para o grupo das gigantes da IA até fevereiro, diz agência",
+   "resumo": "A startup chinesa de inteligência artificial DeepSeek planeja realizar uma oferta pública inicial de ações (IPO) em Xangai até fevereiro de 2027, almejando uma avaliação de cerca de US$ 250 bilhões. A cifra pretendida quase triplica a estimativa anterior de US$ 90 bilhões obtida em outubro. A ambição da empresa se destaca em meio às incertezas globais quanto à monetização da inteligência artificial e aos impactos das restrições impostas pelos Estados Unidos ao fornecimento de chips para o país asiático.",
+   "imagem": "https://s2-g1.glbimg.com/2a9nOmI5QufcqEqkgbcoNFtQ2AQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/t/4/iBTYlxSq2Rt0gNNGFhwA/deepseek.jpg",
+   "data": "2026-12-10T18:26:19+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/10/deepseek-mira-ipo-de-us-250-bilhoes-e-quer-entrar-para-o-grupo-das-gigantes-da-ia-ate-fevereiro-diz-agencia.ghtml",
+   "titulo": "DeepSeek mira IPO de US$ 250 bilhões e quer entrar para o grupo das gigantes da IA até fevereiro, diz agência",
+   "resumo": "A startup chinesa de inteligência artificial DeepSeek planeja abrir seu capital na bolsa de Xangai até o início de fevereiro de 2027, almejando uma avaliação de mercado próxima a US$ 250 bilhões. Se alcançado, o montante representará quase o triplo do valor registrado pela companhia em outubro, quando captou fundos com investidores estatais e privados. A meta ambiciosa surge em meio a incertezas globais no setor de tecnologia, marcado por sanções norte-americanas sobre chips e cobranças por retorno financeiro.",
+   "imagem": "https://s2-g1.glbimg.com/2a9nOmI5QufcqEqkgbcoNFtQ2AQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/t/4/iBTYlxSq2Rt0gNNGFhwA/deepseek.jpg",
+   "data": "2026-12-10T18:26:19+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/carros/noticia/2026/12/10/prazo-extra-cnh.ghtml",
+   "titulo": "Prazo extra para CNH vencida acabou; veja como renovar de graça",
+   "resumo": "Chegou ao fim o prazo estendido concedido aos motoristas brasileiros para renovar a Carteira Nacional de Habilitação (CNH) e a ACC vencidas entre junho e dezembro. Com o encerramento da prorrogação, os condutores voltam a ter até 30 dias para regularizar o documento. As novas regras estabelecem a gratuidade no processo para quem for classificado como \"bom condutor\", exigindo ausência de pontos e infrações nos últimos 12 meses, além de inscrição no cadastro positivo, restando apenas as taxas de exames médicos.",
+   "imagem": "https://s2-g1.glbimg.com/G1w3nTVFe4z-uQJsXo1m5ya-Mlw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/A/fobDk3RxuhAXyq2msKFg/dthgjmhk.png",
+   "data": "2026-12-10T18:22:05+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/10/hacker-onda-nestle-singapura.ghtml",
+   "titulo": "Ataques hackers atingem Nestlé, sistemas de seguro-desemprego dos EUA e aeroporto de Singapura",
+   "resumo": "Uma onda recente de ataques cibernéticos atingiu sistemas públicos e corporativos em várias partes do mundo. Nos Estados Unidos, plataformas de seguro-desemprego de ao menos 17 estados foram prejudicadas, deixando serviços indisponíveis e gerando suspeitas de fraudes. Em Singapura, o aeroporto de Changi confirmou acesso não autorizado a dados de cerca de 1,7 milhão de passageiros. A multinacional Nestlé também relatou invasão a arquivos internos. Embora especialistas alertem sobre o uso crescente de inteligência artificial no cibercrime, não há confirmação do uso da tecnologia nesses casos.",
+   "imagem": "https://s2-g1.glbimg.com/cwrpLmQ02tmiYEDzYIwByXEWQ80=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/l/qLDuspTq2hOfrALAbgWQ/2026-11-26t021147z-237997377-rc2evoaebu5w-rtrmadp-3-sats-aircargo.jpg",
+   "data": "2026-12-10T16:23:06+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/mayday-mayday-mayday-audio-revela-comunicacao-entre-piloto-e-torre-durante-emergencia-em-viracopos.ghtml",
+   "titulo": "'Mayday, mayday, mayday': áudio revela comunicação entre piloto e torre durante emergência em Viracopos",
+   "resumo": "Uma gravação revelou a comunicação entre o piloto de um voo da Azul e a torre de controle do aeroporto de Viracopos, em Campinas (SP), durante um pouso de emergência. Na conversa, o piloto emite o sinal internacional de perigo \"mayday\" três vezes após relatos de fogo no compartimento de carga da aeronave, que seguia rumo ao Rio de Janeiro. A tripulação acionou o sistema extintor a bordo e, após aterrissar com segurança, os bombeiros identificaram fumaça presente no trem de pouso direito.",
+   "imagem": "https://s2-g1.glbimg.com/CC52P4GGs44_QJ_wARjB4FxDZW0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/8/ptiq96SZKRQ96W3aL4jg/voo-azul-1-.png",
+   "data": "2026-12-10T16:10:16+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/10/spacex-anuncia-projeto-de-superinteligencia-artificial-e-preve-us-164-bilhoes-em-investimentos.ghtml",
+   "titulo": "SpaceX anuncia projeto de superinteligência artificial e prevê US$ 164 bilhões em investimentos",
+   "resumo": "A SpaceX anunciou o desenvolvimento de um projeto de inteligência artificial avançada, classificado como superinteligência, focado no fornecimento de soluções voltadas para empresas. A companhia estima que a iniciativa movimentará cerca de US$ 164 bilhões em investimentos na comunidade. Segundo documentos regulatórios, a SpaceX vislumbra um mercado total endereçável de até US$ 28,5 trilhões no setor, com grande foco corporativo, superando o mercado de foguetes. O movimento faz parte de uma estratégia de expansão antes da oferta pública de ações da companhia no mercado financeiro.",
+   "imagem": "https://s2-g1.glbimg.com/EgGWNRNrozmiTTqlu55qlNQlFBU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/2/NrNBB4TRqUxKid1BZCNQ/starship1411.jpg",
+   "data": "2026-12-10T15:52:27+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/10/nestle-confirma-ataque-hacker-contra-a-empresa-criminosos-pediram-resgate-de-80-milhoes-de-dolares.ghtml",
+   "titulo": "Nestlé confirma ataque hacker que comprometeu dados de funcionários, consumidores e parceiros",
+   "resumo": "A Nestlé confirmou ter sido alvo de um ataque hacker que resultou no acesso não autorizado a dados de funcionários, parceiros comerciais e consumidores. De acordo com o comunicado da empresa suíça, foram contratados especialistas externos em segurança cibernética para investigar a profundidade do incidente e dimensionar o volume de dados comprometidos. Apesar da violação, a multinacional garantiu que aplicou medidas imediatas de contenção e que suas operações industriais e comerciais seguem funcionando sem qualquer interrupção. O caso segue sob apuração técnica.",
+   "imagem": "https://s2-g1.glbimg.com/wHW9-W1afcXm9mbGZtMlRK7M38Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/W/dN7rsvRp6hkVvZMUwoXg/2026-02-19t091741z-885484640-rc2wojac1722-rtrmadp-3-nestle-results.jpg",
+   "data": "2026-12-10T12:56:42+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/10/caixa-bolsa-instabilidade.ghtml",
+   "titulo": "App da Caixa fora do ar? Usuários relatam instabilidade em dia de pagamento unificado do Bolsa Família",
+   "resumo": "Usuários relataram instabilidade e falhas de funcionamento no aplicativo da Caixa Econômica Federal nesta quinta-feira, coincidindo com a data de pagamento unificado do benefício Bolsa Família. De acordo com a plataforma de monitoramento Downdetector, foram registradas mais de mil reclamações logo pela manhã, diminuindo ao longo da tarde. Em resposta formal aos questionamentos, o banco estatal confirmou a oscilação em seus sistemas digitais, informou que algumas funcionalidades foram afetadas e declarou que suas equipes trabalham para a normalização do serviço.",
+   "imagem": "https://s2-g1.glbimg.com/DJoLLLhnCmvy7Q0gYqUscWOEQyM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/W/mDs2TbQJGIh5nzQUAagA/edicao-imagens-g1-26-.jpg",
+   "data": "2026-12-10T12:53:53+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/10/dario-amodei-e-eleito-a-pessoa-do-ano-pela-revista-time.ghtml",
+   "titulo": "Dario Amodei, criador da IA Claude, é eleito a Pessoa do Ano pela revista 'Time'",
+   "resumo": "Dario Amodei, CEO da Anthropic e criador da inteligência artificial Claude, foi eleito a Pessoa do Ano de 2026 pela revista norte-americana Time. Amodei fundou a empresa em 2021 com sua irmã, Daniela Amodei, e outros ex-executivos do setor. A publicação destacou seu perfil como uma liderança de destaque que, ao mesmo tempo em que comanda uma das companhias que mais crescem no mundo e aposta nos avanços da tecnologia em áreas como a saúde, alerta frequentemente sobre os riscos de a IA sair do controle.",
+   "imagem": "https://s2-g1.glbimg.com/0nfieQVLwdi8ODbo1Ss10Rmir58=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/N/s4JMSzT0y9wRv0Mm9wgQ/dario-amodei-time-1200.jpg",
+   "data": "2026-12-10T12:50:50+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/10/chatgpt-foi-o-app-gratuito-mais-baixado-no-iphone-no-brasil-veja-a-lista-completa.ghtml",
+   "titulo": "ChatGPT foi o app gratuito mais baixado no iPhone no Brasil em 2026; veja a lista completa",
+   "resumo": "O ChatGPT liderou o ranking dos aplicativos gratuitos mais baixados no iPhone no Brasil em 2026, de acordo com relatório divulgado pela Apple. A ferramenta de inteligência artificial também garantiu o topo da lista nos Estados Unidos. No cenário nacional, os aplicativos WhatsApp, TikTok, Instagram e Gov.br completaram as cinco primeiras colocações. O Google destacou-se com cinco ferramentas no levantamento da App Store, tendo o Gemini na sexta posição, além do YouTube, Google, Gmail e Google Maps.",
+   "imagem": "https://s2-g1.glbimg.com/XCIl_3rngt5cjlIzXr7zstIaqMU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/S/TI4uLoTRC9lh06Nkqehg/aerps-com-t64qnuifdn8-unsplash.jpg",
+   "data": "2026-12-10T11:47:27+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/10/um-ano-apos-restricao-de-redes-sociais-para-menores-de-16-anos-na-australia-estudo-mostra-que-maioria-dos-adolescentes-ainda-navega-nelas.ghtml",
+   "titulo": "Um ano após restrição de redes sociais para menores de 16 anos na Austrália, estudo mostra que maioria dos adolescentes ainda navega nelas",
+   "resumo": "Um estudo publicado na revista científica JAMA Pediatrics revelou que a lei da Austrália que restringe o uso de redes sociais por menores de 16 anos teve impacto limitado após quase um ano em vigor. A pesquisa comparou adolescentes antes e durante os primeiros oito meses da proibição, identificando que o tempo médio gasto nas plataformas praticamente não se alterou, com 91% dos entrevistados sem relatar mudanças nos seus hábitos, apesar da remoção de 1,5 milhão de contas feita pela Meta no país.",
+   "imagem": "https://s2-g1.glbimg.com/rn1ZcSZQbmWoaroyLHHOOzE86I4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/n/A/wPhuOzSeS1AILQwG1BBA/2025-12-04t042158z-2119742456-rc2d1iab9ek4-rtrmadp-3-australia-socialmedia.jpg",
+   "data": "2026-12-10T05:00:00+00:00"
+  },
   {
    "fonte": "g1 · Geral",
    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/senado-aprova-proposta-que-fixa-aliquota-da-cbs-em-105percent-em-2027.ghtml",
@@ -1270,74 +1550,29 @@
    "resumo": "O presidente da Nvidia, Jensen Huang, foi ouvido no Senado dos Estados Unidos em meio a um escândalo que engloba suspeitas de espionagem e a rivalidade tecnológica com a China. O caso trata de uma relação com uma empresária chinesa, gerando preocupações de segurança nacional pelo fato de a empresa produzir chips vitais para a inteligência artificial. O episódio analisa os impactos dessa disputa geopolítica pelo controle tecnológico e como a tensão entre as duas potências pode afetar outros países.",
    "imagem": "https://s2-g1.glbimg.com/eST-fjbfVOtRL7983dWF5hu94jc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/t/xdZBW3RWeDC1x52jcijA/2026-11-24t130310z-1-lynxnpeman147-rtroptp-4-nvidia-ceo-taiwan.jpg",
    "data": "2026-12-04T03:30:00+00:00"
-  },
-  {
-   "fonte": "g1 · Tecnologia",
-   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/03/justica-discord-lives.ghtml",
-   "titulo": "Justiça autoriza Discord a retomar lives para maiores de 18 anos",
-   "resumo": "A Justiça Federal autorizou o Discord a retomar as transmissões ao vivo no Brasil exclusivamente para maiores de 18 anos, após quatro meses de suspensão determinada pela ANPD. A restrição havia sido imposta depois da exibição da morte de uma adolescente na plataforma. Para reativar o serviço, o aplicativo terá de implementar sistemas rigorosos de verificação etária, sob pena de multas severas caso novas infrações contra crianças e adolescentes sejam registradas em suas transmissões ao vivo.",
-   "imagem": "https://s2-g1.glbimg.com/G9FqRhGEi6XbpjI7aPBEXs4fnMY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/8/buPHArRkWwcvnTMZussQ/discord-1200.jpg",
-   "data": "2026-12-04T00:22:06+00:00"
-  },
-  {
-   "fonte": "g1 · Tecnologia",
-   "link": "https://g1.globo.com/pr/parana/noticia/2026/12/03/seed-processo-anpd-reconhecimento-facial-frequencia-escolar.ghtml",
-   "titulo": "Secretaria de Educação do Paraná é alvo de processo administrativo da ANPD por uso de reconhecimento facial dos estudantes para registrar frequência",
-   "resumo": "A Agência Nacional de Proteção de Dados (ANPD) instaurou um Processo Administrativo Sancionador contra a Secretaria de Estado da Educação do Paraná (Seed) para investigar possíveis violações à LGPD no uso de reconhecimento facial para controle de frequência escolar. O governo estadual tem até 15 de dezembro para apresentar defesa. Em resposta, a Seed afirmou que os dados biométricos do projeto-piloto eram criptografados, que as imagens não ficavam salvas e que o serviço foi descontinuado em junho deste ano.",
-   "imagem": "https://s2-g1.glbimg.com/k1r97kYgoSH-PPAkMYZHKCWIqh8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/R/vwtVj6Rfm3Buhm1Ehpiw/reconhecimento-facial-escolas-parana.jpg",
-   "data": "2026-12-03T23:42:39+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/noticia/2026/12/03/mulher-morre-na-zona-oeste-do-rio.ghtml",
-   "titulo": "Mulher morre após se engasgar durante almoço na Zona Oeste do Rio",
-   "resumo": "Uma mulher de 60 anos, identificada como Katia da Silva Freitas, morreu após se engasgar enquanto almoçava em um estabelecimento comercial no calçadão de Campo Grande, na Zona Oeste do Rio de Janeiro. A família contesta as circunstâncias do socorro e aponta suposta demora no atendimento. A loja informou que prestou os primeiros socorros de imediato e acionou o resgate. O caso foi registrado na 35ª DP e o corpo encaminhado ao IML para investigação das causas.",
-   "imagem": "https://s2-g1.glbimg.com/SW24AzL_xRDp1AgIwvn-sdCbj0U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/R/g/U9APY7RReBUc15YaxKfA/regiao-epigastrica.png",
-   "data": "2026-12-03T10:53:31+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/mg/centro-oeste/ao-vivo/tv-integracao-de-divinopolis-ao-vivo-assista-aos-telejornais.ghtml",
-   "titulo": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
-   "resumo": "A TV Integração de Divinópolis disponibiliza a transmissão ao vivo de sua programação de telejornais para os telespectadores acompanharem as principais notícias e coberturas jornalísticas da região. O conteúdo permite o acesso às transmissões diárias com informações locais sobre fatos de destaque, utilidade pública e prestação de serviços por meio dos canais oficiais e plataformas da emissora regional.",
-   "imagem": null,
-   "data": "2026-12-03T10:52:16+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/03/homem-aranha-um-novo-novo-dia-e-o-nascimento-de-cristo-zero-dc-estreiam-nos-cinemas-da-paraiba.ghtml",
-   "titulo": "‘Homem-Aranha: Um (Novo) Novo Dia’ e ‘O Nascimento de Cristo: Zero D.C.’ estreiam nos cinemas da Paraíba",
-   "resumo": "Dois novos longas chegam aos cinemas da Paraíba nesta quinta-feira: a versão estendida de 'Homem-Aranha: Um (Novo) Novo Dia' e o suspense histórico 'O Nascimento de Cristo: Zero D.C.', dirigido por Alejandro Monteverde. A reexibição do filme do herói traz cerca de dez minutos inéditos, retorno de personagens e cena pós-créditos. As estreias ocorrem em salas de cidades como João Pessoa, Campina Grande, Guarabira, Remígio e Patos.",
-   "imagem": "https://s2-g1.glbimg.com/7k-vhA3Zbsv7T3hbOBx0M974QpM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/h/iEWK5BTx2Iv57SdwJ4qw/fotos-da-agenda-20-.jpg",
-   "data": "2026-12-03T10:52:04+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/03/policia-prende-um-dos-suspeitos-de-amarrar-amordacar-e-matar-homem-em-apartamento-da-zona-leste-de-sp.ghtml",
-   "titulo": "Polícia prende um dos suspeitos de amarrar, amordaçar e matar homem em apartamento da Zona Leste de SP",
-   "resumo": "A Polícia Civil prendeu um homem suspeito de envolvimento na morte de Marllon França, de 39 anos, encontrado amarrado e amordaçado dentro de seu apartamento na Zona Leste de São Paulo. Segundo as investigações, o detido confessou o crime, que é tratado como latrocínio, já que pertences foram levados. Imagens mostram que a vítima foi abordada por dois homens encapuzados ao sair para jogar o lixo. A prisão temporária foi decretada.",
-   "imagem": "https://s2-g1.glbimg.com/H5D8kKBv5DSxJfNnkpmEtp1an1M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/1/NRuWgFRpWJYB0WFRyCuA/fotojet-2026-12-03t064436.983.jpg",
-   "data": "2026-12-03T10:51:56+00:00"
   }
  ],
  "bloqueados": [
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
   "https://g1.globo.com/fantastico/noticia/2026/11/29/tecnica-enfermagem-agride-idoso-alzheimer.ghtml",
-  "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
   "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
-  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
+  "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
   "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
+  "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
+  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
   "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
   "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
   "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
   "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
   "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
-  "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
   "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
-  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml"
+  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/10/nando-reis-ivete-sangalo-ferrugem-e-pixote-veja-o-que-fazer-em-campinas-e-regiao.ghtml"
  ]
 }
