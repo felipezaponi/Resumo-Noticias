@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T19:28:56.422834+00:00",
+ "atualizado_em": "2026-12-17T01:53:42.398978+00:00",
  "fontes": [
   "g1 · Geral",
   "g1 · Campinas",
@@ -15,6 +15,102 @@
   "r/PathOfExile2"
  ],
  "itens": [
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/16/quatro-estados-americanos-entraram-na-justica-contra-as-maiores-empresas-de-tecnologia-do-mundo.ghtml",
+   "titulo": "Quatro estados americanos entraram na Justiça contra as maiores empresas de tecnologia do mundo",
+   "resumo": "Quatro estados dos Estados Unidos acionaram a Justiça contra nove grandes empresas de tecnologia, incluindo OpenAI, Google, Meta e DeepSeek, exigindo a paralisação temporária no avanço dos modelos de inteligência artificial mais sofisticados. Os procuradores-gerais alertam para o perigo de incidentes graves e ataques cibernéticos contra infraestruturas essenciais, como redes de energia e hospitais. A ação judicial cobra a criação de mecanismos independentes de auditoria e maior transparência antes da continuidade dos projetos.",
+   "imagem": "https://s2-g1.glbimg.com/PSC5gF4lIkC7knJ_g0oP1xgmEX4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/M/73NZSHSDWrvcoZYMepFQ/globo-canal-4-20261216-2000-frame-149562.jpeg",
+   "data": "2026-12-17T01:35:00+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/sc/santa-catarina/edicao/2026/12/16/videos-nsc-noticias-de-quarta-feira-16-de-dezembro-de-2026.ghtml",
+   "titulo": "VÍDEOS: NSC Notícias de quarta-feira, 16 de dezembro de 2026",
+   "resumo": "A edição do telejornal NSC Notícias reúne as reportagens e os acontecimentos de maior destaque ocorridos em Santa Catarina ao longo do dia. O material audiovisual disponibilizado pelo portal compila as principais informações de interesse público da região, cobrindo temas locais essenciais como segurança pública, economia regional, serviços e os fatos que mobilizaram as comunidades catarinenses na data correspondente.",
+   "imagem": "https://s2-g1.glbimg.com/60IQXY-gGcD_oawIdIh068QCDe4=/s01.video.glbimg.com/deo/vi/16/08/15340816",
+   "data": "2026-12-17T01:34:49+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/16/fuzil-armas-projeteis-apreendidos-casa-cac-medida-protetiva-joinville.ghtml",
+   "titulo": "Fuzil e mais 7 armas, além de 1,6 mil projéteis, são apreendidos em casa de CAC após medida protetiva em SC",
+   "resumo": "A Polícia Civil de Santa Catarina apreendeu oito armas de fogo, incluindo um fuzil, dois revólveres, duas pistolas, duas carabinas e um rifle, além de mais de 1,6 mil projéteis na residência de um colecionador, atirador desportivo e caçador (CAC) em Joinville. A operação foi realizada para cumprir um mandado de busca decorrente de um pedido de medida protetiva feito pela companheira do investigado, que relatou sofrer violência psicológica. Apesar de legalizado, o armamento foi recolhido para garantir a proteção da vítima.",
+   "imagem": "https://s2-g1.glbimg.com/O7R14OUEbEhjnF7mRb14lBNDDog=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/W/PBAWd1T6iwxBOzuS4b6w/armas-joinville.jpeg",
+   "data": "2026-12-17T01:28:29+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/16/senado-aprova-projeto-de-lei-que-cria-regras-economicas-para-aumentar-a-concorrencia-do-mercado-digital.ghtml",
+   "titulo": "Senado aprova projeto de lei que cria regras econômicas para aumentar a concorrência do mercado digital",
+   "resumo": "O Senado Federal aprovou um projeto de lei que estabelece diretrizes econômicas para ampliar a concorrência no mercado digital e combater monopólios exercidos por grandes empresas de tecnologia no Brasil. A proposta, que já havia passado pela Câmara dos Deputados, foca exclusivamente na regulação econômica e nos direitos do consumidor, sem abordar controle de conteúdo. Entre as principais medidas está a criação de uma superintendência especializada dentro do Cade para fiscalizar os critérios algorítmicos dessas plataformas.",
+   "imagem": "https://s2-g1.glbimg.com/As400QHOnvFvEtq_2AdukZM0NZ8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/k/ZBEqucTQ6ckupAMUkbxA/globo-canal-4-20261216-2000-frame-135945.jpeg",
+   "data": "2026-12-17T01:28:27+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/16/resumao-diario-do-jn-temporal-provoca-caos-em-sp-deixa-carros-submersos-e-causa-mais-de-mil-quilometros-de-congestionamento-senado-aprova-projeto-que-cria-regras-economicas-para-aumentar-a-concorrencia-do-mercado-digital.ghtml",
+   "titulo": "Resumão diário do JN: temporal provoca caos em SP, deixa carros submersos e causa mais de mil quilômetros de congestionamento; Senado aprova projeto que cria regras econômicas para aumentar a concorrência do mercado digital",
+   "resumo": "Um forte temporal causou grande impacto em São Paulo, provocando mais de mil quilômetros de congestionamento, inundações de veículos e isolamento de moradores, com alerta extremo emitido pela Defesa Civil. Na esfera legislativa federal, o Congresso Nacional aprovou medidas que buscam regular a livre concorrência entre grandes corporações de tecnologia (big techs), garantindo portabilidade de dados e interoperabilidade aos usuários. Além disso, a Câmara avançou com projeto sobre serviços bancários.",
+   "imagem": "https://s2-g1.glbimg.com/TdgdJdEM3JRrBbaV1hw7IRhavzk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/g/K/veduPgSMS9lmE0MbwC1Q/resumao-jn-capa.png",
+   "data": "2026-12-17T01:20:56+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/16/assembleia-aprova-orcamento-de-r-213-bilhoes-para-o-tocantins-em-2027.ghtml",
+   "titulo": "Assembleia aprova orçamento de R$ 21,3 bilhões para o Tocantins em 2027",
+   "resumo": "A Assembleia Legislativa do Tocantins aprovou a Lei Orçamentária Anual para 2027, totalizando R$ 21,32 bilhões, valor R$ 1,81 bilhão maior do que o orçamento de 2026. A proposta seguiu para sanção governamental e será administrada na gestão que se inicia em janeiro de 2027. O montante divide-se entre R$ 13,48 bilhões para o Orçamento Fiscal, que abrange serviços públicos, salários e investimentos em infraestrutura e segurança, e R$ 7,84 bilhões voltados à Seguridade Social, saúde e previdência.",
+   "imagem": "https://s2-g1.glbimg.com/1KtLpMEqbgJaZpBWMKKK381yVGo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/q/wFUMZYT46IG8XT4IZFwg/copia-de-modelo-foto-fundo-borrado-69-.png",
+   "data": "2026-12-17T01:17:45+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/16/mulheres-dedicam-quase-o-dobro-do-tempo-dos-homens-as-tarefas-domesticas-aponta-ibge.ghtml",
+   "titulo": "Mulheres dedicam quase o dobro do tempo dos homens às tarefas domésticas, aponta IBGE",
+   "resumo": "Dados divulgados pelo IBGE indicam uma expressiva desigualdade de gênero na divisão dos afazeres domésticos no Brasil. O levantamento revela que as mulheres dedicam quase o dobro do tempo dos homens às tarefas não remuneradas de casa, somando cerca de três horas diárias contra pouco mais de uma hora e meia despendida por eles. A pesquisa evidencia que essa sobrecarga se mantém elevada mesmo entre mulheres inseridas no mercado de trabalho formal, para as quais a rotina doméstica consome mais de 18 horas semanais.",
+   "imagem": "https://s2-g1.glbimg.com/0O_UpNcpDuMMrrzpHbBKAhXj3kQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/m/S4QhCFS3OAIEKRf8ODYg/globo-canal-4-20261216-2000-frame-112047.jpeg",
+   "data": "2026-12-17T01:11:15+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/16/projeto-mapeia-100-hectares-em-coari-para-implantacao-de-sistemas-agroflorestais-no-amazonas.ghtml",
+   "titulo": "Projeto mapeia 100 hectares em Coari para implantação de sistemas agroflorestais no Amazonas",
+   "resumo": "O Projeto Costa do Juçara concluiu o levantamento de 100 hectares de terras rurais em Coari, no Amazonas, voltados à implementação de Sistemas Agroflorestais (SAFs). A etapa técnica permite avaliar as particularidades do solo e orientar os produtores sobre as espécies agrícolas e árvores nativas mais adequadas para o plantio. A iniciativa tem como objetivo recuperar áreas degradadas, impulsionar a diversificação da produção agropecuária local e fomentar a recomposição da cobertura vegetal na região amazônica.",
+   "imagem": "https://s2-g1.glbimg.com/cDwAxfXy03c4e634lCFk8Tl68gY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/D/tYSl8oSV2BlPcpTF4VEA/costa-do-jucara.jpg",
+   "data": "2026-12-17T01:07:58+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/16/lei-das-big-techs-torna-possivel-trocar-de-plataforma-levando-as-informacoes-acumuladas.ghtml",
+   "titulo": "Lei das big techs: Portabilidade permite levar dados entre redes",
+   "resumo": "O projeto de lei das big techs prevê a portabilidade e a interoperabilidade de dados, permitindo que consumidores e pequenos empresários transfiram suas informações de uma plataforma para outra sem perder seu histórico. A proposta visa aumentar a concorrência no mercado digital e dar maior liberdade de escolha aos usuários brasileiros, grandes consumidores de tecnologia. Medidas semelhantes já operam na União Europeia, onde há comunicação entre diferentes aplicativos e migração de buscas.",
+   "imagem": "https://s2-g1.glbimg.com/eADcnyKvVQBLgM45T_OCjbNe2FY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/K/L6iACBSJ2QhFAc47mq0Q/globo-canal-4-20261216-2000-frame-143645.jpeg",
+   "data": "2026-12-17T01:02:07+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/16/lotafacil-3856-cinco-apostas-de-mt-acertam-14-numeros-e-ganham-ate-r-28-mil.ghtml",
+   "titulo": "Lotáfacil 3856: cinco apostas de MT acertam 14 números e ganham até R$ 2,8 mil",
+   "resumo": "No concurso 3856 da Lotofácil, cinco apostas realizadas em Mato Grosso acertaram 14 dos 15 números sorteados, garantindo prêmios que variam de R$ 1,4 mil a R$ 2,8 mil. Os jogos contemplados foram de Guarantã do Norte, Rondonópolis e Várzea Grande, este último em formato de bolão. Em todo o país, 241 apostas acertaram 14 dezenas, enquanto um bilhete único do Rio de Janeiro faturou o prêmio principal de mais de R$ 1,1 milhão com 15 acertos. A Lotofácil premia apostadores a partir de 11 acertos.",
+   "imagem": "https://s2-g1.glbimg.com/bx77Bvf7OUj0LB_0AVRAt8Nhcvw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/k/XjWWbsSw2eKWY4E5RBsA/edicao-imagens-g1-11-.png",
+   "data": "2026-12-17T01:00:58+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/16/vitima-importunacao-sexual-prefeito-ms-gravida-versao-confirmada-policia.ghtml",
+   "titulo": "Vítima de importunação sexual de prefeito do MS está grávida e teve versão confirmada pela polícia",
+   "resumo": "A recepcionista de um hotel em Jaguariúna que denunciou o prefeito de Ivinhema, Juliano Ferro, por importunação sexual está grávida e teve seu relato confirmado por imagens de câmeras de segurança. Segundo a Polícia Militar, o político tentou beijar a jovem de 23 anos à força em um quarto e depois a perseguiu seminu pelos corredores da recepção. O prefeito foi detido em flagrante, mas publicou um vídeo nas redes sociais negando as acusações feitas pela funcionária do estabelecimento.",
+   "imagem": "https://s2-g1.glbimg.com/B_EH31jNB5PewralNuhIQ6bNR4U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/E/jsKrlRQbqbDLCmeYXUMw/img-1573.mov-snapshot-00.03.357.jpg",
+   "data": "2026-12-16T23:12:20+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/16/um-pouso-ou-decolagem-a-cada-4-minutos-viracopos-preve-57-mil-operacoes-entre-natal-e-ano-novo.ghtml",
+   "titulo": "Um pouso ou decolagem a cada 4 minutos: Viracopos prevê 5,7 mil operações entre Natal e Ano Novo",
+   "resumo": "O Aeroporto Internacional de Viracopos, localizado em Campinas, estima realizar 5.768 pousos e decolagens durante o período de fim de ano, entre 18 de dezembro e 4 de janeiro. O fluxo previsto equivale a uma operação a cada quatro minutos e meio, representando um aumento de 9,8% em relação ao ano anterior. Ao todo, a concessionária espera movimentar cerca de 603 mil passageiros, tendo como principais destinos capitais brasileiras, cidades do interior paulista e voos aos EUA e à Europa.",
+   "imagem": "https://s2-g1.glbimg.com/m_jugPmzE2cLFXYuX5SjvSgNYNU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/z/JkS2B8Rve1TTTrBBmboQ/movimentacao-pax-mauricio-simionato.jpg",
+   "data": "2026-12-16T21:14:42+00:00"
+  },
   {
    "fonte": "g1 · Tecnologia",
    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/muse-agente-de-ia-da-meta-ganha-voz-em-portugues-no-brasil.ghtml",
@@ -1486,232 +1582,32 @@
    "resumo": "Um estudo publicado na revista científica JAMA Pediatrics revelou que a lei da Austrália que restringe o uso de redes sociais por menores de 16 anos teve impacto limitado após quase um ano em vigor. A pesquisa comparou adolescentes antes e durante os primeiros oito meses da proibição, identificando que o tempo médio gasto nas plataformas praticamente não se alterou, com 91% dos entrevistados sem relatar mudanças nos seus hábitos, apesar da remoção de 1,5 milhão de contas feita pela Meta no país.",
    "imagem": "https://s2-g1.glbimg.com/rn1ZcSZQbmWoaroyLHHOOzE86I4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/n/A/wPhuOzSeS1AILQwG1BBA/2025-12-04t042158z-2119742456-rc2d1iab9ek4-rtrmadp-3-australia-socialmedia.jpg",
    "data": "2026-12-10T05:00:00+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/senado-aprova-proposta-que-fixa-aliquota-da-cbs-em-105percent-em-2027.ghtml",
-   "titulo": "Senado aprova proposta que fixa alíquota da CBS em 10,5% em 2027",
-   "resumo": "A Comissão de Assuntos Econômicos do Senado aprovou o relatório que fixa em 10,5% a alíquota da Contribuição sobre Bens e Serviços (CBS) para 2027. O novo tributo sobre consumo integra a reforma tributária e o percentual aprovado ficou abaixo dos 11,3% calculados anteriormente pelo TCU. O acordo com a equipe econômica baseou-se na redução estimada de perdas por fraudes e inadimplência. O texto segue para análise do plenário do Senado.",
-   "imagem": "https://s2-g1.glbimg.com/w-doBdLPEHJlwDUHIbTdWZWtnZk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/H/jEd82tT4uoLI078mjBVw/videoframe-6001650.png",
-   "data": "2026-12-09T23:47:35+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/09/homens-arrombam-patio-de-veiculos-para-furtar-bicicletas-eletricas-e-sao-detidos-em-pirapora.ghtml",
-   "titulo": "Homens arrombam pátio de veículos para furtar bicicletas elétricas e são detidos em Pirapora",
-   "resumo": "Três homens foram detidos pela Polícia Militar em Pirapora após arrombarem um pátio credenciado de veículos para furtar bicicletas elétricas. Os suspeitos cortaram o alarme e romperam cadeados, mas foram flagrados por câmeras de segurança. O vigilante acionou a polícia, que cercou o local e impediu a fuga. Dois homens foram presos em flagrante e um menor foi apreendido, além de recolhidos um alicate e uma réplica de arma de fogo.",
-   "imagem": "https://s2-g1.glbimg.com/_E77wy7pePhOu943lj7oMEgui5M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/C/D4e5J1TOOljFGBMHQ92A/whatsapp-image-2026-12-09-at-15.30.23.jpeg",
-   "data": "2026-12-09T23:44:48+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/09/jacare-acu-gigante-e-segurado-por-ribeirinhos-dentro-de-rio-no-amazonas-vamos-comer-ele-agora.ghtml",
-   "titulo": "Jacaré-açu gigante é segurado por ribeirinhos dentro de rio no Amazonas: 'Vamos comer ele agora'",
-   "resumo": "Um vídeo gravado no interior do Amazonas viralizou ao mostrar dois ribeirinhos imobilizando um jacaré-açu de cerca de 4,5 metros e 200 quilos dentro de um rio. O autor da gravação relatou que o réptil teria tentado atacar um integrante do grupo e afirmou que pretendiam abater e consumir a carne do animal. Até o momento, não foram confirmados o local exato da ocorrência nem manifestações oficiais de órgãos ambientais sobre o caso.",
-   "imagem": "https://s2-g1.glbimg.com/XoxKjEjPYTPStIyKWclFL-NpzBo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/y/F8fkcAR72EDHS4jiLSbA/g1-ribeirinhos-jacare-gigante.jpg",
-   "data": "2026-12-09T23:42:05+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/09/cldf-aprova-projeto-que-autoriza-federalizacao-ou-privatizacao-do-brb.ghtml",
-   "titulo": "Câmara do DF aprova projeto que abre caminho para federalização do BRB",
-   "resumo": "A Câmara Legislativa do Distrito Federal aprovou em primeiro turno uma proposta de emenda à Lei Orgânica que autoriza a transferência do controle acionário do Banco de Brasília (BRB). O projeto estabelece a federalização como via preferencial, mas abre margem para a privatização caso as negociações com a União não avancem. Parlamentares da oposição criticaram a iniciativa apontando falta de garantias de emprego para os funcionários.",
-   "imagem": "https://s2-g1.glbimg.com/h17vyzc6LoqFRR6BDj14acDfS5c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/x/DluzHPQnKvygDxMN56AQ/globo-canal-4-20260331-1600-frame-415460.jpeg",
-   "data": "2026-12-09T23:41:34+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-quarta-feira-9-de-dezembro-de-2026.ghtml",
-   "titulo": "VÍDEOS: Jornal do Acre 2ª Edição desta quarta-feira, 9 de dezembro de 2026",
-   "resumo": "A página disponibiliza a íntegra e os vídeos das reportagens exibidas no Jornal do Acre 2ª Edição de quarta-feira. O telejornal reúne a cobertura dos principais acontecimentos, notícias locais, serviços e fatos de destaque ocorridos no estado do Acre ao longo do dia, permitindo ao público acompanhar os desdobramentos dos temas em formato audiovisual.",
-   "imagem": "https://s2-g1.glbimg.com/afFEjcpIHndBdmQWeOEg7r7uXJI=/s01.video.glbimg.com/deo/vi/58/22/15322258",
-   "data": "2026-12-09T23:38:16+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/09/cp-que-investiga-concessao-do-lixo-em-bauru-aprova-relatorio-e-recomenda-cassacao-de-suellen-rosim.ghtml",
-   "titulo": "CP que investiga concessão do lixo em Bauru aprova relatório e recomenda cassação de Suéllen Rosim",
-   "resumo": "A Comissão Processante da Câmara Municipal de Bauru aprovou o relatório final que pede a cassação da prefeita Suéllen Rosim, em meio a investigações sobre irregularidades no contrato de concessão do lixo, estimado em R$ 5,2 bilhões por 30 anos. A decisão foi tomada por 2 votos a 1. O caso agora segue para julgamento em plenário, onde os vereadores votarão de forma nominal sobre as três acusações apresentadas.",
-   "imagem": "https://s2-g1.glbimg.com/GHiFLpx0QWgSE2IuD6Fz1fBv-34=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/z/1xDYKZS3Wn8KDap1H9ww/img-5712-frame-270.jpeg",
-   "data": "2026-12-09T23:34:31+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
-   "titulo": "Senado discute PEC que prevê corte de emendas parlamentares e redução de gastos públicos",
-   "resumo": "O Senado inicia a discussão e votação da PEC do novo pacote fiscal, voltada à contenção de gastos públicos e ao controle da dívida do governo. O projeto prevê a ativação de gatilhos fiscais que incluem a redução de despesas com emendas parlamentares, ponto que segue sob negociação com o Congresso. A estimativa oficial é gerar uma contenção de R$ 78,4 bilhões em 2027 e quase R$ 298 bilhões até 2030.",
-   "imagem": null,
-   "data": "2026-12-09T23:33:53+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
-   "titulo": "Senado discute PEC que prevê corte de emendas parlamentares e redução de gastos públicos",
-   "resumo": "O Senado Federal iniciou a votação da Proposta de Emenda à Constituição (PEC) que integra o novo pacote de ajuste fiscal do governo para conter o endividamento público. A proposta institui gatilhos de corte de despesas, atingindo repasses de emendas parlamentares caso metas financeiras sejam descumpridas. A equipe econômica projeta uma redução de gastos de R$ 78,4 bilhões para o ano de 2027 e um impacto fiscal acumulado de R$ 297,8 bilhões até 2030. Caso seja chancelado pelos senadores, o texto seguirá para avaliação na Câmara dos Deputados.",
-   "imagem": null,
-   "data": "2026-12-09T23:33:53+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/09/suspeito-de-matar-homem-preso.ghtml",
-   "titulo": "Suspeito de matar homem por furto de chinelos e desodorante é preso no litoral do PI",
-   "resumo": "Um homem de 40 anos foi preso temporariamente em Parnaíba, no litoral do Piauí, suspeito de assassinar Andrajano Gomes de Andrade. O homicídio teria sido motivado pelo suposto furto de um desodorante e de um par de chinelos da loja do acusado. O corpo da vítima foi localizado com marcas de tiros na cabeça às margens de uma estrada vicinal, e a polícia segue investigando se houve participação de outras pessoas.",
-   "imagem": "https://s2-g1.glbimg.com/Zjra-oJOlTyHZMIaBMuiTqzwjK8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/B/9XPS3IRq6C3UW2coaQZw/edicao-imagens-g1-88-.jpg",
-   "data": "2026-12-09T23:33:40+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/09/mogi-das-cruzes-alagamento-apos-alerta-da-defesa-civil.ghtml",
-   "titulo": "Mogi das Cruzes registra pontos de alagamento após alerta da Defesa Civil",
-   "resumo": "Fortes chuvas atingiram Mogi das Cruzes e causaram pontos de alagamento na tarde desta quarta-feira, após alertas emitidos pela Defesa Civil sobre temporais com raios e ventos. Bairros como Jardim Santos Dumont e Jardim Náutico tiveram vias tomadas pela água, cobrindo calçadas e dificultando o tráfego de pedestres e veículos. O município registrou 38,4 milímetros de precipitação entre as 16h e as 19h. Cidades vizinhas do Alto Tietê, como Biritiba Mirim e Suzano, também registraram elevados volumes de chuva durante o mesmo período.",
-   "imagem": "https://s2-g1.glbimg.com/kaPKMTESMP8f1PuVZEmT5aDuEiI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/6/LNaHEWT7AHLMCjEAtzuw/montagem-2-fotos-1920x1080-9-.jpg",
-   "data": "2026-12-09T23:33:18+00:00"
-  },
-  {
-   "fonte": "g1 · Campinas",
-   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/reforma-da-previdencia-na-vespera-da-votacao-final-campinas-altera-regra-de-transicao-por-pontos-veja-o-que-muda.ghtml",
-   "titulo": "Reforma da Previdência: na véspera da votação final, Campinas altera regra de transição por pontos; veja o que muda",
-   "resumo": "Na véspera da votação definitiva da reforma da Previdência dos servidores públicos municipais, a Prefeitura de Campinas anunciou uma alteração na proposta. A gestão municipal decidiu reduzir em cinco pontos a pontuação mínima exigida na regra de transição por pontos para a concessão da aposentadoria. O acordo foi costurado com vereadores, representantes sindicais e o conselho do instituto de previdência local. A alteração será formalizada por emenda parlamentar, enquanto servidores contrários mantêm pressão contra o projeto.",
-   "imagem": "https://s2-g1.glbimg.com/Unr9HWxva2fCQ0o4rfYKeUat_T4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/c/W/T4ZnpeQuOqmGZZQAac2w/predio-camprev.jpg",
-   "data": "2026-12-09T23:30:50+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-regulacao-do-streaming-com-cota-de-conteudo-nacional-e-contribuicao-de-ate-3percent-das-plataformas.ghtml",
-   "titulo": "Senado aprova regulação do streaming com cota de conteúdo nacional e contribuição de até 3% das plataformas",
-   "resumo": "O Senado Federal aprovou a regulamentação dos serviços de streaming de vídeo no Brasil, enviando a matéria para sanção presidencial. A nova legislação impõe cotas graduais de conteúdo nacional nos catálogos, iniciando em 2% e atingindo 10% no prazo estipulado, com metade das produções devendo ser de origem independente. Além disso, a regra cria uma cobrança da Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine) sobre a receita das empresas, visando financiar e fomentar a produção audiovisual do país.",
-   "imagem": "https://s2-g1.glbimg.com/lwWOqVnY3QURtydgMU-TlF0cMGU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/T/eCBrtrTkqrTzpyHvPnSg/ton-molina.jpg",
-   "data": "2026-12-09T23:19:17+00:00"
-  },
-  {
-   "fonte": "g1 · Campinas",
-   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/homem-acusado-matar-esposa-espancada-comprar-cerveja-crime-vai-juri-sumare.ghtml",
-   "titulo": "Homem acusado de matar esposa espancada e comprar cerveja após crime vai a júri em Sumaré",
-   "resumo": "Diego Molino da Silva vai a júri popular nesta quinta-feira no Tribunal do Júri de Sumaré, acusado de espancar e esfaquear até a morte a esposa, Yasmim Evely da Silva, de 25 anos. O crime ocorreu em janeiro, e o suspeito foi detido no dia seguinte em um mercado em Hortolândia. Ele responde por feminicídio qualificado em contexto de violência doméstica com emprego de meio cruel e sem chance de defesa da vítima, podendo pegar até 40 anos de prisão se for condenado. A defesa informou que solicitará avaliação individual de conduta.",
-   "imagem": "https://s2-g1.glbimg.com/4Tqv4cW9lH26-e1dYoJ32uy5dqQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/P/C717GERWq1ZQubTpR8bQ/design-sem-nome.png",
-   "data": "2026-12-09T22:59:45+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-   "titulo": "Câmara discute projeto que aumenta impostos de big techs",
-   "resumo": "A Câmara dos Deputados analisa um projeto de lei do pacote fiscal voltado ao aumento da arrecadação federal, prevendo a taxação de 5% sobre a receita bruta de grandes empresas de tecnologia (big techs). O texto também propõe elevar a Contribuição Social sobre o Lucro Líquido (CSLL) incidente sobre o setor bancário de 20% para 25%. Segundo as projeções do relator, a expectativa de arrecadação adicional gira em torno de R$ 13,7 bilhões em 2027, com estimativa de atingir cerca de R$ 58,1 bilhões acumulados até o encerramento de 2030.",
-   "imagem": null,
-   "data": "2026-12-09T22:54:01+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/09/senado-federal-aprova-aliquota-de-105percent-para-novo-tributo-do-governo-sobre-consumo-em-2027.ghtml",
-   "titulo": "Senado aprova alíquota de 10,5% para novo tributo do governo sobre consumo em 2027",
-   "resumo": "O Senado aprovou a fixação em 10,5% da alíquota de referência da Contribuição sobre Bens e Serviços (CBS) para 2027, novo tributo federal sobre consumo decorrente da reforma tributária. O índice ficou abaixo dos 11,3% sugeridos pelo Tribunal de Contas da União. A CBS substituirá o PIS e a Cofins, previstos para extinção em 2026, além de parte do IPI. O governo prevê arrecadar R$ 636 bilhões com o tributo no próximo ano, buscando manter a carga tributária atual sem elevar o peso dos impostos.",
-   "imagem": "https://s2-g1.glbimg.com/58BURIAPyEFbUc854XB_sjurgUg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/l/r1PVB1TuApSBczRjnxbQ/55648579102-7f55cc52d5-k.jpg",
-   "data": "2026-12-09T22:17:06+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/09/morre-bruno-quick-sebrae.ghtml",
-   "titulo": "Morre Bruno Quick, diretor técnico do Sebrae e referência na defesa dos pequenos negócios no Brasil",
-   "resumo": "O diretor técnico do Sebrae Nacional, Bruno Quick, faleceu nesta quarta-feira aos decorrência do agravamento de um câncer. Com mais de 30 anos dedicados à entidade, Quick foi uma figura central na formulação e implementação de políticas públicas voltadas às micro e pequenas empresas no Brasil. Sua atuação ao longo de diversas gestões foi decisiva para desburocratizar processos, facilitar o acesso ao crédito e ampliar a formalização de trabalhadores autônomos e empreendedores em todo o país.",
-   "imagem": "https://s2-g1.glbimg.com/2syMBmyf0rj8juzDNDTRIhhtBf0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/J/3A8AqAQ1OXzIQmBHMXjA/whatsapp-image-2026-05-22-at-15.46.38.jpeg",
-   "data": "2026-12-09T22:06:55+00:00"
-  },
-  {
-   "fonte": "g1 · Tecnologia",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/09/jensen-huang-ceo-da-nvidia-tera-salario-de-apenas-us-1-por-ano-ate-2028.ghtml",
-   "titulo": "Jensen Huang, CEO da Nvidia, terá salário de apenas US$ 1 por ano até 2028",
-   "resumo": "O CEO da Nvidia, Jensen Huang, terá seu salário-base anual reduzido para um valor simbólico de apenas US$ 1 até o ano fiscal de 2028. A medida foi aprovada pelo conselho de administração após o executivo retornar à liderança da companhia, da qual havia se afastado em novembro devido a violações de conduta. Huang também não receberá bônus em dinheiro ou novas ações. Mesmo com o corte, ele permanece entre as pessoas mais ricas do mundo, com fortuna ligada à empresa.",
-   "imagem": "https://s2-g1.glbimg.com/jwR05MirddZvHRoULVuxRjrLmXM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/R/wkN0NxTzOt1aa7WLk76g/2026-12-03t162030z-1078411527-rc2f0pahr3kg-rtrmadp-3-nvidia-ceo-congress.jpg",
-   "data": "2026-12-09T22:02:46+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/09/jensen-huang-ceo-da-nvidia-tera-salario-de-apenas-us-1-por-ano-ate-2028.ghtml",
-   "titulo": "Jensen Huang, CEO da Nvidia, terá salário de apenas US$ 1 por ano até 2028",
-   "resumo": "O CEO da Nvidia, Jensen Huang, terá o salário anual reduzido para um valor simbólico de US$ 1 até o fim do ano fiscal de 2028. A alteração foi formalizada junto à SEC e aprovada pelo conselho de administração após Huang reassumir o comando da empresa. Ele havia deixado temporariamente o cargo em meio a apurações sobre violações ao código de conduta e conflito de interesses. Além de abrir mão do salário integral, o executivo não receberá bônus em dinheiro nem novas ações durante o período.",
-   "imagem": "https://s2-g1.glbimg.com/jwR05MirddZvHRoULVuxRjrLmXM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/R/wkN0NxTzOt1aa7WLk76g/2026-12-03t162030z-1078411527-rc2f0pahr3kg-rtrmadp-3-nvidia-ceo-congress.jpg",
-   "data": "2026-12-09T22:02:46+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/09/ranking-juro-real-dezembro.ghtml",
-   "titulo": "Brasil cai para 3º no ranking de maiores juros reais do mundo após Copom manter Selic; veja lista",
-   "resumo": "Após a decisão do Copom de manter a taxa Selic em 13,75% ao ano, o Brasil caiu para a terceira posição no ranking mundial de maiores taxas de juros reais, marcando 7,91%. O país ficou atrás da Turquia, que lidera com 11,12%, e da Rússia, com 8,56%. Segundo consultorias econômicas, o recuo no indicador brasileiro decorreu do aumento das projeções de inflação e de movimentos do cenário financeiro interno, enquanto tensões geopolíticas globais e o crescimento dos EUA continuam a pressionar os bancos centrais.",
-   "imagem": "https://s2-g1.glbimg.com/GK6lw7tr8M3TWoHrHmrLkDh58vg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/s/K/eBdJ5MRCOs4XjL8VpiOA/48002099586-2939bac18b-k.jpg",
-   "data": "2026-12-09T21:54:57+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/09/copom-mantem-taxa-basica-de-juros-da-economia-em-1375percent-ao-ano.ghtml",
-   "titulo": "Copom mantém taxa básica de juros da economia em 13,75% ao ano",
-   "resumo": "O Comitê de Política Monetária (Copom) do Banco Central manteve, por unanimidade, a taxa básica de juros da economia (Selic) em 13,75% ao ano, confirmando a expectativa do mercado financeiro. A autoridade monetária destacou incertezas fiscais, desaceleração da atividade econômica e desaquecimento gradual do mercado de trabalho. Ao mesmo tempo, apontou a aceleração da inflação cheia e a piora nas expectativas inflacionárias, ressaltando a necessidade de cautela e serenidade na condução da política monetária.",
-   "imagem": "https://s2-g1.glbimg.com/r5BUQ9i77SkPBytfYJOatu6l2VU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/q/VAeLO1Sf2V2yBaaTHg5A/261209-grafico-selic-a-trajetoria-da-taxa-basica.jpg",
-   "data": "2026-12-09T21:54:31+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/09/brasil-reage-a-decisao-da-ue-de-manter-restricao-a-carne-de-frango-e-ao-mel-brasileiros-e-ameaca-tomar-medidas.ghtml",
-   "titulo": "Brasil critica decisão da UE de manter restrições ao frango e ao mel, e avalia retaliação",
-   "resumo": "O governo brasileiro criticou a decisão da União Europeia de manter restrições à importação de carne de aves e mel do país, após os membros do bloco não alcançarem consenso para retirá-las. Em nota conjunta, o Itamaraty e o Ministério da Agricultura classificaram o posicionamento como protecionista, sem respaldo técnico ou científico, e afirmaram avaliar medidas de defesa dos exportadores. A proposta de liberação não obteve a maioria necessária devido à abstenção de países como França e Itália.",
-   "imagem": "https://s2-g1.glbimg.com/N7jPHa7oOC7ZQNhiDLqGM49B4hQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/H/6WVTrGTBWVVGPsix2k4g/mapa.png",
-   "data": "2026-12-09T21:52:37+00:00"
-  },
-  {
-   "fonte": "g1 · Campinas",
-   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/aviao-da-azul-faz-pouso-de-emergencia-em-viracopos-apos-decolar-para-o-rio.ghtml",
-   "titulo": "Avião da Azul faz pouso de emergência em Viracopos após decolar para o Rio",
-   "resumo": "Um voo da companhia aérea Azul que partiu de Campinas com destino ao Aeroporto Santos Dumont, no Rio de Janeiro, precisou retornar e realizar um pouso de emergência no Aeroporto Internacional de Viracopos nesta quarta-feira. O avião pousou em segurança após cerca de 27 minutos no ar, sem deixar feridos. Relatos de familiares indicam que a aeronave enfrentou uma tempestade severa após a decolagem. O incidente provocou o fechamento temporário da pista por 20 minutos, forçando o desvio de outros três voos para aeroportos vizinhos.",
-   "imagem": "https://s2-g1.glbimg.com/_ng8sGrqJDEIJ3C08I_4K0XDfWg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/V/6CvWkaQi2qxWTJiQDTeA/voo-azul-.png",
-   "data": "2026-12-09T21:49:41+00:00"
-  },
-  {
-   "fonte": "g1 · Campinas",
-   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/camara-de-campinas-convoca-sessoes-extraordinarias-para-votar-reforma-da-previdencia-em-definitivo-nesta-quinta.ghtml",
-   "titulo": "Câmara de Campinas convoca sessões extraordinárias para votar reforma da Previdência em definitivo nesta quinta",
-   "resumo": "A Câmara Municipal de Campinas marcou para esta quinta-feira (10) três sessões extraordinárias com o objetivo de votar em definitivo a reforma da Previdência dos servidores públicos municipais e ajustes na Lei Orgânica. A proposta em discussão eleva a idade mínima de aposentadoria de 55 para 62 anos no caso das mulheres e de 60 para 65 anos para os homens, além de estipular novas exigências de tempo de contribuição e serviço público. O projeto inclui emendas acordadas com sindicatos, mas entidades de servidores ainda reivindicam a suspensão da pauta.",
-   "imagem": "https://s2-g1.glbimg.com/xyKSg_GiKmzUCrRbdE6zdoUoTPM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/5/VgRRFeSgAjkEyGazin3g/design-sem-nome-2026-12-09t181237.382.jpg",
-   "data": "2026-12-09T21:22:00+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/09/jbs-eua.ghtml",
-   "titulo": "JBS e National Beef são alvo de nova investigação antitruste nos EUA, diz jornal",
-   "resumo": "O Departamento de Agricultura dos Estados Unidos (USDA) instaurou uma nova investigação antitruste contra os frigoríficos JBS e National Beef para apurar o cumprimento do Packers and Stockyards Act de 1921. O procedimento abrange todas as operações das companhias no mercado norte-americano, em meio a preocupações com o poder de mercado das gigantes do setor e a alta dos preços da carne. Embora não haja acusações formais, a JBS informou que irá cooperar integralmente com a análise do órgão federal.",
-   "imagem": "https://s2-g1.glbimg.com/N3AW5HpwlHWIAYtD7Elub4dBE84=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/i/4EMBfOR4SRSpb3fQU5nQ/whatsapp-image-2026-05-31-at-21.01.51-1-.jpeg",
-   "data": "2026-12-09T20:47:59+00:00"
-  },
-  {
-   "fonte": "g1 · Campinas",
-   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/chuva-provoca-quedas-de-arvores-alagamentos-e-enxurradas-na-regiao-de-campinas.ghtml",
-   "titulo": "Chuva provoca quedas de árvores, alagamentos e enxurradas na região de Campinas",
-   "resumo": "Fortes temporais atingiram a região de Campinas na tarde desta quarta-feira (9), provocando enxurradas, alagamentos e quedas de árvores em diversos municípios, incluindo Sumaré e Americana. Em Campinas, vias importantes registraram acúmulo severo de água e lama, e um veículo ficou preso em um buraco no mesmo ponto onde um ônibus havia caído semanas antes. A Defesa Civil contabilizou ocorrências em bairros como Parque Universitário de Viracopos e Jardim São Judas Tadeu, enquanto as rajadas de vento na metrópole alcançaram até 68,5 km/h.",
-   "imagem": "https://s2-g1.glbimg.com/P7vJqwY078gvHkI8QMucuXTN1LM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/o/aUGdNBQiCq9aNJDdZ1Jg/chuva-regiao-09.12.png",
-   "data": "2026-12-09T20:37:03+00:00"
   }
  ],
  "bloqueados": [
-  "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
-  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
-  "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
-  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
-  "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
-  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
   "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
   "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
-  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
-  "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
+  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
   "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
-  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/10/nando-reis-ivete-sangalo-ferrugem-e-pixote-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
   "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
+  "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
+  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
+  "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
+  "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
+  "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/10/nando-reis-ivete-sangalo-ferrugem-e-pixote-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
+  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
   "https://g1.globo.com/fantastico/noticia/2026/11/29/tecnica-enfermagem-agride-idoso-alzheimer.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml"
+  "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
+  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml"
  ]
 }
