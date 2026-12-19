@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T19:14:26.478288+00:00",
+ "atualizado_em": "2026-12-19T23:57:47.337632+00:00",
  "fontes": [
   "g1 · Geral",
   "g1 · Campinas",
@@ -15,6 +15,38 @@
   "r/PathOfExile2"
  ],
  "itens": [
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/pi/piaui/piaui-de-riquezas/noticia/2026/12/19/luzilandia-piaui.ghtml",
+   "titulo": "Conhecida como cidade da pesca, Luzilândia reúne história, fé e tradição natalina no Piauí",
+   "resumo": "O programa Piauí de Riquezas visitou o município de Luzilândia, no Norte do Piauí, destacando sua história, religiosidade e tradição pesqueira. Originada a partir de uma fazenda de gado, a cidade expandiu-se com a construção da igreja matriz de Santa Luzia. Conhecida como a cidade da pesca devido à importância dessa atividade para a economia local às margens do Rio Parnaíba, a cidade também homenageia pescadores e lavadeiras por meio de monumentos. Além disso, o especial destacou as decorações do tradicional Natal de Luz.",
+   "imagem": "https://s2-g1.glbimg.com/qSugIIXPKrdJ1is7XisF4vj-_gg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/T/w8AE0kQmqAeTC9cDC1Zg/edicao-imagens-g1-16-.jpg",
+   "data": "2026-12-19T23:34:18+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
+   "titulo": "Resultados das Loterias Caixa",
+   "resumo": "O portal g1 disponibiliza um espaço dedicado à transmissão e divulgação dos resultados de todos os sorteios promovidos pelas Loterias Caixa. A página reúne as apurações que acontecem habitualmente ao longo da semana, exceto durante os feriados nacionais, permitindo que os apostadores acompanhem as dezenas sorteadas em tempo real. A plataforma recomenda aos usuários que adicionem o link aos favoritos do navegador para consultar os horários, conferir os números sorteados e verificar premiações atualizadas.",
+   "imagem": "https://s2-g1.glbimg.com/TYUj5G-ZAz5mYqN0uQwgnihJsmM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/O/HbhSAMTXWWGVQevkl8bQ/captura-de-tela-2026-06-25-205539.png",
+   "data": "2026-12-19T23:33:02+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/pe/pernambuco/videos-ne2/playlist/videos-ne2-de-sabado-19-de-dezembro-de-2026.ghtml",
+   "titulo": "VÍDEOS: NE2 de sábado, 19 de dezembro de 2026",
+   "resumo": "A página disponibiliza a íntegra e os principais trechos em vídeo da edição de sábado do telejornal NE2, transmitido para o estado de Pernambuco. O noticiário local apresenta a cobertura completa dos acontecimentos mais relevantes do dia na região, reunindo reportagens informativas sobre temas comunitários, prestação de serviços essenciais, trânsito, cultura e os principais fatos do cotidiano dos moradores pernambucanos. Os telespectadores podem assistir e rever as matérias jornalísticas veiculadas.",
+   "imagem": "https://s2-g1.glbimg.com/WKZ20-okz3N91JXgrbOFgpWzJV8=/s01.video.glbimg.com/deo/vi/18/96/15349618",
+   "data": "2026-12-19T23:25:45+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/go/goias/edicao/2026/12/19/videos-jornal-anhanguera-2-edicao-de-sabado-19-de-dezembro-de-2026.ghtml",
+   "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição de sábado, 19 de dezembro de 2026",
+   "resumo": "O portal disponibiliza o acervo de vídeos com a cobertura completa do Jornal Anhanguera 2ª Edição veiculado no sábado. O telejornal regional compila as notícias mais importantes do dia, abordando os principais acontecimentos locais, informações de utilidade pública, segurança, economia e eventos que impactam diretamente a rotina da comunidade. O conteúdo permite aos espectadores assistirem às reportagens na íntegra ou selecionarem matérias específicas para se manterem informados sobre os destaques.",
+   "imagem": "https://s2-g1.glbimg.com/a-sB6JdtLKpFpTdAVsvXjHqC4vU=/s01.video.glbimg.com/deo/vi/91/95/15349591",
+   "data": "2026-12-19T23:18:21+00:00"
+  },
   {
    "fonte": "g1 · Geral",
    "link": "https://g1.globo.com/ac/acre/noticia/2026/12/19/familia-tenta-trazer-para-o-ac-corpos-de-casal-e-filhos-mortos-em-acidente-no-pr-desespero.ghtml",
@@ -1094,66 +1126,34 @@
    "resumo": "O mestre do barco pesqueiro Alalunga V, resgatado após o naufrágio da embarcação na costa do Rio Grande do Sul, morreu no hospital após sofrer paradas cardíacas decorrentes de complicações como rabdomiólise. Ele e outros nove tripulantes sobreviveram a 36 horas à deriva em uma balsa improvisada antes do socorro, e quatro pescadores seguem internados. Enquanto isso, as autoridades marítimas apuram eventuais falhas na comunicação do início das buscas, já que 15 pessoas permanecem desaparecidas.",
    "imagem": "https://s2-g1.glbimg.com/YwQeXEP93_xtzhF2Np5k-Oy1IBY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/c/wAGM1JQNWNemAxbDjQGg/globo-canal-4-20261212-2000-frame-64026.jpeg",
    "data": "2026-12-13T00:01:48+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/12/turistas-permanecem-mais-de-5-noites-em-cabedelo-e-joao-pessoa-aponta-pesquisa.ghtml",
-   "titulo": "Turistas permanecem mais de 5 noites em Cabedelo e João Pessoa, aponta pesquisa",
-   "resumo": "De acordo com a Pesquisa Nacional de Demanda Turística de 2026, divulgada pelo Ministério do Turismo, os visitantes de Cabedelo e João Pessoa, na Paraíba, costumam permanecer cinco noites ou mais nos destinos. O levantamento revelou que o turismo de sol e praia representa o principal atrativo para os viajantes nas duas cidades, sendo o lazer a motivação de 91% dos entrevistados. Além disso, a indicação de familiares e amigos, somada à influência das redes sociais, foram apontadas como os principais canais para a escolha do destino.",
-   "imagem": "https://s2-g1.glbimg.com/tMMlAId3Tk9lGlb977epLEdP5pE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2018/G/q/IABUb1QAmU91DsfKaciA/img-0654.jpg",
-   "data": "2026-12-12T23:41:42+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/terceira-fase-operacao-midas.ghtml",
-   "titulo": "Mandados de prisão e de busca e apreensão são cumpridos na BA e em MG durante operação contra tráfico e lavagem de dinheiro",
-   "resumo": "A terceira fase da Operação Midas cumpriu dois mandados de prisão preventiva e um de busca e apreensão na Bahia e em Minas Gerais neste sábado. A ofensiva mirou membros de uma organização criminosa investigada por tráfico de drogas e lavagem de dinheiro. Uma das prisões ocorreu em Senhor do Bonfim (BA) e a outra em uma penitenciária mineira contra um detento já custodiado. As ordens judiciais decorrem da análise de celulares apreendidos em fase anterior, que expuseram a negociação de grandes remessas de maconha.",
-   "imagem": "https://s2-g1.glbimg.com/5anuWpRRj9b59TWryTEn3LXrdaE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/R/ASg1YbQMOAUioFulCSMA/whatsapp-image-2026-12-12-at-18.33.50.jpeg",
-   "data": "2026-12-12T23:41:37+00:00"
-  },
-  {
-   "fonte": "g1 · Campinas",
-   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/12/um-imovel-novo-e-vendido-a-cada-46-minutos-na-regiao-de-campinas-aponta-pesquisa.ghtml",
-   "titulo": "Um imóvel novo é vendido a cada 46 minutos na região de Campinas, aponta pesquisa",
-   "resumo": "A região de Campinas registrou a venda média de um imóvel novo a cada 46 minutos ao longo de 2026, com 8.448 unidades comercializadas entre janeiro e setembro. Os números integram um estudo do Secovi-SP em parceria com a Brain Inteligência Estratégica, que abrangeu também cidades como Indaiatuba e Sumaré. A área ficou atrás somente da Região Metropolitana de São Paulo em volume de vendas no estado. Segundo especialistas, a economia diversificada, a infraestrutura e a localização impulsionam o mercado local.",
-   "imagem": "https://s2-g1.glbimg.com/OjgdEP0qOYKMVq90YHr4mGSRUYc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/R/c8eAEBRwKosuEOgQwzcA/design-sem-nome-2026-11-13t205913.534.jpg",
-   "data": "2026-12-12T22:16:09+00:00"
-  },
-  {
-   "fonte": "g1 · Campinas",
-   "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/integrante-da-guarda-de-americana-morre-em-acidente-entre-moto-e-caminhao-na-bandeirantes.ghtml",
-   "titulo": "Integrante da Guarda de Americana morre em acidente entre moto e caminhão na Bandeirantes",
-   "resumo": "Um integrante da Guarda Municipal de Americana morreu na sexta-feira aos 56 anos, após sofrer um acidente de trânsito na Rodovia Bandeirantes, na altura de Santa Bárbara d'Oeste. A colisão ocorreu entre a motocicleta que ele pilotava e um caminhão, no quilômetro 136 da pista sentido interior. Uma segunda pessoa envolvida no caso teve ferimentos leves, mas dispensou atendimento hospitalar. A corporação divulgou nota de pesar lamentando o falecimento do servidor, que fazia parte do setor de Manutenção desde 2018.",
-   "imagem": "https://s2-g1.glbimg.com/xRvy7xiCRw41Vsu-gA80H7YxS1g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/E/T3VxsEQcq0NVKLVpHOAA/rua-antonio-correia-barbosa-1116-fabiano-almeida-10-.png",
-   "data": "2026-12-12T21:48:53+00:00"
   }
  ],
  "bloqueados": [
-  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
-  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
-  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/17/condenado-por-matar-a-mulher-apos-52-anos-de-casamento-homem-morre-cinco-meses-depois-da-sentenca.ghtml",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
-  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
-  "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/fachin-encerra-ano-do-judiciario-com-apelo-contra-guerra-de-liminares-que-marcou-o-stf-nos-ultimos-tempos.ghtml",
-  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
-  "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
-  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
   "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/10/nando-reis-ivete-sangalo-ferrugem-e-pixote-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
-  "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
   "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/17/condenado-por-matar-a-mulher-apos-52-anos-de-casamento-homem-morre-cinco-meses-depois-da-sentenca.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/10/nando-reis-ivete-sangalo-ferrugem-e-pixote-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
+  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
+  "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
+  "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
+  "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
+  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
   "https://g1.globo.com/fantastico/noticia/2026/11/29/tecnica-enfermagem-agride-idoso-alzheimer.ghtml",
   "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
   "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
-  "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml"
+  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
+  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
+  "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
+  "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/fachin-encerra-ano-do-judiciario-com-apelo-contra-guerra-de-liminares-que-marcou-o-stf-nos-ultimos-tempos.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml"
  ]
 }
