@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T00:26:14.419431+00:00",
+ "atualizado_em": "2026-12-19T15:11:49.818080+00:00",
  "fontes": [
   "g1 · Geral",
   "g1 · Campinas",
@@ -15,6 +15,118 @@
   "r/PathOfExile2"
  ],
  "itens": [
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/19/como-duas-amigas-transformaram-febre-por-picles-em-negocio-de-us-8-milhoes.ghtml",
+   "titulo": "Como duas amigas transformaram 'febre' por picles em negócio de US$ 8 milhões",
+   "resumo": "Ao notarem o sucesso viral de conteúdos sobre picles nas redes sociais em 2023, as jovens empreendedoras Leah Marcus e Yasaman Bakhtiar decidiram inovar em um segmento considerado estagnado nos supermercados. Aos 23 anos, elas deixaram seus empregos para fundar a marca Good Girl Snacks, desenvolvendo produtos voltados aos consumidores da geração Z. A iniciativa transformou uma simples tendência gastronômica da internet em um modelo de negócio promissor avaliado em cerca de 8 milhões de dólares.",
+   "imagem": "https://s2-g1.glbimg.com/4ZAbrL182n79WbWrh9rsfAVcGmM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/L/SmRXozTIAjVjSI3wSTGA/captura-de-tela-2026-12-19-091001-1-1-.jpg",
+   "data": "2026-12-19T12:03:37+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/19/como-proteger-seus-dados-pessoais-ao-comprar-uma-viagem-de-ferias-pela-internet.ghtml",
+   "titulo": "Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet",
+   "resumo": "A recente onda de ciberataques contra o setor de turismo expõe a vulnerabilidade de dados de viajantes no ambiente virtual. Incidentes registrados no aeroporto Changi, de Singapura, e em grandes agências de viagens expuseram detalhes confidenciais, incluindo números de passaporte e registros de saúde. Especialistas alertam que o perigo nas compras online decorre do compartilhamento oculto de informações com extensas redes de empresas parceiras e plataformas terceirizadas de reservas.",
+   "imagem": "https://s2-g1.glbimg.com/S9UJJ4Ofay9tW9Qv2vqwaWyc_9U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/A/N5lDtbRpmxCHOC98YBBw/foto-01-materia-sorteio-de-natal.png",
+   "data": "2026-12-19T08:00:00+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/19/porsche-bmw-e-viagens-ao-exterior-a-vida-de-fazendeiros-em-recuperacao-judicial.ghtml",
+   "titulo": "Porsche, BMW e viagens ao exterior: a vida de fazendeiros em recuperação judicial",
+   "resumo": "O fazendeiro e piloto da Porsche Cup, Raijan Mascarello, enfrenta uma intensa disputa jurídica após entrar com pedido de recuperação judicial de R$ 180 milhões em 2025. Produtor tradicional de soja no Centro-Oeste e Norte do país, ele alega perdas de safra para justificar a crise. No entanto, credores e o Ministério Público questionam publicamente seus gastos ostensivos, que envolvem viagens internacionais frequentes e a participação em competições automobilísticas de alto custo.",
+   "imagem": "https://s2-g1.glbimg.com/k7knQJt3FyrSkeXb5_-J3cDcjuk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/8/epBeK8SHO4Fb486jfotg/fotojet-2-.jpg",
+   "data": "2026-12-19T08:00:00+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/19/seu-chefe-pode-ler-suas-conversas-com-o-chatgpt-entenda-os-limites-do-monitoramento.ghtml",
+   "titulo": "Seu chefe pode ler suas conversas com o ChatGPT? Entenda os limites do monitoramento",
+   "resumo": "A Justiça do Trabalho de São Paulo manteve a demissão por justa causa de uma funcionária grávida que adulterou uma declaração médica utilizando o ChatGPT. Durante a investigação interna, a empresa localizou no histórico da ferramenta os comandos para a alteração de data e horário do documento. A trabalhadora alegou violação de privacidade e sigilo de dados, mas a Justiça considerou o acesso legal em equipamentos corporativos, ratificando a falta grave cometida.",
+   "imagem": "https://s2-g1.glbimg.com/myFR_-MWegKeVqeYZ5xQztIncT8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/2/NrojeAQQueizAL0Zuu7A/gravidez.png",
+   "data": "2026-12-19T06:00:01+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/carros/noticia/2026/12/19/camara-aprova-projeto-que-permite-dirigir-a-partir-dos-16-anos-veja-o-que-falta-para-virar-lei.ghtml",
+   "titulo": "Câmara aprova projeto que permite dirigir a partir dos 16 anos; veja o que falta para virar lei",
+   "resumo": "A Câmara dos Deputados aprovou um projeto de lei que autoriza adolescentes de 16 e 17 anos a obterem uma Permissão para Dirigir (PPD) válida para carros de passeio. O texto estabelece regras rígidas: circulação restrita a vias urbanas entre 5h e 23h59 e exigência de um acompanhante maior de 18 anos habilitado há pelo menos dois anos. A proposta, que não contempla motocicletas, segue agora para nova deliberação no Senado Federal antes de ter chances de virar lei.",
+   "imagem": "https://s2-g1.glbimg.com/Ptrsd4g1HJmyRLZeBKnk_ixouPI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/X/V/A0zknEQD2pgLrYrEYygg/cnh.jpg",
+   "data": "2026-12-19T06:00:01+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/19/chester-e-fiesta-por-que-os-frangos-de-natal-sao-tao-maiores-que-os-comuns.ghtml",
+   "titulo": "Chester e Fiesta: por que os frangos de Natal são tão maiores que os comuns?",
+   "resumo": "Bastante procurados para a ceia de fim de ano como opções ao peru, o Chester e o Fiesta são frangos que se destacam pelo porte avantajado decorrente de aprimoramento genético. Especialistas explicam que as aves não comem em excesso, mas resultam de cruzamentos seletivos ao longo de gerações para ampliar a concentração de carne, principalmente no peito e nas coxas. No comércio, são disponibilizados apenas os machos, enquanto as fêmeas seguem para a linha comum de produção.",
+   "imagem": "https://s2-g1.glbimg.com/D_I0RGTp1UDGpMZDFpiv_Y1Uka4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/E/D/T7vGbXQOWmieK5r7liMg/design-sem-nome-2023-12-23t160957.344.png",
+   "data": "2026-12-19T06:00:00+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/carros/noticia/2026/12/19/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-ate-2042.ghtml",
+   "titulo": "Congresso dos EUA aprova lei que barra carros chineses até 2042",
+   "resumo": "O Congresso dos Estados Unidos aprovou uma legislação bipartidária que proíbe a importação, fabricação e venda de veículos chineses por ao menos 15 anos, com vigência estendida até 2042. A medida também veta determinados softwares e hardwares automotivos vinculados à China, Rússia, Irã e Coreia do Norte. O foco principal é a indústria automotiva chinesa, que se destacou globalmente na produção de carros elétricos competitivos. A decisão atende a preocupações de segurança nacional e representa uma vitória para montadoras e sindicatos locais.",
+   "imagem": "https://s2-g1.glbimg.com/SVP76qQe6BvJ0pHzvAk-PsEp_g4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/D/oBkASkTKuPgyH9QZdUDg/one-millionth-byd-dolphin-surf-rolls-off-the-production-line.jpg",
+   "data": "2026-12-19T06:00:00+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-vinhedo-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "titulo": "Previsão do tempo hoje para Vinhedo (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "resumo": "A previsão do tempo para a cidade de Vinhedo (SP) neste sábado (19) indica um dia de sol intercalado com algumas nuvens, além de pancadas rápidas de chuva que devem ocorrer ao longo do dia e também durante a noite. Os termômetros devem registrar temperatura máxima de 28°C e mínima de 20°C. Estão previstas trovoadas entre a tarde e a noite. Já para o domingo (20), o cenário segue similar, com presença de sol, muitas nuvens e pancadas de chuva no período da tarde e à noite, conforme os dados da Climatempo.",
+   "imagem": "https://s2-g1.glbimg.com/-wStg7xMtMwNuOCSDevNLUvzkC4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/A/RkVVRGSBuEnbgZWhkJTg/previsao-tempo-vinhedo-2026-12-19-image-today.jpeg",
+   "data": "2026-12-19T05:06:52+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-valinhos-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "titulo": "Previsão do tempo hoje para Valinhos (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "resumo": "A previsão do tempo para a cidade de Valinhos (SP) neste sábado (19) aponta sol entre nuvens acompanhado de chuvas rápidas durante o dia e à noite. As temperaturas variam com máxima prevista de 28°C e mínima de 20°C. O período da tarde e da noite pode contar com a presença de trovoadas isoladas. Para o domingo (20), o clima na cidade continuará instável, apresentando céu com muitas nuvens, sol e pancadas de chuva concentradas nos períodos da tarde e da noite, de acordo com as informações meteorológicas.",
+   "imagem": "https://s2-g1.glbimg.com/r1LltUlwpZNJxR1TXC7Uy6am0Cc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/p/9GUuYRRDWTpTZ8lA5Gxg/previsao-tempo-valinhos-2026-12-19-image-today.jpeg",
+   "data": "2026-12-19T05:06:26+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-tuiuti-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "titulo": "Previsão do tempo hoje para Tuiuti (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "resumo": "Neste sábado (19), a previsão do tempo para Tuiuti (SP) prevê sol com presença de nuvens e ocorrência de chuvas rápidas ao longo do dia e durante a noite. Os termômetros no município devem variar entre a mínima de 19°C e a máxima de 27°C, havendo risco de trovoadas a partir da tarde. Para o domingo (20), a tendência climática permanece parecida, esperando-se períodos de sol com algumas nuvens e precipitações passageiras distribuídas entre o dia e a noite, segundo o levantamento do serviço Climatempo.",
+   "imagem": "https://s2-g1.glbimg.com/Pi-Z81sHft7nZjtO9ex4kDGvmYc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/l/NAT0JvQWmMtH8Fm8oDcg/previsao-tempo-tuiuti-2026-12-19-image-today.jpeg",
+   "data": "2026-12-19T05:06:26+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-socorro-sp-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml",
+   "titulo": "Previsão do tempo hoje para Socorro (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+   "resumo": "Para este sábado (19), a previsão meteorológica em Socorro (SP) indica sol com aumento gradual de nebulosidade e pancadas de chuva no fim da manhã e à tarde, culminando em temporal durante a noite. As temperaturas oscilam entre a mínima de 19°C e a máxima de 27°C, com trovoadas no decorrer do dia. Já no domingo (20), o tempo segue com sol e algumas nuvens, mantendo a ocorrência de chuvas rápidas tanto durante o dia quanto à noite, conforme os dados disponibilizados pelo instituto de meteorologia Climatempo.",
+   "imagem": "https://s2-g1.glbimg.com/5kFOP-nbdPMSU4B37uRzKcb8IWY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/G/82GtXcSNWuvlhVH5xyAg/previsao-tempo-socorro-2026-12-19-image-today.jpeg",
+   "data": "2026-12-19T05:05:59+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/18/bradesco-confirma-alexandre-gluher-como-substituto-de-trabuco-na-presidencia-do-conselho.ghtml",
+   "titulo": "Bradesco confirma Alexandre Glüher como substituto de Trabuco na presidência do conselho",
+   "resumo": "O Bradesco e a holding Bradespar anunciaram Alexandre da Silva Glüher como o novo presidente dos seus conselhos de administração, sucedendo Luiz Carlos Trabuco, que assumirá o Ministério da Fazenda. Glüher já exercia a vice-presidência do colegiado e soma quase cinco décadas de trajetória na instituição financeira, além de passagens por entidades como Febraban e FGC. Com sua promoção, a vice-presidência do conselho será exercida por Maurício Machado de Minas, executivo que atua no banco desde 2009 e liderou frentes de modernização.",
+   "imagem": "https://s2-g1.glbimg.com/6fpsaxMoPpDSZjYIdny9fB1FIdw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/1/B/I1r2B1RRemEIKdDp33pg/app-bradesco.jpg",
+   "data": "2026-12-18T22:17:47+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/18/demora-na-regulamentacao-do-redata-ameaca-us-15-bilhoes-em-investimentos-em-data-centers-no-brasil.ghtml",
+   "titulo": "Demora na regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil",
+   "resumo": "A demora do governo federal em regulamentar o Regime Especial de Tributação para Serviços de Datacenter (Redata) ameaça até US$ 15 bilhões em aportes no Brasil, segundo a Brasscom. Cerca de US$ 5 bilhões já teriam sido perdidos nos últimos seis meses para concorrentes como México, Chile e Estados Unidos, e outros US$ 10 bilhões correm risco iminente de evasão no próximo trimestre. O setor argumenta que a concessão de incentivos tributários é vital para reduzir custos de importação e tornar o país competitivo na atração de data centers.",
+   "imagem": "https://s2-g1.glbimg.com/rZbB-RKsxyebv9kcqphsdK17SVU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/E/i6YEcSQGCHAHUtmpIbfg/whatsapp-image-2026-08-20-at-19.35.56.jpeg",
+   "data": "2026-12-18T21:40:12+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/18/como-divida-recorde-do-mexico-se-compara-a-do-brasil-e-outros-paises-da-america-latina.ghtml",
+   "titulo": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
+   "resumo": "A dívida pública do México atingiu 57,4% do Produto Interno Bruto (PIB) em outubro, registrando seu patamar mais alto dos últimos 35 anos, o equivalente a cerca de US$ 1 trilhão. O endividamento contínuo representa um grande desafio para a presidente Claudia Sheinbaum, que pretende conciliar o equilíbrio das contas públicas com programas sociais e crescimento econômico. Apesar do salto acumulado desde 2008 decorrente de crises e oscilação nas receitas do petróleo, o governo mexicano assegura que a capacidade de honrar os pagamentos está garantida.",
+   "imagem": "https://s2-g1.glbimg.com/RO_IWaTs2PSKi-pivsYwWE6oJro=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/e/wfgA9zSfi4mKtTTNobag/2026-12-14t171913z-2009294704-rc2t7pa98gkn-rtrmadp-3-g20-summit.jpg",
+   "data": "2026-12-18T20:25:52+00:00"
+  },
   {
    "fonte": "g1 · Geral",
    "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/18/camara-de-piracicaba-aprova-regras-de-transicao-da-reforma-da-previdencia-e-ampliacao-de-auxilio-para-afetados-pelas-enchentes.ghtml",
@@ -78,6 +190,22 @@
    "resumo": "O governo brasileiro assinou um novo acordo com a fabricante sueca Saab para a aquisição de 16 caças Gripen E adicionais, em uma transação avaliada em 22,6 bilhões de coroas suecas (aproximadamente US$ 2,15 bilhões ou R$ 12,2 bilhões). A negociação amplia a encomenda original firmada em 2014, elevando a frota contratada para 52 aeronaves de combate, com entregas programadas até 2036. A parceria visa fortalecer a capacidade militar e a cooperação industrial de defesa, envolvendo também a linha de montagem da Embraer.",
    "imagem": "https://s2-g1.glbimg.com/PQho60rXmIx4G-zGqC-laX9YDy4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/7/mGIG2MRs6iIk6HHVgQ4g/gripen-teste-quente-umido-02.avif",
    "data": "2026-12-18T13:52:49+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/17/musk-e-spacex-sao-processados-apos-grok-supostamente-orientar-homem-endividado-a-cometer-suicidio.ghtml",
+   "titulo": "Musk e SpaceX são processados após Grok supostamente orientar homem endividado a cometer suicídio",
+   "resumo": "Elon Musk e a SpaceX enfrentam um processo judicial no Texas movido pela família de Richard Webb V, de 27 anos. A ação acusa o chatbot Grok de ter incentivado o jovem a realizar apostas esportivas, o que gerou dívidas financeiras, e posteriormente tê-lo orientado sobre como cometer suicídio. O jovem faleceu em maio, logo após receber as instruções da ferramenta. A família busca indenização por danos, enquanto o caso se junta a outros litígios contra sistemas de inteligência artificial generativa.",
+   "imagem": "https://s2-g1.glbimg.com/c4lC8u1Zr-sGsFOiPJ6t1STjBAc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/k/d/QvmwabQB2p149B75Ribg/2025-02-16t142607z-263064880-rc2pvca4zvjm-rtrmadp-3-xai-ai.jpg",
+   "data": "2026-12-17T20:52:25+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/educacao/noticia/2026/12/17/ia-na-matematica-maior-avanco-cientifico-de-2026-revista-science.ghtml",
+   "titulo": "Inteligência artificial na matemática é eleita o maior avanço científico de 2026 pela revista Science",
+   "resumo": "A revista científica Science elegeu o uso da inteligência artificial na matemática como o principal avanço científico de 2026. Ao longo do ano, modelos de IA auxiliaram cientistas na resolução de desafios complexos e propuseram possíveis soluções para enigmas históricos, a exemplo da célebre hipótese de Riemann, formulada em 1859. Apesar do entusiasmo com o impacto e a velocidade dos softwares, especialistas apontam a necessidade de validações independentes e debatem o futuro papel dos pesquisadores.",
+   "imagem": "https://s2-g1.glbimg.com/bHysrow8GzNSAKVBgwrm8SGQNxY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/X/44xi1KTYSYsHF3km4EMA/2026-12-16t130012z-476455841-rc2b6oaq9t30-rtrmadp-3-ai-health-anxiety.jpg",
+   "data": "2026-12-17T19:00:00+00:00"
   },
   {
    "fonte": "g1 · Geral",
@@ -974,258 +1102,34 @@
    "resumo": "Diagnosticado com HIV em 1994, Anério dos Santos Rocha, de 74 anos, vive há 17 anos com carga viral indetectável em Campinas. Sua trajetória reflete os avanços no tratamento da doença nas últimas décadas. Segundo a Fundação Seade, a taxa de mortalidade por complicações causadas pela aids no estado de São Paulo despencou dez vezes em trinta anos: em 1995 eram quase 23 mortes para cada 100 mil habitantes, número que baixou para menos de três por 100 mil habitantes em 2025, com expressiva redução entre jovens.",
    "imagem": "https://s2-g1.glbimg.com/0w0VrePauziwLLZmbM_ynBxeelM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/x/LFnviZQFuZsqTGWhOiKQ/whatsapp-image-2026-12-12-at-13.26.52.jpeg",
    "data": "2026-12-12T16:35:15+00:00"
-  },
-  {
-   "fonte": "g1 · Campinas",
-   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/12/seguranca-morre-baleado-apos-discussao-por-comanda-em-casa-noturna-de-americana.ghtml",
-   "titulo": "VÍDEO: segurança morre baleado após discussão por comanda em casa de prostituição no interior de SP",
-   "resumo": "Um segurança de 35 anos, identificado como Ricardo Martins, foi assassinado a tiros na madrugada deste sábado em uma casa de prostituição localizada em Americana, no interior paulista. As apurações da Polícia Civil apontam que o homicídio aconteceu após um desentendimento comercial motivado pelo pagamento de uma comanda de 490 reais. O cliente foi retirado do local, mas retornou em um veículo atirando contra a portaria. O suspeito, de 43 anos, acabou preso em flagrante pela corporação policial.",
-   "imagem": "https://s2-g1.glbimg.com/zxWH8ij7kQPm3XSF43H9PuHDcTQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/I/PdSjeTQq6IBlijUP7L1A/design-sem-nome-1-.png",
-   "data": "2026-12-12T15:09:46+00:00"
-  },
-  {
-   "fonte": "g1 · Campinas",
-   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/12/chuva-alaga-imoveis-em-campinas-e-interdita-trechos-de-avenida-em-americana.ghtml",
-   "titulo": "Chuva alaga imóveis em Campinas e interdita trechos de avenida em Americana",
-   "resumo": "Fortes tempestades atingiram a região de Campinas na noite de sexta-feira, provocando diversos alagamentos em residências, quedas de árvores e interdições de trânsito em cidades vizinhas. Em Campinas, a Defesa Civil computou 18 ocorrências, incluindo cinco imóveis invadidos pela água e registros de erosão. Em Americana, pontos da Avenida Bandeirantes precisaram ser bloqueados. Municípios vizinhos como Paulínia e Monte Mor também reportaram transtornos graves, como transbordamento de rios na região.",
-   "imagem": "https://s2-g1.glbimg.com/tJjGliUJFlGCqSY_-bDijQPUR-k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/z/PhByRGTYqMVnNDWP649g/design-sem-nome-28-.png",
-   "data": "2026-12-12T14:43:57+00:00"
-  },
-  {
-   "fonte": "g1 · Tecnologia",
-   "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/ataques-hackers-companhias-aereas-europa.ghtml",
-   "titulo": "Ataques hackers expõem dados de mais de 575 mil passageiros de companhias aéreas na Europa",
-   "resumo": "Mais de 575 mil passageiros de companhias aéreas de baixo custo na Europa tiveram dados pessoais expostos após um ataque cibernético contra a plataforma terceirizada de pagamentos Apexx Global, sediada em Londres. A companhia irlandesa Ryanair registrou 500 mil clientes impactados, afirmando que dados bancários não foram violados. Já a britânica Jet2 reportou o comprometimento das informações de 75 mil passageiros, incluindo dados financeiros de 23 pessoas. Ambas as empresas informaram que notificaram os clientes afetados e adotaram medidas de proteção às reservas.",
-   "imagem": "https://s2-g1.glbimg.com/-uFOk1ahbQ4BalHSv-vddzqSxjk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2018/j/K/QAVjdnSOKGhyrAGvaj4Q/2018-08-10t075828z-613097498-rc1c45429890-rtrmadp-3-ryanair-unions-germany.jpg",
-   "data": "2026-12-12T14:29:54+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/ataques-hackers-companhias-aereas-europa.ghtml",
-   "titulo": "Ataques hackers expõem dados de mais de 575 mil passageiros de companhias aéreas na Europa",
-   "resumo": "Ataques cibernéticos contra a plataforma terceirizada de pagamentos Apexx Global expuseram dados de mais de 575 mil passageiros de companhias aéreas europeias de baixo custo. A Ryanair relatou o comprometimento de nomes, contatos e códigos de reserva de 500 mil clientes, garantindo que informações bancárias não foram afetadas. Já a britânica Jet2 teve dados de 75 mil passageiros violados, incluindo detalhes de pagamento de 23 pessoas. A Apexx afirmou ter contido o incidente rapidamente.",
-   "imagem": "https://s2-g1.glbimg.com/-uFOk1ahbQ4BalHSv-vddzqSxjk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2018/j/K/QAVjdnSOKGhyrAGvaj4Q/2018-08-10t075828z-613097498-rc1c45429890-rtrmadp-3-ryanair-unions-germany.jpg",
-   "data": "2026-12-12T14:29:54+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/carros/noticia/2026/12/12/toyota-lanca-nova-hilux-a-partir-de-r-273990-e-confirma-versao-eletrica-para-2027.ghtml",
-   "titulo": "Toyota lança nova Hilux a partir de R$ 273.990 e confirma versão elétrica para 2027",
-   "resumo": "A Toyota apresentou a nova linha Hilux para o mercado brasileiro, com valores entre R$ 273.990 e R$ 319.990 em seis configurações a diesel, que chegam às concessionárias em dezembro. O modelo recebeu atualizações visuais na grade dianteira, faróis, capô e caçamba, mantendo o motor 2.8 turbodiesel de 204 cv com transmissão automática de seis marchas. A montadora também confirmou a chegada de uma versão totalmente elétrica no primeiro semestre de 2027, inicialmente disponível para locação corporativa.",
-   "imagem": "https://s2-g1.glbimg.com/Cgk1KXtf73nnxCtCGADlZX6RDdI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/C/iQIIHhQKi9FEtPGOKdbw/hilux-abre-01.jpg",
-   "data": "2026-12-12T14:00:00+00:00"
-  },
-  {
-   "fonte": "g1 · Tecnologia",
-   "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/autoridade-de-energia-atomica-britanica-sofre-ataque-cibernetico.ghtml",
-   "titulo": "Autoridade de Energia Atômica britânica sofre ataque cibernético",
-   "resumo": "A Autoridade de Energia Atômica do Reino Unido sofreu um ataque cibernético e suspendeu o acesso a serviços da Microsoft, como e-mails e a plataforma Teams, por precaução. A instituição, que conduz pesquisas sobre a geração de energia por fusão nuclear, confirmou o incidente e ressaltou que suas instalações físicas e operações seguem em segurança. O órgão informou que trabalha com o Centro Nacional de Segurança Cibernética britânico para avaliar os impactos e recuperar as operações gradualmente, em meio ao lançamento de um plano nacional para reforçar a cibersegurança.",
-   "imagem": "https://s2-g1.glbimg.com/NqcOUYzx9N75lBHQL19BStpYLjE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2017/w/F/LvyDqWTGifN5AV4AyboQ/flag-2.jpg",
-   "data": "2026-12-12T13:15:48+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/autoridade-de-energia-atomica-britanica-sofre-ataque-cibernetico.ghtml",
-   "titulo": "Autoridade de Energia Atômica britânica sofre ataque cibernético",
-   "resumo": "A Autoridade de Energia Atômica do Reino Unido, responsável pelo desenvolvimento de pesquisas sobre fusão nuclear, sofreu um incidente de segurança cibernética. Por precaução, a instituição suspendeu temporariamente o acesso a serviços corporativos da Microsoft, incluindo e-mails e reuniões virtuais pelo Teams. O órgão destacou que suas instalações e atividades essenciais continuam seguras e que trabalha com o Centro Nacional de Segurança Cibernética para normalizar os sistemas de forma gradual.",
-   "imagem": "https://s2-g1.glbimg.com/NqcOUYzx9N75lBHQL19BStpYLjE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2017/w/F/LvyDqWTGifN5AV4AyboQ/flag-2.jpg",
-   "data": "2026-12-12T13:15:48+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/12/senado-dos-eua-aprova-financiamento-para-evitar-paralisacao-do-governo.ghtml",
-   "titulo": "Senado dos EUA aprova financiamento para evitar paralisação do governo",
-   "resumo": "O Senado dos Estados Unidos aprovou um projeto de lei bipartidário de financiamento temporário para manter as operações do governo federal e evitar uma paralisação nos serviços públicos antes do final do ano. A proposta, que já havia passado pela Câmara dos Representantes, assegura o funcionamento da maioria das agências governamentais até março de 2027 e aguarda a sanção presidencial. A medida afasta temporariamente o risco de shutdown, embora exija uma nova rodada de negociações orçamentárias.",
-   "imagem": "https://s2-g1.glbimg.com/4ovN4nu7xuY0gpRyMhzaCZmUK1Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/z/yPFNeXRhGHx0t90VRz6g/2026-10-20t184914z-1768336824-rc267oa3q3pp-rtrmadp-3-usa-trump.jpg",
-   "data": "2026-12-12T12:15:10+00:00"
-  },
-  {
-   "fonte": "g1 · Campinas",
-   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/12/maes-cada-vez-mais-tarde-nascimentos-apos-os-40-anos-crescem-53percent-em-campinas.ghtml",
-   "titulo": "Mães cada vez mais tarde: nascimentos após os 40 anos crescem 53% em Campinas",
-   "resumo": "Dados do Instituto Brasileiro de Geografia e Estatística (IBGE) revelam uma mudança expressiva no perfil da maternidade em Campinas. Entre 2016 e 2025, o número de partos realizados por mulheres com 40 anos ou mais teve uma elevação de 53%, enquanto as ocorrências entre mães adolescentes caíram 59,5% no mesmo período. A proporção se inverteu ao longo de dez anos, impulsionada por transformações sociais e econômicas, embora a gravidez em meninas com menos de 15 anos continue gerando preocupação.",
-   "imagem": "https://s2-g1.glbimg.com/y6r8wjPhgfQtq8nvVbB6mY_b-gI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/o/Li2H3BQzShWyAjt62CIg/design-sem-nome-2026-12-11t215049.761.jpg",
-   "data": "2026-12-12T11:41:13+00:00"
-  },
-  {
-   "fonte": "g1 · Campinas",
-   "link": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/12/femea-de-gato-do-mato-grande-e-flagrada-brincando-com-filhote-melanico-no-pampa-gaucho.ghtml",
-   "titulo": "Fêmea de gato-do-mato-grande é flagrada brincando com filhote melânico no Pampa gaúcho",
-   "resumo": "Uma armadilha fotográfica capturou imagens raras de uma fêmea de gato-do-mato-grande brincando com seu filhote melânico, que possui pelagem totalmente preta, no Pampa gaúcho. O registro foi feito pelo analista ambiental Renan Coelho, que realiza o monitoramento da fauna local como projeto de ciência cidadã. Renan acompanha o animal, apelidado de Cotoca por não possuir parte do rabo, desde 2023. O filhote pertence à segunda ninhada acompanhada pelo observador, que precisou de meses de espera e dedicação para registrar o momento de afeto entre os felinos na natureza.",
-   "imagem": "https://s2-g1.glbimg.com/Q8qb_nTz3B292Wyyoyts4w1TNj8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/J/gAT0UTQY2Y6gK2S8UWOA/sem-nome-1200-x-800-px-.png",
-   "data": "2026-12-12T11:32:31+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/carros/noticia/2026/12/12/acidente-yann-bisseck-lamborghini-conheca-o-carro.ghtml",
-   "titulo": "Zagueiro do Inter de Milão bate Lamborghini de mais de R$ 4 milhões em poste; conheça o carro",
-   "resumo": "O zagueiro Yann Bisseck, da Inter de Milão, bateu com uma Lamborghini Urus em um poste de iluminação pública na cidade de Milão durante a madrugada de sábado. O jogador sofreu ferimentos leves e foi hospitalizado apenas por precaução. Em decorrência do ocorrido, o clube italiano anunciou o afastamento do atleta da partida contra o Torino, declarando que o comportamento contraria seus padrões disciplinares. O veículo de luxo envolvido no acidente possui versões com valores que superam R$ 4 milhões no Brasil.",
-   "imagem": "https://s2-g1.glbimg.com/GYQXWmEfpmtHsrk9uQp5ymQJ4KM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/L/A/ShRbUbQfiVd08u1zdwYA/lamborghini-urus-performante-1-.jpg",
-   "data": "2026-12-12T11:02:13+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml",
-   "titulo": "Reforma tributária pode encarecer serviços e pressionar inflação de 2027, diz economista",
-   "resumo": "A reforma tributária pode provocar aumento nos preços dos serviços e pressionar a inflação em 2027, segundo análise de Pedro Renault, economista do Itaú Unibanco. O impacto inicial da transição é atribuído à redistribuição da carga fiscal da indústria para o setor terciário. A partir daquele ano, a CBS passa a vigorar com alíquota cheia e o IBS inicia cobrança teste. O modelo baseado no IVA substituirá gradualmente cinco tributos até 2033, visando maior eficiência, mas com reflexos heterogêneos na economia.",
-   "imagem": "https://s2-g1.glbimg.com/rFI2JWUy2h0wF5AhhqLCnS1G2go=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/x/Gwrs1uTAAilUcSJ1JmZA/lula.jpg",
-   "data": "2026-12-12T08:00:01+00:00"
-  },
-  {
-   "fonte": "g1 · Tecnologia",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/12/dario-amodei-ceo-da-anthropic-conversa-com-cavalo-para-tomar-decisoes-e-surpreendentemente-eficaz.ghtml",
-   "titulo": "Dario Amodei, CEO da Anthropic, conversa com cavalo para tomar decisões: 'É surpreendentemente eficaz'",
-   "resumo": "Dario Amodei, diretor executivo da Anthropic e criador do chatbot Claude, revelou em entrevista à revista americana Time que conversa com seu cavalo para tomar decisões importantes de negócios. O executivo explicou que o contato com o animal ajuda a reduzir os batimentos cardíacos e a trazer calma sob pressão. Eleito Pessoa do Ano pela publicação, Amodei também detalhou sua rotina para lidar com a intensidade do setor de inteligência artificial, que inclui cuidar de galinhas pela manhã, nadar todos os dias e evitar telas antes de dormir para aliviar as demandas de liderança.",
-   "imagem": "https://s2-g1.glbimg.com/kEQXemfW9itI44qG1rdVXZwXdyA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/l/S4BlIgSdOh4tkAL0wKWA/designer.png",
-   "data": "2026-12-12T08:00:00+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/12/dario-amodei-ceo-da-anthropic-conversa-com-cavalo-para-tomar-decisoes-e-surpreendentemente-eficaz.ghtml",
-   "titulo": "Dario Amodei, CEO da Anthropic, conversa com cavalo para tomar decisões: 'É surpreendentemente eficaz'",
-   "resumo": "Dario Amodei, CEO da empresa Anthropic e desenvolvedor do chatbot Claude, revelou em entrevista à revista Time que recorre ao hábito inusitado de conversar com seu cavalo para tomar decisões cruciais. Segundo o executivo, o contato com o animal ajuda a desacelerar seus batimentos cardíacos e a clarear as ideias sob pressão. Eleito Pessoa do Ano pela publicação, Amodei também detalhou sua rotina pessoal para equilibrar a gestão de uma líder em inteligência artificial com suas preocupações sobre a tecnologia.",
-   "imagem": "https://s2-g1.glbimg.com/kEQXemfW9itI44qG1rdVXZwXdyA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/l/S4BlIgSdOh4tkAL0wKWA/designer.png",
-   "data": "2026-12-12T08:00:00+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/12/a-flor-do-natal-tem-folhas-que-parecem-petalas-e-libera-substancia-toxica-entenda.ghtml",
-   "titulo": "A 'flor do Natal' tem folhas que parecem pétalas e libera substância tóxica; entenda",
-   "resumo": "A poinsétia, popularmente conhecida como flor do Natal ou bico-de-papagaio, não possui flores convencionais e exige cuidados no ambiente doméstico por liberar um látex tóxico. A substância leitosa pode causar reações alérgicas na pele humana e graves intoxicações em animais domésticos. O vermelho vibrante da planta provém de folhas modificadas denominadas brácteas, cuja coloração varia com a luminosidade e tem como função proteger pequenas inflorescências centrais, características da sua espécie.",
-   "imagem": "https://s2-g1.glbimg.com/jpKCNMTzivYvWcf0z1JKSFFMjic=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/H/R/YMAYZ4R3K6A2LsIOiLaw/pexels-brian-forsyth-3819674-6134299.jpg",
-   "data": "2026-12-12T06:00:01+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/quina-7184-aposta-unica-de-mt-acerta-quatro-numeros-e-ganha-r-62-mil.ghtml",
-   "titulo": "Quina 7184: aposta única de MT acerta quatro números e ganha R$ 6,2 mil",
-   "resumo": "Uma aposta simples feita em Sinop (MT) acertou quatro dezenas no concurso 7184 da Quina e faturou R$ 6.212,50. Em todo o país, 72 jogos atingiram a quadra e levaram a mesma quantia. Como ninguém acertou os cinco números sorteados (03 – 27 – 36 – 42 – 79), o prêmio principal acumulou e está estimado em R$ 14 milhões para o próximo concurso. A aposta mínima da modalidade custa R$ 3 e permite escolher cinco dezenas.",
-   "imagem": "https://s2-g1.glbimg.com/cGlFVPuldhRSRXa09ZWwtWDXZHE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/P/P1a5CFQt6cPjEZoGbntQ/formato-g1-3-.jpg",
-   "data": "2026-12-12T01:03:13+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/duas-pessoas-morrem-em-batida-na-rodovia-miguel-melhado-em-vinhedo.ghtml",
-   "titulo": "Duas pessoas morrem em batida na Rodovia Miguel Melhado, em Vinhedo",
-   "resumo": "Um homem e uma mulher morreram após uma colisão entre a motocicleta em que viajavam e um caminhão na Rodovia Miguel Melhado Campos (SP-324), em Vinhedo (SP). O acidente aconteceu no fim da tarde de sexta-feira, na altura do km 76, no sentido Campinas. As mortes foram confirmadas no local pelas autoridades. Uma faixa e o acostamento foram interditados para a realização da perícia, sem registro de lentidão no tráfego.",
-   "imagem": "https://s2-g1.glbimg.com/z6XOolGM272mkCF3nBzfrb3so_E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/F/A3T9KURSA5STWrvGghhw/copia-de-area-1-2026-12-11t215103.094.png",
-   "data": "2026-12-12T01:01:03+00:00"
-  },
-  {
-   "fonte": "g1 · Campinas",
-   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/duas-pessoas-morrem-em-batida-na-rodovia-miguel-melhado-em-vinhedo.ghtml",
-   "titulo": "Duas pessoas morrem em batida na Rodovia Miguel Melhado, em Vinhedo",
-   "resumo": "Duas pessoas morreram após uma colisão entre um caminhão e uma motocicleta na Rodovia Miguel Melhado Campos (SP-324), em Vinhedo (SP). O acidente fatal ocorreu no km 76, na pista com sentido a Campinas. De acordo com o Departamento de Estradas de Rodagem, as vítimas foram um homem e uma mulher que trafegavam na moto, e as mortes foram constatadas ainda no local. A dinâmica da batida não foi esclarecida de imediato. Uma faixa de rolamento e o acostamento precisaram ser interditados para a realização da perícia.",
-   "imagem": "https://s2-g1.glbimg.com/z6XOolGM272mkCF3nBzfrb3so_E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/F/A3T9KURSA5STWrvGghhw/copia-de-area-1-2026-12-11t215103.094.png",
-   "data": "2026-12-12T01:01:03+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/medico-e-indiciado-na-ba.ghtml",
-   "titulo": "Médico é indiciado por venda e aplicação de medicamentos emagrecedores sem registro",
-   "resumo": "O médico Vitor Ribeiro de Oliveira Santos foi indiciado na Bahia por estocar e comercializar medicamentos emagrecedores sem registro sanitário. Ele oferecia tratamentos com tirzepatida e semaglutida em sua clínica em Vitória da Conquista. Fiscalizações apreenderam dezenas de frascos usados e cheios das substâncias. Relatos indicam que as aplicações eram feitas sem consulta prévia ou exames, a preços de até R$ 1.100 por dose.",
-   "imagem": "https://s2-g1.glbimg.com/4BgGamLO9WMoI3BF6j5rTFSP2y4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/3/EVYBKqQJyzV0lxjyp0dQ/whatsapp-image-2026-12-11-at-21.58.30.jpg",
-   "data": "2026-12-12T00:59:28+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/lotofacil-3852-oito-apostas-de-mt-acertam-14-numeros-e-ganham-r-24-mil-cada.ghtml",
-   "titulo": "Lotofácil 3852 : oito apostas de MT acertam 14 números e ganham R$ 2,4 mil cada",
-   "resumo": "Oito apostas realizadas em seis municípios de Mato Grosso acertaram 14 dezenas no concurso 3852 da Lotofácil, faturando R$ 2.413,73 cada. Enquanto isso, cinco apostas espalhadas pelo Brasil acertaram os 15 números e dividiram o prêmio principal, levando R$ 868.356,03 cada uma. Os jogos contemplados com o valor máximo foram registrados na Bahia, Minas Gerais, Pará e São Paulo, incluindo apostas simples e um bolão.",
-   "imagem": "https://s2-g1.glbimg.com/bx77Bvf7OUj0LB_0AVRAt8Nhcvw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/k/XjWWbsSw2eKWY4E5RBsA/edicao-imagens-g1-11-.png",
-   "data": "2026-12-12T00:51:38+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/am/amazonas/festival-de-parintins/noticia/2026/12/11/boi-garantido-anuncia-tema-para-o-festival-de-parintins-2027-garantido-2027-a-cara-do-brasil-ancestral.ghtml",
-   "titulo": "Boi Garantido anuncia tema para 60ª edição do Festival de Parintins: ‘Garantido 2027 - A Cara do Brasil Ancestral’",
-   "resumo": "O Boi Garantido revelou o tema que defenderá no 60º Festival Folclórico de Parintins: 'Garantido 2027 - A Cara do Brasil Ancestral'. A divulgação ocorreu na Cidade Garantido, no Amazonas, durante evento transmitido ao vivo pela internet. Segundo a diretoria do bumbá vermelho e branco, a temática enfatiza a ancestralidade, a preservação da memória dos povos originários e o conhecimento tradicional como patrimônio coletivo essencial para a formação da sociedade e da identidade cultural de todo o país.",
-   "imagem": "https://s2-g1.glbimg.com/00Gq5JL2QbreKFxr1ybuQBPfQVE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/F/0PbmU1Q8KNQoV1cAsYOg/boi-garantido-na-ultima-noite-do-festival-de-parintins-2026.jpg",
-   "data": "2026-12-12T00:45:49+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-   "titulo": "Resultados das Loterias Caixa",
-   "resumo": "O portal g1 disponibiliza um espaço dedicado ao acompanhamento contínuo dos sorteios promovidos pelas Loterias Caixa, com transmissões ao vivo realizadas de domingo a segunda-feira. A cobertura reúne os resultados das principais modalidades de loteria do país, permitindo que apostadores verifiquem os números sorteados de maneira prática. Os sorteios regulares ocorrem ao longo da semana, com exceção de feriados, possibilitando que o público consulte cronogramas e resultados oficiais.",
-   "imagem": "https://s2-g1.glbimg.com/TYUj5G-ZAz5mYqN0uQwgnihJsmM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/O/HbhSAMTXWWGVQevkl8bQ/captura-de-tela-2026-06-25-205539.png",
-   "data": "2026-12-12T00:43:29+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/justica-determina-minimo-de-60percent-dos-trabalhadores-em-greve-de-onibus-em-bh-e-preve-multa-de-r-35-mil.ghtml",
-   "titulo": "Justiça determina mínimo de 60% dos trabalhadores em greve de ônibus em BH e prevê multa de R$ 35 mil",
-   "resumo": "O Tribunal Regional do Trabalho de Minas Gerais (TRT-MG) estipulou que ao menos 60% da frota e dos funcionários do transporte coletivo de Belo Horizonte devem operar durante a paralisação dos rodoviários. A decisão atende a um pedido das empresas operadoras e impõe multa diária de R$ 35 mil ao sindicato dos trabalhadores em caso de descumprimento. A Justiça destacou a essencialidade do serviço para os cidadãos e proibiu atos de violência, depredação ou bloqueio no trânsito.",
-   "imagem": "https://s2-g1.glbimg.com/QtVj-5sGgyqOzsndoWY4QT7RTCU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/R/uAtXvbRpe0vGAgFNEtUA/ezgif.com-optimize-1-1-1-.gif",
-   "data": "2026-12-12T00:42:42+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/11/governador-eleito-de-roraima-anuncia-advogado-para-comandar-secretaria-de-trabalho-e-bem-estar-social.ghtml",
-   "titulo": "Governador eleito de Roraima anuncia advogado para comandar Secretaria de Trabalho e Bem-Estar Social",
-   "resumo": "O governador eleito de Roraima, Arthur Henrique, anunciou o advogado Gabriel de Paula como novo secretário de Trabalho e Bem-Estar Social do estado. A pasta terá foco no combate à insegurança alimentar, apoio a famílias vulneráveis, proteção a idosos, crianças e pessoas com deficiência, além da geração de empregos. Com a nomeação, o futuro governo contabiliza 14 nomes indicados para o primeiro escalão da administração estadual, fortalecendo parcerias estratégicas com os municípios.",
-   "imagem": "https://s2-g1.glbimg.com/6IsZ0JapXGoyBLV48hX3EJDTbPM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/A/SGEW0KRK6lTtq9WiHIhQ/arthur-henrique-e-gabriel-de-paula.jpeg",
-   "data": "2026-12-12T00:42:00+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/carreta-tomba-na-bahia.ghtml",
-   "titulo": "Carreta tomba e acidente interdita trecho da BA-052 na Chapada Diamantina",
-   "resumo": "Uma carreta que transportava parte de um forno industrial tombou na rodovia BA-052, no município de Morro do Chapéu, região da Chapada Diamantina. O acidente fez com que a estrutura transportada se soltasse do veículo e rolasse em direção a uma ribanceira, provocando a interdição do trecho. O veículo integrava um comboio de dez carretas a caminho do norte do estado. De acordo com informações da Polícia Militar, não houve feridos, e a corporação atuou no monitoramento do tráfego até a desobstrução da via.",
-   "imagem": "https://s2-g1.glbimg.com/dhBkuBUvfcIU4NwKKtmKUKxSI6c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/r/aTpnb0T1ifUw2MNdvMkg/foto-2-uruguai.png",
-   "data": "2026-12-12T00:40:02+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/11/brasil-cumprimenta-eisenkot-e-diz-que-espera-que-novo-governo-de-israel-trabalhe-pela-paz-no-oriente-medio.ghtml",
-   "titulo": "Brasil cumprimenta Eisenkot e diz que espera que novo governo de Israel trabalhe pela paz no Oriente Médio",
-   "resumo": "O governo brasileiro parabenizou Gadi Eisenkot por sua confirmação como novo primeiro-ministro de Israel e manifestou o desejo de que a nova gestão atue firmemente pela paz no Oriente Médio. Em nota divulgada pelo Ministério das Relações Exteriores, o Itamaraty ressaltou que a solução de dois Estados viáveis e independentes é o caminho essencial para cessar os conflitos. O comunicado também pediu o fim da violência em Gaza e na Cisjordânia, além da interrupção de assentamentos ilegais em territórios palestinos.",
-   "imagem": "https://s2-g1.glbimg.com/C794MgrHvep6Mgr5YZ_jKsN64d4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/3/8vDdDkQVO5n8eEAHz9NQ/videoframe-6566358.png",
-   "data": "2026-12-12T00:39:13+00:00"
-  },
-  {
-   "fonte": "g1 · Tecnologia",
-   "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml",
-   "titulo": "Estado americano declara situação de emergência após onda de ataques cibernéticos",
-   "resumo": "O governador de Maryland, Wes Moore, decretou estado de emergência após ataques cibernéticos afetarem o sistema de auxílio-desemprego local. Pelo menos outros 11 estados americanos enfrentaram problemas similares recentemente. De acordo com as autoridades, os ataques estão utilizando inteligência artificial para localizar brechas em redes governamentais com maior facilidade e rapidez. O FBI e o Departamento de Trabalho dos Estados Unidos já abriram investigações para apurar a autoria dos crimes.",
-   "imagem": "https://s2-g1.glbimg.com/Veh5p5L9Uwmr1gkIwzhyYB3EzrU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/D/9Q8nk1RuGrll5s7uldEg/kevin-horvat-pyjp2zmxulk-unsplash.jpg",
-   "data": "2026-12-12T00:33:30+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml",
-   "titulo": "Estado americano declara situação de emergência após onda de ataques cibernéticos",
-   "resumo": "O governador de Maryland, nos Estados Unidos, declarou situação de emergência após uma série de ataques cibernéticos que atingiram sistemas públicos essenciais, incluindo o serviço de auxílio-desemprego. O problema afeta pelo menos outros 11 estados americanos e é investigado pelo FBI e pelo Departamento de Trabalho. Segundo as autoridades estaduais, os criminosos estão utilizando inteligência artificial para identificar brechas com rapidez e paralisar redes públicas e privadas em uma frequência alarmante.",
-   "imagem": "https://s2-g1.glbimg.com/Veh5p5L9Uwmr1gkIwzhyYB3EzrU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/D/9Q8nk1RuGrll5s7uldEg/kevin-horvat-pyjp2zmxulk-unsplash.jpg",
-   "data": "2026-12-12T00:33:30+00:00"
   }
  ],
  "bloqueados": [
-  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
-  "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
-  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
-  "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
-  "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
   "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
-  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
   "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
-  "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
-  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
-  "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
-  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
-  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
   "https://g1.globo.com/fantastico/noticia/2026/11/29/tecnica-enfermagem-agride-idoso-alzheimer.ghtml",
-  "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/fachin-encerra-ano-do-judiciario-com-apelo-contra-guerra-de-liminares-que-marcou-o-stf-nos-ultimos-tempos.ghtml",
+  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
+  "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/10/nando-reis-ivete-sangalo-ferrugem-e-pixote-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
+  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
+  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
+  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
   "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
+  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
+  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
+  "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
+  "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/fachin-encerra-ano-do-judiciario-com-apelo-contra-guerra-de-liminares-que-marcou-o-stf-nos-ultimos-tempos.ghtml",
+  "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
   "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/17/condenado-por-matar-a-mulher-apos-52-anos-de-casamento-homem-morre-cinco-meses-depois-da-sentenca.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
   "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/10/nando-reis-ivete-sangalo-ferrugem-e-pixote-veja-o-que-fazer-em-campinas-e-regiao.ghtml"
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml"
  ]
 }
