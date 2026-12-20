@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T23:57:47.337632+00:00",
+ "atualizado_em": "2026-12-20T15:19:39.776031+00:00",
  "fontes": [
   "g1 · Geral",
   "g1 · Campinas",
@@ -15,6 +15,14 @@
   "r/PathOfExile2"
  ],
  "itens": [
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/20/o-que-fazer-se-seus-dados-vazaram-em-ataque-hacker-a-empresas-online.ghtml",
+   "titulo": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
+   "resumo": "Com o aumento de ataques cibernéticos contra grandes empresas no Brasil, como Gol, iFood, Estapar e Caixa Vida e Previdência, dados pessoais de milhões de clientes foram expostos a riscos de fraudes e golpes. Somente em 2026, a ANPD registrou mais de mil incidentes de segurança. Especialistas alertam que muitos usuários só descobrem a exposição ao receber alertas oficiais ou notar movimentações atípicas, como tentativas de login não autorizadas e solicitações suspeitas de troca de senha.",
+   "imagem": "https://s2-g1.glbimg.com/FPrQgj9jay7HCuRWtrQ6bCA8TlY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/i/ysQdWZTayVOEbOqZcLxw/dados-2.jpg",
+   "data": "2026-12-20T03:00:01+00:00"
+  },
   {
    "fonte": "g1 · Geral",
    "link": "https://g1.globo.com/pi/piaui/piaui-de-riquezas/noticia/2026/12/19/luzilandia-piaui.ghtml",
@@ -966,194 +974,34 @@
    "resumo": "Um idoso de 70 anos morreu neste sábado após ficar internado por um mês em decorrência de um acidente com um triciclo adaptado em Campinas (SP). O acidente ocorreu na Avenida Lix da Cunha no dia 11 de novembro, quando o veículo colidiu com tachões na pista após supostamente ser fechado por um carro. A passageira sobreviveu. Segundo a Emdec, o condutor e a acompanhante estavam sem capacete, e o veículo autopropelido não tinha autorização regulamentar para trafegar em vias com limite de 60 km/h.",
    "imagem": "https://s2-g1.glbimg.com/UGIhZqzXaBpwhcFNRpVkGWbJNWU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/9/wQrcLrS7CVFpGtNibtBQ/area-1-17-.png",
    "data": "2026-12-13T15:50:15+00:00"
-  },
-  {
-   "fonte": "g1 · Campinas",
-   "link": "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/13/ivete-chama-fa-no-palco-e-vozeirao-impressiona-em-feat-com-musica-gospel-em-campinas.ghtml",
-   "titulo": "Ivete chama fã no palco e vozeirão impressiona em feat com música gospel em Campinas",
-   "resumo": "Durante apresentação da turnê \"Ivete Clareou\" em Campinas (SP), a cantora Ivete Sangalo convidou um fã da plateia para subir ao palco e cantar com ela. O fã, identificado como Michael Santiago, é cantor gospel com experiência em musicais e navios, e surpreendeu o público ao interpretar a canção \"Consagração\", sucesso de Aline Barros puxado pela própria artista. Indicado por uma backing vocal da equipe, Michael relatou emoção e nervosismo diante da repercussão do dueto improvisado.",
-   "imagem": "https://s2-g1.glbimg.com/-9EdDyk09sDWIqmyMmEWUR_Th3I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/s/kvAvIxQwqE4wBKeNFnqg/design-sem-nome-2026-12-13t114705.067.jpg",
-   "data": "2026-12-13T14:51:45+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/13/mega-sena-concurso-3098-confira-os-numeros-sorteados.ghtml",
-   "titulo": "Mega-Sena 3.098 acumula e prêmio vai a R$ 16 milhões; veja os números sorteados",
-   "resumo": "O concurso 3.098 da Mega-Sena acumulou após nenhuma aposta acertar as seis dezenas sorteadas neste domingo, fazendo o prêmio principal saltar para R$ 16 milhões. Os números sorteados foram 14, 16, 25, 33, 34 e 35. Na quina, 42 apostas foram premiadas com cerca de R$ 26,9 mil cada, enquanto a quadra registrou mais de 2,5 mil ganhadores com valor de R$ 646,58. A aposta mínima da loteria custa R$ 6 e os jogos podem ser realizados nas lotéricas credenciadas ou pelos canais digitais oficiais da Caixa até o horário limite do próximo sorteio.",
-   "imagem": "https://s2-g1.glbimg.com/qy4fKjxagQL_B-wFUYEdO2hUGeg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/j/P/SWmVpCSYe2ZiGlHFWwmQ/mega.jpeg",
-   "data": "2026-12-13T14:05:06+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/influenciadores-transformam-a-rotina-no-campo-em-conteudo-para-as-redes.ghtml",
-   "titulo": "Influenciadores transformam a rotina no campo em conteúdo para as redes",
-   "resumo": "A rotina no campo e o cuidado com animais têm conquistado grande público nas redes sociais por meio de produtores do interior paulista. Em Álvares Machado, o médico veterinário Júnior Guerreiro acumula mais de 2 milhões de seguidores compartilhando vídeos de sua lida diária e de seus animais. Já no município de Rosana, o produtor rural Antônio Marcos Ferreira e sua esposa, Maria Cecília, já divulgaram cerca de 10 mil vídeos mostrando o trabalho rural, transformando o cotidiano da fazenda em um sucesso na internet com grande engajamento.",
-   "imagem": "https://s2-g1.glbimg.com/FzBYgZsuwU2UXjVrQwQQDsk6sQQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/I/FnxQ4DR9AdFQ9Ssf21AQ/bau-influencer-rural-frame-2180.jpeg",
-   "data": "2026-12-13T10:30:00+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/sao-roque-lidera-a-producao-de-louro-em-sp-e-fazendas-registram-aumento-da-procura.ghtml",
-   "titulo": "São Roque lidera a produção de louro em SP e fazendas registram aumento da procura",
-   "resumo": "O município de São Roque consolidou-se como o principal produtor de louro no estado de São Paulo, impulsionado pela alta demanda após o período da pandemia, que elevou o preço do quilo da folha de R$ 3 para R$ 15. A erva é amplamente utilizada na gastronomia, na indústria de óleos essenciais e no armazenamento de grãos. Diante da intensa procura que supera a capacidade local, grandes produtores chegam a buscar fornecimento parceiro no Rio Grande do Sul, enquanto o comércio de mudas da planta também segue em forte expansão regional.",
-   "imagem": "https://s2-g1.glbimg.com/WxP1ZTkDqJ2tsBQxdgdRnWi9GZQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/r/6RcV58TGAmmaTNnMM2Tw/sor-producao-louro-video-mixdown-2-frame-78.jpeg",
-   "data": "2026-12-13T10:30:00+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/loterias/noticia/2026/12/13/mega-sena-pode-pagar-r-12-milhoes-neste-domingo-g1-transmite-ao-vivo.ghtml",
-   "titulo": "Mega-Sena pode pagar R$ 12 milhões neste domingo; g1 transmite ao vivo",
-   "resumo": "O concurso 3.098 da Mega-Sena foi programado com estimativa de prêmio de R$ 12 milhões para quem acertasse as seis dezenas no sorteio matinal de domingo em São Paulo. O acumulado decorreu do concurso anterior, em que ninguém levou o prêmio principal, embora apostas do Paraná tenham faturado mais de R$ 23 mil com cinco acertos. O portal g1 realiza a transmissão ao vivo dos sorteios das Loterias Caixa, e os apostadores podem concorrer realizando apostas simples no valor mínimo de R$ 6 por meio de casas lotéricas ou pelas plataformas online.",
-   "imagem": "https://s2-g1.glbimg.com/PiWlLi5ewKcoHIeUBaB5eWHX9Yg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/n/hYlvhFRMWHYN7QY4XkQg/edicao-imagens-g1-45-.png",
-   "data": "2026-12-13T09:36:36+00:00"
-  },
-  {
-   "fonte": "g1 · Campinas",
-   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/13/mae-e-filha-fazem-primeiro-voo-juntas-como-comissarias-uma-diversao.ghtml",
-   "titulo": "Mãe e filha fazem primeiro voo juntas como comissárias: 'Uma diversão'",
-   "resumo": "A comissária de bordo Cristina Francisco de Jesus, de 59 anos, e sua filha, Nathalia Cuencas, de 30 anos, voaram juntas a trabalho pela primeira vez. O encontro ocorreu no Aeroporto Internacional de Viracopos, em Campinas. Apesar de a mãe liderar em casa, no avião as regras de senioridade deram mais autoridade à filha. As duas relataram que a rotina compartilhada foi tranquila e divertida, aproveitando o período para almoçar e passear juntas durante um pernoite em Florianópolis.",
-   "imagem": "https://s2-g1.glbimg.com/ThuDc0OzvvazuKT3tkbApVAqgSA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/7/FjBOGMTVWtWiTA9mlvwQ/design-sem-nome-82-.jpg",
-   "data": "2026-12-13T08:00:00+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/13/menos-carne-bovina-mais-frango-como-os-precos-devem-mudar-o-prato-dos-brasileiros-em-2027.ghtml",
-   "titulo": "Menos carne bovina, mais frango: como os preços devem mudar o prato dos brasileiros em 2027",
-   "resumo": "Um relatório da Consultoria Agro do Itaú BBA aponta que o brasileiro deve diminuir o consumo de carne bovina e aumentar o de frango até 2027. A projeção indica que a ingestão per capita de carne bovina cairá de 32,2 quilos em 2025 para 29,7 quilos em 2027, em decorrência da redução na oferta de gado para abate no ciclo pecuário, elevando os preços. Já o frango alcançará a marca recorde de 45,7 quilos por habitante, consolidando-se como a proteína mais acessível financeiramente para as famílias.",
-   "imagem": "https://s2-g1.glbimg.com/_GXFWq5HwyQdBSbp6mav-W4vWBI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/3/nKrkDCQMaPlWVH7jyRPQ/montagem-horizontal-1280x720px-42-.jpg",
-   "data": "2026-12-13T08:00:00+00:00"
-  },
-  {
-   "fonte": "g1 · Campinas",
-   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/13/de-sobrenomes-exclusivos-a-sorvete-de-lavanda-veja-curiosidades-de-holambra-cidade-na-lista-da-onu-de-melhores-vilas-do-mundo.ghtml",
-   "titulo": "De sobrenomes exclusivos a sorvete de lavanda: veja curiosidades de Holambra, cidade na lista da ONU de melhores vilas do mundo",
-   "resumo": "Holambra, no interior de São Paulo, conquistou o selo de Melhores Vilas Turísticas do Mundo, conferido pela ONU Turismo, sendo a terceira localidade do Brasil a obter a honraria. Conhecida como Capital Nacional das Flores e marcada pela forte arquitetura e cultura holandesa, a cidade concorreu contra 268 destinos globais. O reconhecimento valoriza locais que unem desenvolvimento turístico sustentável à preservação do patrimônio cultural, natural e de suas atividades econômicas.",
-   "imagem": "https://s2-g1.glbimg.com/hhdbinxwqZNNX1I3fujr9fS9Irk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/k/X/USFpgcSmKZFUrAU3BWOQ/img-20220901-134146463.jpg",
-   "data": "2026-12-13T07:00:01+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/g1-explica/noticia/2026/12/13/por-que-uma-compra-de-r-1-mil-parece-mais-barata-em-10-parcelas-de-r-100.ghtml",
-   "titulo": "Por que uma compra de R$ 1 mil parece mais barata em 10 parcelas de R$ 100?",
-   "resumo": "A psicologia e a economia comportamental explicam a tendência brasileira de parcelar compras: a fragmentação do pagamento altera a percepção de gasto, fazendo o cérebro focar na prestação em vez do montante total. Assim, parcelar R$ 1 mil em dez vezes de R$ 100 causa a falsa sensação de economia. Especialistas alertam, no entanto, que esse hábito exige disciplina financeira, já que o acúmulo de parcelas e a incidência eventual de juros podem comprometer seriamente o orçamento mensal familiar.",
-   "imagem": "https://s2-g1.glbimg.com/f6v9fksYtGaHKp4z8_G5PD-hnpY=/s.glbimg.com/jo/g1/f/original/2018/10/11/dividas.png",
-   "data": "2026-12-13T07:00:01+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-aprofunda-crise-social-na-argentina-apos-tres-anos-de-governo-milei.ghtml",
-   "titulo": "Ajuste fiscal aprofunda crise social na Argentina após três anos de governo Milei",
-   "resumo": "Após três anos de mandato do presidente Javier Milei, a crise social na Argentina vem se agravando sob o impacto das medidas de ajuste fiscal. Embora a inflação oficial demonstre arrefecimento macroeconômico, a perda do poder de compra real elevou a pobreza e a indigência. O cenário conta ainda com fechamento médio diário de 32 empresas e demissão formal de 490 trabalhadores. O endividamento atinge necessidades básicas, como energia e alimentação, em meio à recessão econômica vigente.",
-   "imagem": "https://s2-g1.glbimg.com/2v3_9xZnoeieJJB34OGwd4kKQcg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/j/fOvKzjTwKSVmmsrzl5uQ/2026-12-09t225400z-465303844-rc2k4palft1y-rtrmadp-3-argentina-economy.jpg",
-   "data": "2026-12-13T07:00:01+00:00"
-  },
-  {
-   "fonte": "g1 · Tecnologia",
-   "link": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/foto-com-o-celular-de-ponta-cabeca-a-imagem-fica-melhor-ou-e-so-um-mito.ghtml",
-   "titulo": "Foto com o celular de ponta-cabeça: a imagem fica melhor ou é só um mito?",
-   "resumo": "Especialistas esclarecem se virar o celular de ponta-cabeça realmente melhora fotos. A resolução da câmera não muda independentemente da posição do aparelho. Contudo, posicionar a lente mais para baixo altera a perspectiva e os ângulos da imagem sem exigir que a pessoa se abaixe, criando um efeito visual que valoriza o enquadramento de objetos, crianças ou animais de estimação. A prática ajuda a aproximar a lente do solo e centralizar melhor os elementos fotografados.",
-   "imagem": "https://s2-g1.glbimg.com/E3UzA6s_yRq4BQi5okkSNCJlp-o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/R/A/vhLxZZTC6RBjrAYKQIkw/captura-de-tela-2025-03-06-as-17.15.37.png",
-   "data": "2026-12-13T05:00:00+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-mira-concessoes-de-beneficios-sociais-por-decisao-judicial-entenda.ghtml",
-   "titulo": "Ajuste fiscal mira concessões de benefícios sociais por decisão judicial; entenda",
-   "resumo": "O governo federal propôs, por meio da Emenda Constitucional do ajuste fiscal, medidas para conter a concessão do Benefício de Prestação Continuada (BPC) pela via judicial. Entre janeiro e novembro de 2026, 22,6% dos novos benefícios foram aprovados pela Justiça, patamar considerado excessivo pela equipe econômica, apesar do recuo frente aos 35,5% de 2025. Entidades de previdência e a OAB criticam as mudanças, enquanto os gastos projetados com o BPC em 2026 devem alcançar R$ 133,7 bilhões.",
-   "imagem": "https://s2-g1.glbimg.com/qUQAJZQdnQK65ZMxiOBcksrSjTc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/e/vxQIkUTNeJuZOa5471NA/58685ddf-9bca-46e3-9b3f-2e2fd43fa298.jpg",
-   "data": "2026-12-13T03:00:00+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/uniao-europeia-adia-decisao-sobre-retomada-das-importacoes-de-frango-e-mel-do-brasil-impasse-preocupa-produtores.ghtml",
-   "titulo": "União Europeia adia decisão sobre retomada das importações de frango e mel do Brasil; impasse preocupa produtores",
-   "resumo": "A União Europeia adiou para janeiro de 2027 a decisão a respeito da retomada das compras de frango e mel procedentes do Brasil, trazendo incerteza e preocupação aos produtores nacionais. O embargo comercial, vigente desde setembro de 2026 por alegações de falhas de controle, afeta diretamente empresas que dependem de contratos com países do bloco e agora enfrentam impasses estratégicos para planejar novos negócios futuros.",
-   "imagem": "https://s2-g1.glbimg.com/TpHWIMdn6MkXs3qyoMkeF48_iJA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/S/x0G6VBSzSlXx6wzZ5sgA/globo-canal-4-20261212-2000-frame-98691.jpeg",
-   "data": "2026-12-13T00:49:49+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/pe/pernambuco/videos-ne2/playlist/videos-ne2-de-sabado-12-de-dezembro-de-2025.ghtml",
-   "titulo": "VÍDEOS: NE2 de sábado, 12 de dezembro de 2025",
-   "resumo": "A edição do telejornal NE2 exibida no sábado disponibilizou seus vídeos com a cobertura das principais notícias do estado de Pernambuco. A publicação reúne as reportagens e os acontecimentos mais relevantes transmitidos ao longo da programação regional, permitindo aos telespectadores e leitores acompanhar os fatos locais de destaque no território pernambucano diretamente por meio da plataforma digital de vídeos.",
-   "imagem": "https://s2-g1.glbimg.com/riNeEMfD-PkApfeo6OPnEMyTJNs=/s01.video.glbimg.com/deo/vi/25/07/15330725",
-   "data": "2026-12-13T00:43:06+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/brasil-tem-mais-de-20-milhoes-de-superendividados.ghtml",
-   "titulo": "Brasil tem mais de 20 milhões de superendividados",
-   "resumo": "O número de pessoas superendividadas no Brasil cresceu 75% em cinco anos, ultrapassando a marca de 20 milhões de cidadãos enquadrados como endividados de risco pelo Banco Central. Diante desse cenário alarmante, órgãos de defesa do consumidor, como o Procon do Rio de Janeiro, intensificaram audiências de conciliação para intermediar negociações entre credores e devedores que recorreram a empréstimos contínuos e cartões.",
-   "imagem": "https://s2-g1.glbimg.com/PYZMquA3w-Qn9Ha_dst4Hwv1FaY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/A/lejJQQRuWN1NtTQGbs9Q/globo-canal-4-20261212-2000-frame-111197.jpeg",
-   "data": "2026-12-13T00:38:24+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/go/goias/noticia/2026/12/12/acidente-entre-caminhao-e-quatro-carros-mata-motorista-em-rodovia-de-caldas-novas.ghtml",
-   "titulo": "Acidente entre caminhão e quatro carros mata motorista em rodovia de Caldas Novas",
-   "resumo": "Uma colisão envolvendo um caminhão carregado de milho e quatro carros resultou na morte de uma pessoa na rodovia GO-309, em Caldas Novas, Goiás. O motorista da carreta morreu no local após o veículo capotar, enquanto outros dois ocupantes de veículos atingidos sofreram ferimentos leves e foram encaminhados ao hospital. A pista molhada e árvores caídas exigiram trabalhos de desobstrução realizados pelos bombeiros.",
-   "imagem": "https://s2-g1.glbimg.com/xF117wJUveopoYOjTVd27JGSUWY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/J/LOPmBJQ0ayuqn721Acyg/copia-de-copia-de-padrao-foto-g1-goias-2026-12-12t205644.263.jpg",
-   "data": "2026-12-13T00:26:19+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/mudancas-climaticas-e-guerra-na-ucrania-levam-governos-de-paises-europeus-a-preparar-populacao-para-situacoes-de-emergencia.ghtml",
-   "titulo": "Mudanças climáticas e guerra na Ucrânia levam governos de países europeus a preparar população para situações de emergência",
-   "resumo": "Governos europeus estão intensificando o treinamento e a preparação de suas populações para enfrentar situações de emergência, motivados por fatores como as mudanças climáticas e o impacto do conflito na Ucrânia. No Reino Unido, a campanha \"Be Ready\" disponibiliza orientações para cenários como apagões totais, ensinando como garantir água potável e manter a higiene. As medidas abrangem desde alertas sobre potenciais crises militares até eventos climáticos severos e ataques cibernéticos.",
-   "imagem": "https://s2-g1.glbimg.com/xS401sYXfu1-BQD4iGjV2REbyIA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/A/oTno1vSyiZBG9AAykCzA/globo-canal-4-20261212-2000-frame-85795.jpeg",
-   "data": "2026-12-13T00:25:58+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/rs/rio-grande-do-sul/blog/reporter-farroupilha/post/2026/12/12/cavalgadas-do-bem-mobilizam-150-grupos-em-94-cidades-gauchas.ghtml",
-   "titulo": "Cavalgadas do Bem mobilizam 150 grupos em 94 cidades gaúchas",
-   "resumo": "A 8ª edição das Cavalgadas do Bem mobilizou mais de 3 mil cavaleiros em 94 municípios do Rio Grande do Sul para arrecadar alimentos para famílias em situação de vulnerabilidade e entidades assistenciais. Integrada à campanha Natal do Bem, a ação reuniu 150 grupos tradicionalistas que recolheram mantimentos de porta em porta, com a meta de superar 100 toneladas em doações. Em cidades como Guaíba e Alegrete, voluntários a cavalo e caminhonetes com som percorreram os bairros recolhendo donativos.",
-   "imagem": "https://s2-g1.glbimg.com/cod-ju0yVeG9hepBPOpCNJORI_8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/v/5xCOlZRyAMB1BlsBMwBg/cavalgada.jpeg",
-   "data": "2026-12-13T00:21:27+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/tragedia-em-fabrica-de-explosivos-na-servia-mata-11-pessoas-e-fere-mais-de-17-mil.ghtml",
-   "titulo": "Tragédia em fábrica de explosivos na Sérvia mata 11 pessoas e fere mais de 1,7 mil",
-   "resumo": "Uma série de explosões em uma fábrica estatal de explosivos e materiais de defesa nos arredores de Belgrado, na Sérvia, deixou 11 mortos e mais de 1,7 mil feridos. O impacto causou tremores de terra e destruição em bairros vizinhos, com telhados e portas arrancados pela força das detonações. Em decorrência da tragédia, o governo sérvio decretou luto oficial de três dias, enquanto equipes atuam na retirada de moradores das áreas de risco e recomendam cautela com a rede de água local.",
-   "imagem": null,
-   "data": "2026-12-13T00:12:29+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/morre-um-dos-tripulantes-resgatados-de-naufragio-no-rio-grande-do-sul.ghtml",
-   "titulo": "Marinha vai investigar se houve falha na comunicação para o início das buscas por vítimas de naufrágio no RS",
-   "resumo": "O mestre do barco pesqueiro Alalunga V, resgatado após o naufrágio da embarcação na costa do Rio Grande do Sul, morreu no hospital após sofrer paradas cardíacas decorrentes de complicações como rabdomiólise. Ele e outros nove tripulantes sobreviveram a 36 horas à deriva em uma balsa improvisada antes do socorro, e quatro pescadores seguem internados. Enquanto isso, as autoridades marítimas apuram eventuais falhas na comunicação do início das buscas, já que 15 pessoas permanecem desaparecidas.",
-   "imagem": "https://s2-g1.glbimg.com/YwQeXEP93_xtzhF2Np5k-Oy1IBY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/c/wAGM1JQNWNemAxbDjQGg/globo-canal-4-20261212-2000-frame-64026.jpeg",
-   "data": "2026-12-13T00:01:48+00:00"
   }
  ],
  "bloqueados": [
-  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
-  "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/17/condenado-por-matar-a-mulher-apos-52-anos-de-casamento-homem-morre-cinco-meses-depois-da-sentenca.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/10/nando-reis-ivete-sangalo-ferrugem-e-pixote-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
-  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
-  "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
-  "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
-  "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
-  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/29/tecnica-enfermagem-agride-idoso-alzheimer.ghtml",
-  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
-  "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
-  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
-  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
   "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
-  "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/fachin-encerra-ano-do-judiciario-com-apelo-contra-guerra-de-liminares-que-marcou-o-stf-nos-ultimos-tempos.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
+  "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
   "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
+  "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
   "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml"
+  "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
+  "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/fachin-encerra-ano-do-judiciario-com-apelo-contra-guerra-de-liminares-que-marcou-o-stf-nos-ultimos-tempos.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
+  "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/29/tecnica-enfermagem-agride-idoso-alzheimer.ghtml",
+  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
+  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/17/condenado-por-matar-a-mulher-apos-52-anos-de-casamento-homem-morre-cinco-meses-depois-da-sentenca.ghtml",
+  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
+  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
+  "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/10/nando-reis-ivete-sangalo-ferrugem-e-pixote-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
+  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml"
  ]
 }
