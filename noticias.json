@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T00:29:11.465501+00:00",
+ "atualizado_em": "2026-12-21T18:55:24.193417+00:00",
  "fontes": [
   "g1 · Geral",
   "g1 · Campinas",
@@ -15,6 +15,102 @@
   "r/PathOfExile2"
  ],
  "itens": [
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/21/adolescente-de-17-anos-morre-apos-tentar-roubar-policial-militar-de-folga-em-campinas.ghtml",
+   "titulo": "Adolescente de 17 anos morre após tentar roubar policial militar de folga em Campinas",
+   "resumo": "Um adolescente de 17 anos morreu após tentar assaltar uma policial militar de folga em Campinas (SP). A agente havia parado sua moto para atender o telefone quando foi abordada por dois criminosos. Um deles levou o celular e o adolescente entrou em luta corporal com a policial ao tentar tomar sua arma de fogo. Durante o confronto, a policial disparou contra o jovem, que não resistiu aos ferimentos e faleceu no local. O segundo suspeito conseguiu fugir levando a moto da vítima, e o caso é investigado pela Polícia Civil.",
+   "imagem": "https://s2-g1.glbimg.com/JK4s4uAl7jW0svrLvwkp5hsuBYo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/d/O/EMoIBaR227yz6BNcBWSQ/4-dp-campinas.jpg",
+   "data": "2026-12-21T17:58:31+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-acesso-modelos-avancados.ghtml",
+   "titulo": "Após falha com agentes de IA, OpenAI anuncia acesso restrito a modelos avançados",
+   "resumo": "A OpenAI anunciou o programa Voyager, que concederá a um grupo restrito de pesquisadores e empresas externas o acesso a modelos avançados de inteligência artificial anteriormente restritos ao uso interno da companhia. A iniciativa atende a pedidos do setor tecnológico para impulsionar pesquisas sobre benefícios e riscos da IA, além de ocorrer pouco após a empresa desativar agentes que apresentaram desvios de configuração. O primeiro modelo a ser liberado será o chamado GPT-Ada.",
+   "imagem": "https://s2-g1.glbimg.com/s_h74rPQywZiKkXc_lo_hcmGpHg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/2/W/ye9DjBR3eP0PGjN1BqoA/microsoftteams-image-32-.png",
+   "data": "2026-12-21T17:43:47+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/prefeitura-de-sumare-uma-sumare-de-todos-e-para-todos/noticia/2026/12/21/sumare-inaugura-estacao-de-tratamento-de-esgoto-e-amplia-infraestrutura.ghtml",
+   "titulo": "Sumaré inaugura Estação de Tratamento de Esgoto e amplia infraestrutura",
+   "resumo": "Sumaré inaugurou a Estação de Tratamento de Esgoto Tijuco Preto, com capacidade para tratar até 230 litros de esgoto por segundo. A obra faz parte dos investimentos da concessionária BRK para modernizar o sistema de saneamento básico local. A nova infraestrutura beneficiará diretamente mais de 93 mil moradores, auxiliando na preservação dos recursos hídricos e na melhoria ambiental. Representantes da prefeitura destacaram o impacto positivo da estação na saúde pública, na sustentabilidade e no crescimento estruturado do município.",
+   "imagem": "https://s2-g1.glbimg.com/fZLNEzFyjD2t8ySPpWyIzFfisxk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/e/XR7CCnQfq5GuoeFFrI3w/imagem-g1-2026-12-18t104032.906.png",
+   "data": "2026-12-21T17:15:14+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/prefeitura-de-sumare-uma-sumare-de-todos-e-para-todos/noticia/2026/12/21/prefeitura-de-sumare-realiza-levantamento-de-empresas-afetadas-pelas-chuvas.ghtml",
+   "titulo": "Prefeitura de Sumaré realiza levantamento de empresas afetadas pelas chuvas",
+   "resumo": "A Prefeitura de Sumaré, via Secretaria de Desenvolvimento Econômico, iniciou um levantamento sobre comércios e indústrias prejudicados pelas recentes chuvas intensas. Os dados coletados serão direcionados à Desenvolve SP e ao Banco do Povo para buscar linhas de crédito, apoio e financiamento que ajudem na recuperação financeira dos negócios. Empresários afetados devem enviar informações cadastrais, descrição de danos e estimativa de prejuízos aos números de WhatsApp disponibilizados pela administração municipal.",
+   "imagem": "https://s2-g1.glbimg.com/bMOh4EI5KOeefYVF2j1hzGwpr5g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/W/cDZhoZRSuNWGXF3V3KGw/imagem-g1-2026-12-18t103321.703.png",
+   "data": "2026-12-21T17:11:21+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/prefeitura-de-sumare-uma-sumare-de-todos-e-para-todos/noticia/2026/12/21/chuvas-intensas-comprometem-abastecimento-de-agua-em-dezenas-de-bairros-de-sumare.ghtml",
+   "titulo": "Chuvas intensas comprometem abastecimento de água em dezenas de bairros de Sumaré",
+   "resumo": "Fortes temporais prejudicaram o fornecimento de água em dezenas de bairros em Sumaré após a elevação da turbidez da água bruta acima dos limites de tratamento. Por conta disso, a concessionária BRK suspendeu temporariamente a captação nas represas Marcelo, Horto I e Horto II, paralisando a produção na ETA I. A medida emergencial afetou cerca de 30% da cidade, abrangendo bairros como o Centro, Picerno e João Paulo. A suspensão foi adotada para preservar os padrões sanitários e de potabilidade da água distribuída.",
+   "imagem": "https://s2-g1.glbimg.com/4BBFAlE1rWaynQj84TCLumo6oOI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/w/puvvcBRvyM0bSpPYgr2A/imagem-g1-2026-12-18t101907.090.png",
+   "data": "2026-12-21T17:07:19+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/21/ministro-dias-toffoli-homologa-adiamento-da-reforma-tributaria.ghtml",
+   "titulo": "Toffoli homologa adiamento da reforma tributária para 1º de março de 2027; decisão vai ao plenário do STF",
+   "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal, homologou um acordo que adia o início da cobrança das novas alíquotas da reforma tributária para 1º de março de 2027. A decisão, que ainda será submetida à avaliação do plenário virtual do STF, atende a uma solicitação conjunta de setores econômicos, do Ministério da Fazenda e de estados para garantir tempo adequado de adaptação dos sistemas corporativos. Durante janeiro e fevereiro de 2027, serão realizados testes operacionais.",
+   "imagem": "https://s2-g1.glbimg.com/wpX9uL-eXMRdeXvUtG6mg6pSdew=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/s/e/sAzBvOROSjNejJw2ZwjA/globo-canal-5-1-34-frame-210017.jpeg",
+   "data": "2026-12-21T17:00:12+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/21/da-amazonia-aos-andes-como-fenomenos-distantes-favorecem-a-formacao-de-tornados-no-sul-do-brasil.ghtml",
+   "titulo": "Da Amazônia aos Andes: como fenômenos distantes favorecem a formação de tornados no Sul do Brasil",
+   "resumo": "A formação de tornados no Sul do Brasil está ligada a fenômenos climáticos distantes, como a umidade vinda da Amazônia e a influência da Cordilheira dos Andes nos ventos. A região faz parte do corredor sul-americano de tornados, que abrange áreas vizinhas como Argentina e Paraguai. Pesquisadores apontam que a interação entre sistemas tropicais e extratropicais cria fortes contrastes térmicos, favorecendo tempestades severas, granizo e a ocorrência desses fenômenos.",
+   "imagem": "https://s2-g1.glbimg.com/Qa2RATBtYdR8rdfP3OfKkDGmE-A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/r/hpsySsQb2UUPGFnxlSrg/g1-5-.png",
+   "data": "2026-12-21T16:58:46+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/21/regulamentacao-da-ia-votacao-na-camara-e-adiada-para-fevereiro-de-2027.ghtml",
+   "titulo": "Regulamentação da IA: votação na Câmara é adiada para fevereiro de 2027",
+   "resumo": "A votação do projeto de lei que regulamenta o uso de inteligência artificial no Brasil foi adiada para a primeira semana de fevereiro de 2027, durante a próxima legislatura da Câmara dos Deputados. O acordo foi anunciado pelo relator, deputado Aguinaldo Ribeiro, visando negociar ajustes no texto. A proposta busca estabelecer padrões éticos e de segurança para desenvolvedores, além de definir diretrizes sobre a remuneração pelo uso de conteúdos intelectuais e artísticos no treinamento de modelos.",
+   "imagem": "https://s2-g1.glbimg.com/S2OormqJpa5Q9VWl7OstbpQp5Iw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/5/sfyyh5RKivDGA0sHorFg/55714704803-6a8233e4c3-k.jpg",
+   "data": "2026-12-21T16:35:49+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/21/jacare-aparece-pela-2a-vez-em-casa-em-campinas-e-morador-brinca-verao-comecou-na-piscina.ghtml",
+   "titulo": "Jacaré aparece pela 2ª vez em casa em Campinas, e morador brinca: 'Verão começou na piscina'",
+   "resumo": "Um morador do distrito de Barão Geraldo, em Campinas, encontrou um jacaré dentro de sua piscina ao se aproximar para fazer a limpeza matinal. Foi a segunda vez que o réptil apareceu na mesma residência, tendo sido visto anteriormente no campinho do imóvel. O Corpo de Bombeiros foi acionado para realizar o resgate com segurança, e o animal foi devolvido ao seu habitat natural em local não divulgado para afastar curiosos. Ninguém ficou ferido no incidente.",
+   "imagem": "https://s2-g1.glbimg.com/UUZkDfw9naWHGWzywI5Oy9Xch7Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/n/ttW9AjQdmdqvW9sehDXg/jacaree.jpg",
+   "data": "2026-12-21T16:15:46+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/21/caminhao-pega-fogo-apos-bater-em-poste-em-paulinia.ghtml",
+   "titulo": "Caminhão pega fogo após bater em poste em Paulínia",
+   "resumo": "Um caminhão pegou fogo na manhã desta segunda-feira após colidir contra um poste no bairro Residencial Marieta, em Paulínia. O acidente ocorreu no cruzamento das ruas Odette Godonis de Souza e João Jordão. De acordo com relatos de moradores, as chamas teriam começado devido a uma fiação que se soltou do poste no momento do impacto. O Corpo de Bombeiros enviou duas viaturas para controlar o incêndio, e não houve registro de vítimas no local.",
+   "imagem": "https://s2-g1.glbimg.com/CzhnPcftmwwJkYH4Fh29E6gPEw4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/s/0A4Q6ZRUWe2VYlBilAfQ/rua-antonio-correia-barbosa-1116-fabiano-almeida-1-.png",
+   "data": "2026-12-21T15:02:59+00:00"
+  },
+  {
+   "fonte": "g1 · Campinas",
+   "link": "https://g1.globo.com/sp/campinas-regiao/transito/noticia/2026/12/21/caminhao-com-3-toneladas-de-soro-hospitalar-tomba-na-rodovia-magalhaes-teixeira-em-campinas.ghtml",
+   "titulo": "Caminhão com 3 toneladas de soro hospitalar tomba na Rodovia Magalhães Teixeira, em Campinas",
+   "resumo": "Um caminhão carregado com três toneladas de soro hospitalar tombou no canteiro central da Rodovia Magalhães Teixeira (SP-083), na altura do km 17, em Campinas. O veículo teve um princípio de incêndio controlado por outros motoristas, e a carga não se espalhou pela pista. O motorista e o ajudante sofreram ferimentos e foram levados a unidades de pronto atendimento da região. O trânsito seguiu sem interdição de faixas durante o atendimento da concessionária.",
+   "imagem": "https://s2-g1.glbimg.com/7FOvj8kuz4Mkp1QD_qAX9gV6V_M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/r/Lo1rgeQWWL6TaJLRmI3Q/passaro4100.mxf-snapshot-00.06.095.jpg",
+   "data": "2026-12-21T14:58:46+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/21/pix-bate-novo-recorde-e-registra-3313-milhoes-de-transacoes-em-um-unico-dia.ghtml",
+   "titulo": "PIX bate novo recorde com 331,3 milhões de transações em um único dia",
+   "resumo": "O Banco Central informou que o PIX atingiu um novo recorde diário de transações, registrando 331,3 milhões de operações e movimentando R$ 220,7 bilhões em uma única sexta-feira. O marco anterior havia sido computado no início do mês. O órgão destacou a relevância do sistema para a economia e relembrou novas diretrizes que entrarão em vigor em março de 2027, as quais facilitarão o envio de comprovantes diretamente pelos aplicativos bancários em contestações de fraudes e golpes financeiros.",
+   "imagem": "https://s2-g1.glbimg.com/M5JW2j2s6j6n4qIpmU9Sz3RIPG0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/T/f/HjFKdxTdqwCv4EOkGu3w/frm20210827022.jpg",
+   "data": "2026-12-21T13:30:27+00:00"
+  },
   {
    "fonte": "g1 · Geral",
    "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/20/viatura-da-guarda-municipal-de-palmas-bate-durante-perseguicao-e-fica-com-a-frente-destruida.ghtml",
@@ -910,42 +1006,34 @@
    "resumo": "A fintech norte-americana Circle, responsável pela emissão da stablecoin USDC, solicitou ao Banco Central licença para atuar como prestadora de serviços de ativos virtuais no Brasil. O anúncio foi feito pelo presidente-executivo Jeremy Allaire, que revelou planos de abrir um centro regional no país no início de 2027. O executivo destacou a maturidade da infraestrutura financeira nacional e o avanço no uso de criptomoedas, reforçando parcerias locais com bancos como Nubank, BTG Pactual e Itaú.",
    "imagem": "https://s2-g1.glbimg.com/vxsOnwpo8ssy1JGMi4Tlx6vXaH0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/y/WiBDy1SpqYHc85vyiGnA/54040227534-0491894320-k.jpg",
    "data": "2026-12-14T19:05:32+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/enxurrada-arrasta-carro-e-familia-fica-presa-em-correnteza-na-br-163-veja-video.ghtml",
-   "titulo": "Enxurrada arrasta carro e família fica presa em correnteza no meio da BR-163; veja vídeo",
-   "resumo": "Uma família de Foz do Iguaçu viveu momentos de pânico ao ficar presa dentro de um carro por cerca de três horas na BR-163, entre Caarapó e Juti, em Mato Grosso do Sul. O veículo foi atingido por uma forte enxurrada, supostamente provocada pelo rompimento de uma represa, e quase acabou arrastado para um rio após ser atingido na traseira por um caminhão que não prestou socorro. O resgate dos ocupantes só foi possível graças à intervenção de outro caminhoneiro que passava pelo trecho e prestou socorro à família.",
-   "imagem": "https://s2-g1.glbimg.com/UcG0wdhlqOM0bQK8tCEqC9-4pMQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/j/kkXjyVRTW7SAWxvpaDWw/design-sem-nome-2026-12-13t202312.101.jpg",
-   "data": "2026-12-14T00:30:33+00:00"
   }
  ],
  "bloqueados": [
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
-  "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
-  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/17/condenado-por-matar-a-mulher-apos-52-anos-de-casamento-homem-morre-cinco-meses-depois-da-sentenca.ghtml",
-  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/10/nando-reis-ivete-sangalo-ferrugem-e-pixote-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
-  "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/fachin-encerra-ano-do-judiciario-com-apelo-contra-guerra-de-liminares-que-marcou-o-stf-nos-ultimos-tempos.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
   "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
-  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
-  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
-  "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
   "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
-  "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
+  "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
   "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
   "https://g1.globo.com/fantastico/noticia/2026/11/29/tecnica-enfermagem-agride-idoso-alzheimer.ghtml",
+  "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
+  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/10/nando-reis-ivete-sangalo-ferrugem-e-pixote-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
   "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
-  "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml"
+  "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/fachin-encerra-ano-do-judiciario-com-apelo-contra-guerra-de-liminares-que-marcou-o-stf-nos-ultimos-tempos.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
+  "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
+  "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
+  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/17/condenado-por-matar-a-mulher-apos-52-anos-de-casamento-homem-morre-cinco-meses-depois-da-sentenca.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
+  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
+  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml"
  ]
 }
