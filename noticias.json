@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T01:29:01.437781+00:00",
+ "atualizado_em": "2026-12-24T16:29:50.779390+00:00",
  "fontes": [
   "g1 · Geral",
   "g1 · Campinas",
@@ -15,6 +15,30 @@
   "r/PathOfExile2"
  ],
  "itens": [
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/24/governo-divulga-novo-calendario-de-pagamento-do-bolsa-familia-veja-datas.ghtml",
+   "titulo": "Governo divulga novo calendário de pagamento do Bolsa Família; veja datas",
+   "resumo": "O Ministério do Desenvolvimento anunciou um novo calendário de pagamentos para o Bolsa Família, com os repasses sendo concentrados em apenas quatro dias úteis a partir da terceira semana de cada mês. A liberação seguirá o dígito final do NIS familiar, substituindo o formato anterior distribuído ao longo de dez dias úteis para acelerar o acesso ao benefício. Uma regra de transição especial será aplicada nos dois primeiros meses do ano para viabilizar as adaptações operacionais do sistema governamental.",
+   "imagem": "https://s2-g1.glbimg.com/WEXzvZzFQ9OV4C0jj1vWAbFInwU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/G/3g0B6RRvm7WFEw2EpUlQ/bolsa-familia.jpg",
+   "data": "2026-12-24T15:52:38+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/24/problema-do-brb-esta-resolvido-diz-governadora-do-df.ghtml",
+   "titulo": "BRB: balanço pendente deve ser publicado em janeiro, diz presidente do banco",
+   "resumo": "O Banco de Brasília (BRB) prevê publicar seu balanço financeiro pendente até o final de janeiro, conforme anúncio conjunto do presidente da instituição e do governo do Distrito Federal. A resolução envolve a criação de uma empresa pública enxuta destinada a absorver dívidas da instituição financeira. A medida foi apontada como fundamental para afastar riscos sobre cerca de 22 bilhões de reais em depósitos judiciais vinculados a tribunais de Justiça, resguardando também correntistas e a estabilidade regional.",
+   "imagem": "https://s2-g1.glbimg.com/Icwv9YyCnxMO8jYS106aFTtVj60=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/x/g67fB8QQAHl97xJeaFUA/h0950-lu-coletiva-brb-24122026-frame-117845.jpeg",
+   "data": "2026-12-24T14:05:11+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/chester-o-superfrango-de-origem-misteriosa-que-conquistou-o-natal-no-brasil.ghtml",
+   "titulo": "Chester, o superfrango de origem misteriosa que conquistou o Natal no Brasil",
+   "resumo": "A história da criação do Chester remonta ao final da década de 1970, quando a Perdigão buscou uma alternativa para competir diretamente com a rival Sadia no mercado natalino. Em vez de importar matrizes de peru dos Estados Unidos, a empresa optou pelo desenvolvimento biológico de uma ave especial no próprio Brasil, caracterizada por maior concentração de carne no peito e nas coxas. O produto rapidamente consolidou-se como um dos pratos mais populares nas ceias de fim de ano de todo o país.",
+   "imagem": "https://s2-g1.glbimg.com/-f91ciHex417ZXNxsin3YqhpxoY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/4/HAOMB3QzGBEyXl0DryOw/montagem-das-tres-carnes-para-o-g1.jpg",
+   "data": "2026-12-24T13:55:22+00:00"
+  },
   {
    "fonte": "g1 · Geral",
    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/23/clint-eastwood-ator-e-diretor-americano-morre-aos-96-anos.ghtml",
@@ -78,6 +102,14 @@
    "resumo": "O sorteio do concurso 938 da Super Sete não teve acertadores para a faixa principal de sete números corretos, resultando no acúmulo da premiação para R$ 2 milhões. Nenhuma aposta conseguiu pontuar na faixa de seis acertos, enquanto 32 apostas registraram cinco acertos, garantindo um prêmio de R$ 1.307,89 para cada ganhador. Premiações menores foram distribuídas para 607 apostas com quatro acertos e mais de 5,5 mil bilhetes que cravaram três acertos. O próximo sorteio da modalidade está previsto para acontecer na segunda-feira seguinte, conforme o cronograma oficial.",
    "imagem": "https://s2-g1.glbimg.com/uN8lM0XE_G7JCmwjkZzKMu11yjI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/t/V/nfrCrFSkulRGSTBiykAg/volantes-super-sete.jpg",
    "data": "2026-12-24T00:50:57+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/22/italia-impostos-bigtechs.ghtml",
+   "titulo": "Itália intensifica cobrança de impostos sobre gigantes de tecnologia e inclui Spotify, TikTok e Google na mira",
+   "resumo": "A Itália ampliou a cobrança de impostos sobre grandes empresas de tecnologia, incluindo Spotify, TikTok e Google em investigações sobre o pagamento do Imposto sobre Valor Agregado (IVA). As autoridades argumentam que o fornecimento de dados pessoais em troca de serviços aparentemente gratuitos configura uma operação de valor econômico sujeita à tributação. A disputa já envolve companhias como Meta, X e LinkedIn, e o desfecho pode influenciar regras tributárias e modelos de negócios em toda a União Europeia.",
+   "imagem": "https://s2-g1.glbimg.com/uVsGqs7PfbHTZx6SJvk4z7aaS7Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/0/kfDtKMSrq6MmpJloTVAA/2026-09-16t120005z-294817933-rc2fuhall57l-rtrmadp-3-brazil-google-carbon.jpg",
+   "data": "2026-12-22T17:58:54+00:00"
   },
   {
    "fonte": "g1 · Geral",
@@ -630,50 +662,35 @@
    "resumo": "A revista científica Science elegeu o uso da inteligência artificial na matemática como o principal avanço científico de 2026. Ao longo do ano, modelos de IA auxiliaram cientistas na resolução de desafios complexos e propuseram possíveis soluções para enigmas históricos, a exemplo da célebre hipótese de Riemann, formulada em 1859. Apesar do entusiasmo com o impacto e a velocidade dos softwares, especialistas apontam a necessidade de validações independentes e debatem o futuro papel dos pesquisadores.",
    "imagem": "https://s2-g1.glbimg.com/bHysrow8GzNSAKVBgwrm8SGQNxY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/X/44xi1KTYSYsHF3km4EMA/2026-12-16t130012z-476455841-rc2b6oaq9t30-rtrmadp-3-ai-health-anxiety.jpg",
    "data": "2026-12-17T19:00:00+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/16/quatro-estados-americanos-entraram-na-justica-contra-as-maiores-empresas-de-tecnologia-do-mundo.ghtml",
-   "titulo": "Quatro estados americanos entraram na Justiça contra as maiores empresas de tecnologia do mundo",
-   "resumo": "Quatro estados dos Estados Unidos acionaram a Justiça contra nove grandes empresas de tecnologia, incluindo OpenAI, Google, Meta e DeepSeek, exigindo a paralisação temporária no avanço dos modelos de inteligência artificial mais sofisticados. Os procuradores-gerais alertam para o perigo de incidentes graves e ataques cibernéticos contra infraestruturas essenciais, como redes de energia e hospitais. A ação judicial cobra a criação de mecanismos independentes de auditoria e maior transparência antes da continuidade dos projetos.",
-   "imagem": "https://s2-g1.glbimg.com/PSC5gF4lIkC7knJ_g0oP1xgmEX4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/M/73NZSHSDWrvcoZYMepFQ/globo-canal-4-20261216-2000-frame-149562.jpeg",
-   "data": "2026-12-17T01:35:00+00:00"
-  },
-  {
-   "fonte": "g1 · Geral",
-   "link": "https://g1.globo.com/sc/santa-catarina/edicao/2026/12/16/videos-nsc-noticias-de-quarta-feira-16-de-dezembro-de-2026.ghtml",
-   "titulo": "VÍDEOS: NSC Notícias de quarta-feira, 16 de dezembro de 2026",
-   "resumo": "A edição do telejornal NSC Notícias reúne as reportagens e os acontecimentos de maior destaque ocorridos em Santa Catarina ao longo do dia. O material audiovisual disponibilizado pelo portal compila as principais informações de interesse público da região, cobrindo temas locais essenciais como segurança pública, economia regional, serviços e os fatos que mobilizaram as comunidades catarinenses na data correspondente.",
-   "imagem": "https://s2-g1.glbimg.com/60IQXY-gGcD_oawIdIh068QCDe4=/s01.video.glbimg.com/deo/vi/16/08/15340816",
-   "data": "2026-12-17T01:34:49+00:00"
   }
  ],
  "bloqueados": [
-  "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/10/nando-reis-ivete-sangalo-ferrugem-e-pixote-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
-  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
-  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/17/condenado-por-matar-a-mulher-apos-52-anos-de-casamento-homem-morre-cinco-meses-depois-da-sentenca.ghtml",
-  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
-  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
-  "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/29/tecnica-enfermagem-agride-idoso-alzheimer.ghtml",
   "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
+  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
+  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
+  "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
   "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
   "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/fachin-encerra-ano-do-judiciario-com-apelo-contra-guerra-de-liminares-que-marcou-o-stf-nos-ultimos-tempos.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/29/tecnica-enfermagem-agride-idoso-alzheimer.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/17/condenado-por-matar-a-mulher-apos-52-anos-de-casamento-homem-morre-cinco-meses-depois-da-sentenca.ghtml",
+  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
   "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
-  "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
-  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
   "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
-  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml"
+  "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
+  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/10/nando-reis-ivete-sangalo-ferrugem-e-pixote-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
+  "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml"
  ]
 }
