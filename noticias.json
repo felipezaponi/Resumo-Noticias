@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T16:31:19.221900+00:00",
+ "atualizado_em": "2026-12-26T01:10:36.650672+00:00",
  "fontes": [
   "g1 · Geral",
   "g1 · Campinas",
@@ -654,59 +654,36 @@
    "resumo": "Para este sábado (19), a previsão meteorológica em Socorro (SP) indica sol com aumento gradual de nebulosidade e pancadas de chuva no fim da manhã e à tarde, culminando em temporal durante a noite. As temperaturas oscilam entre a mínima de 19°C e a máxima de 27°C, com trovoadas no decorrer do dia. Já no domingo (20), o tempo segue com sol e algumas nuvens, mantendo a ocorrência de chuvas rápidas tanto durante o dia quanto à noite, conforme os dados disponibilizados pelo instituto de meteorologia Climatempo.",
    "imagem": "https://s2-g1.glbimg.com/5kFOP-nbdPMSU4B37uRzKcb8IWY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/G/82GtXcSNWuvlhVH5xyAg/previsao-tempo-socorro-2026-12-19-image-today.jpeg",
    "data": "2026-12-19T05:05:59+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/18/bradesco-confirma-alexandre-gluher-como-substituto-de-trabuco-na-presidencia-do-conselho.ghtml",
-   "titulo": "Bradesco confirma Alexandre Glüher como substituto de Trabuco na presidência do conselho",
-   "resumo": "O Bradesco e a holding Bradespar anunciaram Alexandre da Silva Glüher como o novo presidente dos seus conselhos de administração, sucedendo Luiz Carlos Trabuco, que assumirá o Ministério da Fazenda. Glüher já exercia a vice-presidência do colegiado e soma quase cinco décadas de trajetória na instituição financeira, além de passagens por entidades como Febraban e FGC. Com sua promoção, a vice-presidência do conselho será exercida por Maurício Machado de Minas, executivo que atua no banco desde 2009 e liderou frentes de modernização.",
-   "imagem": "https://s2-g1.glbimg.com/6fpsaxMoPpDSZjYIdny9fB1FIdw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/1/B/I1r2B1RRemEIKdDp33pg/app-bradesco.jpg",
-   "data": "2026-12-18T22:17:47+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/18/demora-na-regulamentacao-do-redata-ameaca-us-15-bilhoes-em-investimentos-em-data-centers-no-brasil.ghtml",
-   "titulo": "Demora na regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil",
-   "resumo": "A demora do governo federal em regulamentar o Regime Especial de Tributação para Serviços de Datacenter (Redata) ameaça até US$ 15 bilhões em aportes no Brasil, segundo a Brasscom. Cerca de US$ 5 bilhões já teriam sido perdidos nos últimos seis meses para concorrentes como México, Chile e Estados Unidos, e outros US$ 10 bilhões correm risco iminente de evasão no próximo trimestre. O setor argumenta que a concessão de incentivos tributários é vital para reduzir custos de importação e tornar o país competitivo na atração de data centers.",
-   "imagem": "https://s2-g1.glbimg.com/rZbB-RKsxyebv9kcqphsdK17SVU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/E/i6YEcSQGCHAHUtmpIbfg/whatsapp-image-2026-08-20-at-19.35.56.jpeg",
-   "data": "2026-12-18T21:40:12+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/18/como-divida-recorde-do-mexico-se-compara-a-do-brasil-e-outros-paises-da-america-latina.ghtml",
-   "titulo": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
-   "resumo": "A dívida pública do México atingiu 57,4% do Produto Interno Bruto (PIB) em outubro, registrando seu patamar mais alto dos últimos 35 anos, o equivalente a cerca de US$ 1 trilhão. O endividamento contínuo representa um grande desafio para a presidente Claudia Sheinbaum, que pretende conciliar o equilíbrio das contas públicas com programas sociais e crescimento econômico. Apesar do salto acumulado desde 2008 decorrente de crises e oscilação nas receitas do petróleo, o governo mexicano assegura que a capacidade de honrar os pagamentos está garantida.",
-   "imagem": "https://s2-g1.glbimg.com/RO_IWaTs2PSKi-pivsYwWE6oJro=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/e/wfgA9zSfi4mKtTTNobag/2026-12-14t171913z-2009294704-rc2t7pa98gkn-rtrmadp-3-g20-summit.jpg",
-   "data": "2026-12-18T20:25:52+00:00"
   }
  ],
  "bloqueados": [
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/29/tecnica-enfermagem-agride-idoso-alzheimer.ghtml",
-  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
-  "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
-  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
-  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
-  "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
-  "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/fachin-encerra-ano-do-judiciario-com-apelo-contra-guerra-de-liminares-que-marcou-o-stf-nos-ultimos-tempos.ghtml",
-  "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
   "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
+  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
   "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
-  "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
-  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/29/tecnica-enfermagem-agride-idoso-alzheimer.ghtml",
+  "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
+  "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
   "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
   "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/temporal-causa-alagamentos-e-deixa-onibus-ilhado-com-passageiros-em-campinas.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/10/nando-reis-ivete-sangalo-ferrugem-e-pixote-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
+  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
+  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
+  "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
   "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
   "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/17/condenado-por-matar-a-mulher-apos-52-anos-de-casamento-homem-morre-cinco-meses-depois-da-sentenca.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/10/nando-reis-ivete-sangalo-ferrugem-e-pixote-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml"
+  "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/fachin-encerra-ano-do-judiciario-com-apelo-contra-guerra-de-liminares-que-marcou-o-stf-nos-ultimos-tempos.ghtml",
+  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
+  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml"
  ]
 }
