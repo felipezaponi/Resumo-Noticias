@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T00:40:43.621000+00:00",
+ "atualizado_em": "2026-12-27T16:13:22.616082+00:00",
  "fontes": [
   "g1 · Geral",
   "g1 · Campinas",
@@ -15,6 +15,38 @@
   "r/PathOfExile2"
  ],
  "itens": [
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/27/tio-morre-apos-barco-virar-durante-pescaria-com-sobrinho-em-mg.ghtml",
+   "titulo": "Tio morre após barco virar durante pescaria com sobrinho em MG",
+   "resumo": "Um homem de 59 anos morreu afogado após o barco em que estava virar durante uma pescaria com o sobrinho no Ribeirão Santo Antônio, na zona rural de Patrocínio, Minas Gerais. O acidente aconteceu na noite de sábado, durante uma manobra da embarcação. O sobrinho conseguiu se soltar e nadar com segurança até a margem, mas o tio submergiu. O Corpo de Bombeiros foi chamado e localizou o corpo da vítima a cerca de 8 metros de profundidade e a 12 metros da margem, após trinta minutos de buscas com mergulhadores.",
+   "imagem": "https://s2-g1.glbimg.com/x3UbCYch930YVbbMiT9gjGCAZUs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/s/WizsgPRKyuQnAAEANWCA/design-sem-nome-21-.jpg",
+   "data": "2026-12-27T15:50:11+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/27/sertanejo-domina-as-radios-do-brasil-em-2026-veja-ranking-das-musicas-mais-ouvidas.ghtml",
+   "titulo": "Sertanejo domina as rádios do Brasil em 2026; veja ranking das músicas mais ouvidas",
+   "resumo": "O gênero sertanejo manteve sua hegemonia nas emissoras de rádio do Brasil em 2026, de acordo com relatórios das empresas de monitoramento Crowley e Connectmix. No levantamento divulgado pela Crowley, todas as faixas do ranking das dez mais tocadas pertencem ao ritmo sertanejo, tendo a canção \"Cowgirl\", de Elis Justi, na primeira posição. Já os dados apresentados pela Connectmix mostraram uma seleção ligeiramente mais variada, trazendo canções de artistas internacionais e do pagode entre as preferências dos ouvintes.",
+   "imagem": null,
+   "data": "2026-12-27T15:47:05+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/27/chuva-forte-coloca-regioes-de-sp-em-estado-de-atencao-para-alagamentos-neste-domingo-ha-risco-de-granizo-e-ventos-fortes.ghtml",
+   "titulo": "Chuva forte coloca regiões de SP em estado de atenção para alagamentos neste domingo; há risco de granizo e ventos fortes",
+   "resumo": "A cidade de São Paulo entrou em estado de atenção para alagamentos na manhã deste domingo, atingindo as zonas Norte, Oeste, Leste, Centro e a Marginal Tietê. A combinação entre a passagem de uma frente fria, forte calor e umidade criou áreas de instabilidade propensas a pancadas intensas de chuva, descargas elétricas, rajadas de vento e eventual queda de granizo. Há riscos de transbordamento de córregos e queda de árvores na capital e Grande SP, após o município registrar no sábado a temperatura mais alta do ano.",
+   "imagem": "https://s2-g1.glbimg.com/gji91gQ8no6H7k-9ZCtnqM-QYMY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/C/6X5ryzRIiGFP1C4N3DOQ/whatsapp-image-2026-11-07-at-13.44.20.jpeg",
+   "data": "2026-12-27T15:36:42+00:00"
+  },
+  {
+   "fonte": "g1 · Geral",
+   "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/27/copa-do-mundo-eleicao-e-incendios-lideram-buscas-no-google-no-amazonas-em-2026-veja-o-top-10.ghtml",
+   "titulo": "Copa do Mundo, eleição e incêndios lideram buscas no Google no Amazonas em 2026; veja o top 10",
+   "resumo": "Um levantamento do Google Trends revelou os assuntos que registraram maior crescimento de interesse nas buscas dos amazonenses ao longo de 2026. A Copa do Mundo da FIFA liderou a preferência dos usuários no estado, impulsionada pelo grande apelo do futebol. Logo em seguida, destacaram-se termos relacionados ao próprio ano, eleições políticas e preocupações ambientais, como incêndios e a floresta amazônica. Temas locais do comércio e plataformas de vídeos também figuraram entre as principais buscas em ascensão.",
+   "imagem": "https://s2-g1.glbimg.com/c9yqgR2K4G8lIeDTwn_RZKS-GEg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/Z/XPmAsvRtA2wzyFG2ABRg/design-sem-nome-70-.png",
+   "data": "2026-12-27T15:35:41+00:00"
+  },
   {
    "fonte": "g1 · Campinas",
    "link": "https://g1.globo.com/sp/campinas-regiao/transito/noticia/2026/12/25/carro-com-sete-ocupantes-se-envolve-em-acidente-em-americana-motorista-fugiu.ghtml",
@@ -494,45 +526,37 @@
    "resumo": "Comerciantes da Rua 25 de Março, principal polo de comércio popular de São Paulo, enfrentam dificuldades para reerguer seus negócios após um grave incêndio que demorou mais de 90 horas para ser totalmente apagado pelo Corpo de Bombeiros. As chamas causaram a interdição de nove imóveis e destruíram diversas lojas, derrubando a movimentação de clientes no período de compras de fim de ano. As equipes de emergência enfrentaram grande complexidade estrutural, avançando por galerias interligadas para eliminar os focos de calor.",
    "imagem": "https://s2-g1.glbimg.com/5NcMGEq5NH0zTZc0jskSiZwuF7s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/V/VxVBLaSs6n9ON890oiWg/incendio-25.jpg",
    "data": "2026-12-20T23:39:23+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/20/o-que-fazer-se-seus-dados-vazaram-em-ataque-hacker-a-empresas-online.ghtml",
-   "titulo": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
-   "resumo": "Com o aumento de ataques cibernéticos contra grandes empresas no Brasil, como Gol, iFood, Estapar e Caixa Vida e Previdência, dados pessoais de milhões de clientes foram expostos a riscos de fraudes e golpes. Somente em 2026, a ANPD registrou mais de mil incidentes de segurança. Especialistas alertam que muitos usuários só descobrem a exposição ao receber alertas oficiais ou notar movimentações atípicas, como tentativas de login não autorizadas e solicitações suspeitas de troca de senha.",
-   "imagem": "https://s2-g1.glbimg.com/FPrQgj9jay7HCuRWtrQ6bCA8TlY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/i/ysQdWZTayVOEbOqZcLxw/dados-2.jpg",
-   "data": "2026-12-20T03:00:01+00:00"
   }
  ],
  "bloqueados": [
-  "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
-  "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/17/condenado-por-matar-a-mulher-apos-52-anos-de-casamento-homem-morre-cinco-meses-depois-da-sentenca.ghtml",
-  "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
-  "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
-  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
-  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
-  "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/29/tecnica-enfermagem-agride-idoso-alzheimer.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
-  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
-  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
-  "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
-  "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/temporal-causa-alagamentos-e-deixa-onibus-ilhado-com-passageiros-em-campinas.ghtml",
-  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
   "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/10/nando-reis-ivete-sangalo-ferrugem-e-pixote-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/26/entenda-temporal-causou-estragos-regiao-campinas-por-que-evento-pode-ocorrer-de-novo.ghtml",
-  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
+  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
+  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
+  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
+  "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
+  "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
+  "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
+  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
+  "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/fachin-encerra-ano-do-judiciario-com-apelo-contra-guerra-de-liminares-que-marcou-o-stf-nos-ultimos-tempos.ghtml",
   "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
-  "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/fachin-encerra-ano-do-judiciario-com-apelo-contra-guerra-de-liminares-que-marcou-o-stf-nos-ultimos-tempos.ghtml"
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
+  "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
+  "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/29/tecnica-enfermagem-agride-idoso-alzheimer.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/temporal-causa-alagamentos-e-deixa-onibus-ilhado-com-passageiros-em-campinas.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
+  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
+  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/17/condenado-por-matar-a-mulher-apos-52-anos-de-casamento-homem-morre-cinco-meses-depois-da-sentenca.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
+  "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/26/entenda-temporal-causou-estragos-regiao-campinas-por-que-evento-pode-ocorrer-de-novo.ghtml"
  ]
 }
