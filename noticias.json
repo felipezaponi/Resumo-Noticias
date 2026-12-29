@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T03:36:05.742010+00:00",
+ "atualizado_em": "2026-12-29T17:08:11.906911+00:00",
  "fontes": [
   "g1 · Geral",
   "g1 · Campinas",
@@ -15,6 +15,70 @@
   "r/PathOfExile2"
  ],
  "itens": [
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml",
+   "titulo": "Ações do Banco do Brasil sobem com expectativa de mudança no comando",
+   "resumo": "As ações do Banco do Brasil operaram em alta nesta terça-feira, liderando os ganhos entre as instituições financeiras do Ibovespa diante da expectativa de troca no comando da instituição estatal. De acordo com informações de bastidores, o presidente Lula teria comunicado à atual presidente, Tarciana Medeiros, que ela será substituída por Rossano Maranhão. As movimentações ocorrem após o banco reportar uma forte queda de 66,5% no lucro líquido no terceiro trimestre, pressionando projeções.",
+   "imagem": "https://s2-g1.glbimg.com/xwWTGMQJQ5aPDJU9KePJv8MnSTk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/W/H/OqlHLhRV2zoCPFr7WSgA/2023-01-16t230936z-1534716540-rc2xry9cnilg-rtrmadp-3-brazil-politics.jpg",
+   "data": "2026-12-29T16:27:34+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-magazine-luiza-despencam-mais-de-10percent-apos-empresa-negar-negociacoes-com-gigante-chinesa.ghtml",
+   "titulo": "Ações do Magazine Luiza despencam mais de 10% após empresa negar negociações com gigante chinesa",
+   "resumo": "As ações do Magazine Luiza registraram forte queda superior a 10% nesta terça-feira, liderando as perdas do índice Ibovespa. O recuo expressivo ocorreu logo após a varejista desmentir publicamente rumores veiculados na imprensa de que estaria negociando a venda de uma fatia minoritária da empresa para a gigante chinesa JD. Em nota oficial enviada ao mercado, a companhia assegurou que seus controladores não possuem intenção de vender o controle e que não há qualquer tratativa ou acordo em andamento.",
+   "imagem": "https://s2-g1.glbimg.com/5EfGow4mnPwRUvnYl3Z_c3T4X5k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/2/2/V4a6bKQKqkAwdW5Jgf9w/age20210715062.jpg",
+   "data": "2026-12-29T15:09:01+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix.ghtml",
+   "titulo": "Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX",
+   "resumo": "O Banco Central anunciou novas diretrizes para a oferta de empréstimos concedidos durante transações via PIX, com implementação obrigatória prevista a partir de julho de 2027. Pelas novas regras, as instituições financeiras deverão solicitar permissão prévia do correntista antes de exibir opções de crédito, que só poderão surgir 24 horas após a ativação. Além disso, as plataformas terão de identificar claramente a contratação como um empréstimo e discriminar todos os custos envolvidos com antecedência.",
+   "imagem": "https://s2-g1.glbimg.com/Fbdi1EZYlpxXKkECEOKN4mKLPfE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/n/UJiD0QQWmthVHtos0Yww/0dc74ec0-3436-11f1-9d5c-8ba507d7dbde.jpg",
+   "data": "2026-12-29T14:55:53+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/29/desemprego-pnad-novembro.ghtml",
+   "titulo": "Desemprego fica em 5% no trimestre até novembro, menor taxa da série, e ocupação bate recorde",
+   "resumo": "A taxa de desemprego no Brasil recuou para 5% no trimestre móvel encerrado em novembro, atingindo o menor patamar registrado desde o início da série histórica da PNAD Contínua em 2012. Conforme dados do IBGE, o número total de desocupados caiu para 5,5 milhões de pessoas no período avaliado. Ao mesmo tempo, o contingente de trabalhadores ocupados alcançou a marca recorde de 103,8 milhões no país, impulsionado pela continuidade da retomada econômica e pela evolução observada no mercado de trabalho.",
+   "imagem": "https://s2-g1.glbimg.com/DplCEzRSDhbzOEWiqdBXeovG060=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/g/q/SsGRCZS1uhKwwMJbUezQ/20231030172318654002a6abd0c.jpg",
+   "data": "2026-12-29T12:00:23+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/29/dolar-ibovespa.ghtml",
+   "titulo": "Dólar recua e Ibovespa avança de olho no cenário externo e nos dados de desemprego no Brasil",
+   "resumo": "O mercado financeiro brasileiro operou com viés positivo nesta terça-feira, impulsionado pelo recuo de 0,04% do dólar, cotado a R$ 5,6766, e pelo avanço de 0,34% do Ibovespa, que alcançou os 167.570 pontos. O cenário foi guiado pela expectativa de indicadores de emprego e indústria nos Estados Unidos, que influenciam as projeções para as taxas de juros americanas. No âmbito doméstico, investidores acompanharam a divulgação da taxa de desemprego, que atingiu mínima histórica, além de monitorarem tensões externas e a alta nos preços do petróleo.",
+   "imagem": "https://s2-g1.glbimg.com/5b3No2jzOqlFV_iL1WjQlBxTNwQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/f/D/MS4yEaTkqIFoMjdGfx3A/2025-12-31t181616z-716243511-rc2tria44ux8-rtrmadp-3-usa-moneymarket-liquidity.jpg",
+   "data": "2026-12-29T12:00:00+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/29/igp-m-alugueis-fecha-2026-em-alta.ghtml",
+   "titulo": "IGP-M fecha 2026 em alta de 6,73%; valor do aluguel vai subir?",
+   "resumo": "O Índice Geral de Preços – Mercado (IGP-M), conhecido como a inflação do aluguel, encerrou o ano de 2026 com avanço acumulado de 6,73%, revertendo a retração de 1,05% observada em 2025. Em dezembro, o indicador registrou elevação de 0,43%, desacelerando frente ao mês anterior, segundo a Fundação Getulio Vargas (FGV). O movimento anual decorreu principalmente da pressão exercida pelos preços ao produtor amplo (IPA), que acumularam alta de 7,23%, embora a queda nos preços de algumas matérias-primas agropecuárias no final do ano tenha amenizado o índice final.",
+   "imagem": "https://s2-g1.glbimg.com/3l7GE-qmzi_jfeClGev5QUY8BAA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/M/1/jBRFfPQYu9P5sA3xAV0Q/18.png",
+   "data": "2026-12-29T11:08:04+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/29/licenca-paternidade-de-10-dias-comeca-a-valer-nesta-sexta-veja-quando-chega-a-20.ghtml",
+   "titulo": "Licença-paternidade de 10 dias começa a valer nesta sexta; veja quando chega a 20",
+   "resumo": "Entra em vigor a ampliação da licença-paternidade no Brasil, elevando o período de afastamento remunerado de cinco para dez dias sem corte de salário. A medida contempla pais de recém-nascidos, adotantes ou detentores de guarda judicial. A legislação prevê um cronograma de aumento progressivo que chegará a 15 dias em 2028 e a 20 dias a partir de 2029, permitindo a adaptação gradual do sistema previdenciário e das empresas. A nova norma também assegura estabilidade provisória contra demissão arbitrária e cria oficialmente a figura do salário-paternidade.",
+   "imagem": "https://s2-g1.glbimg.com/xLUa5O9AjPp2_b9bnfwGSwTAU0U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/E/XZDjYHRAWLdUuJ1uLyNA/2148354225.jpg",
+   "data": "2026-12-29T08:00:00+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/carros/noticia/2026/12/29/multas-de-transito-avisos-pelo-celular-vao-substituir-os-enviados-pelo-correio-em-2027-veja-o-que-muda.ghtml",
+   "titulo": "Multas de trânsito: avisos pelo celular vão substituir os enviados pelo correio em 2027; veja o que muda",
+   "resumo": "A partir de janeiro de 2027, as notificações de trânsito e multas passarão a ser encaminhadas por padrão no formato digital para os condutores cadastrados no aplicativo oficial da Carteira Nacional de Habilitação. A iniciativa integra a Lei Federal 14.440/2022 e utiliza o Sistema de Notificação Eletrônica (SNE), substituindo o modelo tradicional de remessa física. Motoristas que ainda não aderiram ao formato eletrônico continuam recebendo comunicados via Correios temporariamente, mas a transição tornará o aviso por celular o padrão nacional de envio.",
+   "imagem": "https://s2-g1.glbimg.com/7KXmXPcj7ROX-dPpbDakbLzoLaQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/d/GANMKpRdCzsxHCMwZvWQ/cnh-do-brasil.jpg",
+   "data": "2026-12-29T06:00:19+00:00"
+  },
   {
    "fonte": "g1 · Geral",
    "link": "https://g1.globo.com/pa/para/noticia/2026/12/29/justica-proibe-fogos-com-estampido-no-reveillon-de-mosqueiro-apos-morte-de-cao-policial-em-belem.ghtml",
@@ -46,6 +110,22 @@
    "resumo": "Uma retrospectiva reuniu os acontecimentos mais inusitados que chamaram a atenção dos moradores do Sul de Minas ao longo do ano. Entre os destaques curiosos da lista estão a iniciativa de um coletor de lixo em Poços de Caldas, que utiliza músicas de rap para conscientizar a população sobre o descarte seguro de resíduos, e uma tentativa frustrada de furto de helicóptero no aeroporto de Caxambu que acabou em acidente. A seleção relembra histórias peculiares que repercutiram fortemente nas redes sociais e na imprensa.",
    "imagem": "https://s2-g1.glbimg.com/SYDVPZhW4JGxT8Yx-VOBNoiyVtg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/J/Q4BijPSOifdsA6eG7TtA/relembre-10-casos-curiosos-que-despertaram-a-atencao-do-sul-de-minas-em-2026.jpg",
    "data": "2026-12-29T03:01:00+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/loterias/noticia/2026/12/29/mega-da-virada-2026-entenda-como-funciona-o-bolao-e-saiba-como-jogar.ghtml",
+   "titulo": "Mega da Virada 2026: entenda como funciona o bolão e saiba como jogar",
+   "resumo": "A Mega da Virada de 2026 tem prêmio estimado em mais de R$ 1 bilhão, e os apostadores podem concorrer por meio de bolões para ampliar suas chances. Essa modalidade oficial da Caixa Econômica Federal permite dividir custos e registrar cotas individuais, garantindo que cada participante resgate sua parte de forma independente. É possível organizar grupos próprios ou adquirir cotas prontas nas lotéricas. O preço mínimo do bolão é de R$ 18, com cotas a partir de R$ 7.",
+   "imagem": "https://s2-g1.glbimg.com/UJpTYuyMbLCbb6gTzYElkJktkJ4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/1/WhCPXZTfAs8TycrifLMQ/globo-canal-4-20260101-2000-frame-76498.jpeg",
+   "data": "2026-12-29T03:00:00+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/28/filipinas-prorrogam-proibicao-de-importacao-de-carne-suina-mas-permitem-isencoes-limitadas.ghtml",
+   "titulo": "Filipinas prorrogam proibição de importação de carne suína, mas permitem isenções limitadas",
+   "resumo": "O governo das Filipinas prorrogou por mais 30 dias a proibição de importação de carne suína, mantendo a medida até 25 de fevereiro. Contudo, foi aberta uma exceção de até 9.100 toneladas para indústrias processadoras qualificadas garantirem suprimentos, proibindo a venda direta ao consumidor final. As Filipinas são o principal destino da carne suína brasileira, tendo comprado 349,6 mil toneladas entre janeiro e novembro, o equivalente a quase 25% das exportações do setor no Brasil.",
+   "imagem": "https://s2-g1.glbimg.com/ee_x0R0RbXipq3G21mWW4fZBsGc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/u/ZJ5E6CSOeVA33JVSj3tA/kwon-junho-raox-n4zck4-unsplash.jpg",
+   "data": "2026-12-28T19:50:18+00:00"
   },
   {
    "fonte": "g1 · Geral",
@@ -497,34 +577,34 @@
   }
  ],
  "bloqueados": [
-  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
-  "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
-  "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/26/entenda-temporal-causou-estragos-regiao-campinas-por-que-evento-pode-ocorrer-de-novo.ghtml",
-  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
-  "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
-  "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/fachin-encerra-ano-do-judiciario-com-apelo-contra-guerra-de-liminares-que-marcou-o-stf-nos-ultimos-tempos.ghtml",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
-  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
-  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
   "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/temporal-causa-alagamentos-e-deixa-onibus-ilhado-com-passageiros-em-campinas.ghtml",
-  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/29/tecnica-enfermagem-agride-idoso-alzheimer.ghtml",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
-  "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
+  "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
   "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/10/nando-reis-ivete-sangalo-ferrugem-e-pixote-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
-  "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
   "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
+  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
+  "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/29/tecnica-enfermagem-agride-idoso-alzheimer.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
+  "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
   "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/17/condenado-por-matar-a-mulher-apos-52-anos-de-casamento-homem-morre-cinco-meses-depois-da-sentenca.ghtml"
+  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
+  "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/17/condenado-por-matar-a-mulher-apos-52-anos-de-casamento-homem-morre-cinco-meses-depois-da-sentenca.ghtml",
+  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/26/entenda-temporal-causou-estragos-regiao-campinas-por-que-evento-pode-ocorrer-de-novo.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
+  "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/fachin-encerra-ano-do-judiciario-com-apelo-contra-guerra-de-liminares-que-marcou-o-stf-nos-ultimos-tempos.ghtml",
+  "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
+  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
+  "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/10/nando-reis-ivete-sangalo-ferrugem-e-pixote-veja-o-que-fazer-em-campinas-e-regiao.ghtml"
  ]
 }
