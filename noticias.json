@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T01:47:56.833740+00:00",
+ "atualizado_em": "2026-12-31T17:13:12.601763+00:00",
  "fontes": [
   "g1 · Geral",
   "g1 · Campinas",
@@ -15,6 +15,70 @@
   "r/PathOfExile2"
  ],
  "itens": [
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/31/app-da-caixa-sofre-instabilidade-nesta-quinta-feira.ghtml",
+   "titulo": "App e site da Caixa ficam fora do ar a poucas horas do fim das apostas da Mega da Virada",
+   "resumo": "O aplicativo e o site da Caixa apresentaram instabilidade e ficaram fora do ar na reta final das apostas da Mega da Virada. Usuários que tentavam realizar seus jogos se depararam com mensagens de manutenção no app Loterias e enfrentaram filas virtuais ao longo do dia, registrando centenas de queixas em plataformas de monitoramento. Em resposta, a instituição financeira informou que registrou um alto volume de acessos simultâneos e que a fila virtual atuou preventivamente para preservar a estabilidade.",
+   "imagem": "https://s2-g1.glbimg.com/ojPSr7J_K3ux8bO2gpAYdHJV2fA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/j/D/IsgSPFRiKpzOfCQi7muQ/foto.jpg",
+   "data": "2026-12-31T16:25:22+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml",
+   "titulo": "Governo mantém desoneração do etanol até o fim de janeiro, mas reduz benefício da gasolina em R$ 0,10 por litro",
+   "resumo": "O Ministério da Fazenda comunicou a prorrogação da desoneração sobre etanol e gasolina até o fim de janeiro, por meio de decreto presidencial. No caso da gasolina, contudo, o subsídio federal sofreu uma redução de R$ 0,10, passando para R$ 0,79 por litro a partir do começo de 2027. O benefício integral sobre o etanol foi mantido, assim como a subvenção do diesel. A equipe econômica justificou a medida como uma forma de conter impactos da volatilidade externa nos preços pagos pelo consumidor.",
+   "imagem": "https://s2-g1.glbimg.com/z7IHpFTqsKZ780HqS_ZKZvxYUWg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/t/2/bxTdVUT4GtB26jqpDPXA/gasolina-ma.jpg",
+   "data": "2026-12-31T11:27:39+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/31/assistente-de-ia-da-spacex-teria-sido-treinado-indevidamente-com-tecnologia-da-anthropic-musk-minimiza-o-caso.ghtml",
+   "titulo": "Assistente de IA da SpaceX teria sido treinado indevidamente com tecnologia da Anthropic; Musk minimiza o caso",
+   "resumo": "Elon Musk minimizou as acusações de que a SpaceX utilizou dados não autorizados da concorrente Anthropic para treinar sua inteligência artificial, o Grok. A denúncia, veiculada pelo jornal The New York Times, aponta que a empresa teria recorrido à técnica de destilação por mais de um ano para aprimorar seu sistema, violando regras de serviço. Musk criticou a reportagem classificando as alegações como meias verdades e afirmou que a quantidade de dados supostamente aproveitada é irrelevante frente ao total do treino.",
+   "imagem": "https://s2-g1.glbimg.com/qMUZQovIIJiMZFhXbg4EP0QfA-c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/i/XQEkCVT86apbAqipFRsg/2026-09-30t002232z-896588131-rc28tna9yyzz-rtrmadp-3-usa-ai-whitehouse.jpg",
+   "data": "2026-12-31T11:23:02+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/31/split-payment-alvo-de-criticas-no-brasil-sistema-semelhante-ja-funciona-em-outros-paises-veja-exemplos.ghtml",
+   "titulo": "Split payment: alvo de críticas no Brasil, sistema semelhante já funciona em outros países; veja exemplos",
+   "resumo": "O mecanismo de \"split payment\", projetado para recolher tributos sobre o consumo em tempo real no Brasil e combater a sonegação, gera divergências entre o governo e empresários. O setor produtivo critica a medida por entender que a retenção imediata comprometerá o capital de giro, que antes contava com o prazo até o mês seguinte para recolhimento. O governo contrapõe afirmando que a compensação rápida de créditos tributários amenizará o impacto. Modelos parecidos já vigoram na Itália, Polônia e República Tcheca.",
+   "imagem": "https://s2-g1.glbimg.com/t-GyyT1PqrIHkjh5SDytx8p1gbk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/G/osfPJNTtihoIFySArgZQ/closeup-man-making-contactless-payment-with-smart-phone.jpg",
+   "data": "2026-12-31T10:19:44+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml",
+   "titulo": "MEI terá contribuição mensal maior em 2027; veja os novos valores",
+   "resumo": "A contribuição mensal do Microempreendedor Individual (MEI) terá reajuste a partir de janeiro de 2027 em decorrência do aumento do salário mínimo para R$ 1.743. Com a nova base, a parcela previdenciária passará para R$ 87,15 no modelo geral e R$ 209,16 para caminhoneiros. O valor final do documento de arrecadação incluirá os tributos relativos à atividade (ICMS ou ISS) somados à nova incidência de CBS e IBS. Dessa forma, as guias totais dos microempreendedores em geral irão variar entre R$ 89,15 e R$ 94,15 mensais.",
+   "imagem": "https://s2-g1.glbimg.com/CqAe1rGFUVHTJlYL---zQZLYnpY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/H/R/1po1RsQsCprRuLaLpZaQ/empresario-trabalhando-com-contas.jpg",
+   "data": "2026-12-31T08:00:00+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/carros/noticia/2026/12/31/veja-mais-de-30-carros-confirmados-para-o-brasil-em-2027.ghtml",
+   "titulo": "De novas picapes a SUVs híbridos: veja mais de 30 carros confirmados para o Brasil em 2027",
+   "resumo": "O mercado automotivo brasileiro prepara mais de trinta lançamentos para 2027, englobando modelos inéditos e novas gerações de picapes, SUVs e compactos elétricos. Entre as novidades anunciadas estão o compacto elétrico Chevrolet Joy EV, montado no Ceará, o SUV híbrido flex T-Roc da Volkswagen feito no país e a nova geração da picape Amarok. A Toyota prevê o início das entregas da Hilux renovada e a produção nacional da Corolla Deck, enquanto a BYD fabricará o híbrido plug-in Mako em sua planta baiana.",
+   "imagem": "https://s2-g1.glbimg.com/6Frdusl09-eKogJZ_6psBuBA08g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/1/8IisbBS12vBnCF282dlA/byd-dolphin-gt.jpg",
+   "data": "2026-12-31T08:00:00+00:00"
+  },
+  {
+   "fonte": "g1 · Economia",
+   "link": "https://g1.globo.com/carros/noticia/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-pelo-menos-2042.ghtml",
+   "titulo": "Trump sanciona lei que proíbe carros chineses nos EUA até pelo menos 2042",
+   "resumo": "O presidente dos Estados Unidos, Donald Trump, sancionou uma lei que impede a entrada e venda de carros chineses no país pelo menos até 2042, com extensão de restrições a ônibus e caminhões até 2032. O governo norte-americano fundamentou a decisão na proteção aos empregos locais da indústria automotiva e na segurança nacional, alegando riscos de espionagem por coleta de dados dos motoristas. A medida pode ser prorrogada por tempo indeterminado, gerando críticas de analistas e defensores de elétricos baratos.",
+   "imagem": "https://s2-g1.glbimg.com/co_sSWUiasT-cI65HZPmlLbWzSg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/m/o9tfnATLuLAY48z62USQ/whatsapp-image-2026-04-17-at-12.46.49.jpeg",
+   "data": "2026-12-31T05:42:25+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/31/reveillon-na-praia-veja-como-proteger-seu-celular-durante-os-shows-da-virada.ghtml",
+   "titulo": "Réveillon na praia: veja como proteger seu celular durante os shows da virada",
+   "resumo": "Com as celebrações de fim de ano, especialistas reuniram orientações essenciais para proteger celulares contra roubos e golpes durante eventos públicos. Entre as medidas sugeridas estão a exclusão temporária ou o bloqueio de aplicativos bancários e de pagamentos por meio de pastas seguras, além do backup preventivo das informações. O usuário também deve ativar ferramentas nativas do sistema operacional, como o bloqueio automático em caso de puxão no Android ou a proteção reforçada com biometria no iOS.",
+   "imagem": "https://s2-g1.glbimg.com/zeEUkid2gGX-1U3bsGqRaMOBPCY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/U/M/uwJCTFTyiBMsoS6gwepQ/45637030065-2f709b9395-o.jpg",
+   "data": "2026-12-31T05:00:01+00:00"
+  },
   {
    "fonte": "g1 · Geral",
    "link": "https://g1.globo.com/loterias/dupla-sena/noticia/2026/12/30/dupla-sena-hoje-resultado-do-concurso-3050-e-numeros-sorteados.ghtml",
@@ -80,6 +144,30 @@
    "data": "2026-12-30T21:21:33+00:00"
   },
   {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/30/diretor-da-meta-pede-desculpas-apos-chamar-humanos-de-retardados-e-dizer-que-ia-vai-substitui-los.ghtml",
+   "titulo": "Diretor da Meta pede desculpas após chamar humanos de 'retardados' e dizer que IA vai substituí-los",
+   "resumo": "Alexandr Wang, chefe da divisão de Inteligência Artificial da Meta, emitiu um pedido público de desculpas após o vazamento de declarações polêmicas feitas em um encontro fechado com especialistas. Em sua fala, divulgada pelo The New York Times, o executivo afirmou que humanos são estúpidos e que a inteligência artificial será muito superior na criação de novos negócios. Wang reconheceu que o vocabulário empregado foi inadequado e errado, mas alegou que as frases foram tiradas do contexto original da discussão.",
+   "imagem": "https://s2-g1.glbimg.com/t7z0yv816WZRiURWHNsi67dosX0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/i/B84P48RPq0tqbpiggKZw/fotojet-53-.jpg",
+   "data": "2026-12-30T12:41:40+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/30/google-hacker-modelos-ia-gemini.ghtml",
+   "titulo": "Google afirma que hacker acessou códigos de dois modelos de IA",
+   "resumo": "O Google confirmou que um hacker ainda não identificado invadiu um ambiente de testes na nuvem e copiou os códigos de dois modelos de inteligência artificial da linha Gemini (Hydrogen e Carbon) no final de dezembro. A empresa declarou que não foram detectadas manipulações nos sistemas, envolvimento de funcionários ou vazamento de dados de usuários e treinamentos. O caso segue em investigação junto a autoridades para apurar o alcance e identificar os responsáveis pela invasão.",
+   "imagem": "https://s2-g1.glbimg.com/b7DAtym084CuT30DwFZ51R-s9mA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/6/2/8oAxoKRaeWiExNhDN3AQ/google-sede.jpg",
+   "data": "2026-12-30T11:08:28+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/30/video-veja-as-noticias-mais-inusitadas-e-reais-de-2026-de-estatua-do-diabo-a-alerta-de-misantropia.ghtml",
+   "titulo": "VÍDEO: Veja as notícias mais inusitadas (e reais) de 2026, de estátua do Diabo a alerta de 'misantropia'",
+   "resumo": "Uma retrospectiva destaca acontecimentos inusitados que marcaram o ano de 2026 e repercutiram nas redes sociais. Entre os episódios mais curiosos está a construção de uma estátua do Diabo com 11 metros de altura no Ceará, feita por uma líder religiosa em terreno particular e dentro das normas legais. Outros casos incluem conselhos inusitados de um padre a uma noiva para desistir de seu casamento e a redação da Fuvest que acabou zerada após o candidato utilizar palavras rebuscadas em excesso.",
+   "imagem": "https://s2-g1.glbimg.com/FkeVfNDyMZbcD8dgUzTA4sXraRQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/j/TyzLURQbSCx5eskzehaA/inusitados-2026-home-g1-1-.gif",
+   "data": "2026-12-30T06:00:00+00:00"
+  },
+  {
    "fonte": "g1 · Geral",
    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/resposta-europa-ataque-cuba-transformacao-relacao-eua.ghtml",
    "titulo": "Resposta da Europa a ataque a Cuba põe em evidência transformação da relação com os EUA",
@@ -142,6 +230,14 @@
    "resumo": "O aposentado José Alecio Gasparotto, conhecido como Zeca e morador de Cosmópolis (SP), precisou ficar internado durante um ano no hospital aguardando um transplante de coração. Seu estado de saúde havia se agravado a ponto de remédios orais e tratamentos convencionais não surtirem mais efeito, demandando medicações intravenosas contínuas para manter os batimentos cardíacos e inviabilizando sua volta para casa. Durante esse período de internação, ele e a família enfrentaram a angústia da espera pelo órgão.",
    "imagem": "https://s2-g1.glbimg.com/BfA0Cx1lqlXUqh_nusV5NBayiQQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/A/xYSkj9ScGpmpOAetHxZQ/design-sem-nome-2026-12-29t145138.322.jpg",
    "data": "2026-12-29T18:41:02+00:00"
+  },
+  {
+   "fonte": "g1 · Tecnologia",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/29/zuckerberg-altman-musk-e-outros-executivos-da-ia-prestarao-depoimento-ao-congresso-dos-eua.ghtml",
+   "titulo": "Zuckerberg, Altman, Musk e outros executivos da IA prestarão depoimento ao Congresso dos EUA",
+   "resumo": "Cinco grandes líderes do setor de tecnologia, como Mark Zuckerberg (Meta), Sam Altman (OpenAI), Sundar Pichai (Google), Dario Amodei (Anthropic) e Elon Musk (xAI), comparecerão ao Congresso dos Estados Unidos em 9 de fevereiro. A audiência foi convocada pela Comissão de Energia e Comércio da Câmara dos Representantes com o objetivo de discutir e avançar na formulação de regulações e normas legais para o desenvolvimento e o uso de sistemas de inteligência artificial no país.",
+   "imagem": "https://s2-g1.glbimg.com/pUmBw3sfwo4uYPDoeK_1Tt23T5c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/w/SB6ZdSTwyMDZO4yehcaA/montagem-horizontal-1280x720px-47-.jpg",
+   "data": "2026-12-29T17:36:00+00:00"
   },
   {
    "fonte": "g1 · Economia",
@@ -598,61 +694,37 @@
    "resumo": "A Suprema Corte da Coreia do Sul encerrou uma disputa jurídica de nove anos ao rejeitar o recurso de Chey Tae-won, presidente do conglomerado SK Group, em seu processo de divórcio com Roh Soh-yeong. Chamado no país de \"divórcio do século\", o caso resultou na determinação de pagamento de aproximadamente US$ 706 milhões (944 bilhões de wons) à ex-esposa na divisão de bens. Em nota oficial, a defesa do executivo declarou que ele cumprirá a decisão e focará seus esforços na gestão de seus negócios industriais.",
    "imagem": "https://s2-g1.glbimg.com/BnYDVShd-YiuNAeNAarSYn7FKcI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/E/Exmvn4Sjm2p9edn5b8eQ/fotojet-13-.png",
    "data": "2026-12-24T18:12:14+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/24/governo-divulga-novo-calendario-de-pagamento-do-bolsa-familia-veja-datas.ghtml",
-   "titulo": "Governo divulga novo calendário de pagamento do Bolsa Família; veja datas",
-   "resumo": "O Ministério do Desenvolvimento anunciou um novo calendário de pagamentos para o Bolsa Família, com os repasses sendo concentrados em apenas quatro dias úteis a partir da terceira semana de cada mês. A liberação seguirá o dígito final do NIS familiar, substituindo o formato anterior distribuído ao longo de dez dias úteis para acelerar o acesso ao benefício. Uma regra de transição especial será aplicada nos dois primeiros meses do ano para viabilizar as adaptações operacionais do sistema governamental.",
-   "imagem": "https://s2-g1.glbimg.com/WEXzvZzFQ9OV4C0jj1vWAbFInwU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/G/3g0B6RRvm7WFEw2EpUlQ/bolsa-familia.jpg",
-   "data": "2026-12-24T15:52:38+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/24/problema-do-brb-esta-resolvido-diz-governadora-do-df.ghtml",
-   "titulo": "BRB: balanço pendente deve ser publicado em janeiro, diz presidente do banco",
-   "resumo": "O Banco de Brasília (BRB) prevê publicar seu balanço financeiro pendente até o final de janeiro, conforme anúncio conjunto do presidente da instituição e do governo do Distrito Federal. A resolução envolve a criação de uma empresa pública enxuta destinada a absorver dívidas da instituição financeira. A medida foi apontada como fundamental para afastar riscos sobre cerca de 22 bilhões de reais em depósitos judiciais vinculados a tribunais de Justiça, resguardando também correntistas e a estabilidade regional.",
-   "imagem": "https://s2-g1.glbimg.com/Icwv9YyCnxMO8jYS106aFTtVj60=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/x/g67fB8QQAHl97xJeaFUA/h0950-lu-coletiva-brb-24122026-frame-117845.jpeg",
-   "data": "2026-12-24T14:05:11+00:00"
-  },
-  {
-   "fonte": "g1 · Economia",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/chester-o-superfrango-de-origem-misteriosa-que-conquistou-o-natal-no-brasil.ghtml",
-   "titulo": "Chester, o superfrango de origem misteriosa que conquistou o Natal no Brasil",
-   "resumo": "A história da criação do Chester remonta ao final da década de 1970, quando a Perdigão buscou uma alternativa para competir diretamente com a rival Sadia no mercado natalino. Em vez de importar matrizes de peru dos Estados Unidos, a empresa optou pelo desenvolvimento biológico de uma ave especial no próprio Brasil, caracterizada por maior concentração de carne no peito e nas coxas. O produto rapidamente consolidou-se como um dos pratos mais populares nas ceias de fim de ano de todo o país.",
-   "imagem": "https://s2-g1.glbimg.com/-f91ciHex417ZXNxsin3YqhpxoY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/4/HAOMB3QzGBEyXl0DryOw/montagem-das-tres-carnes-para-o-g1.jpg",
-   "data": "2026-12-24T13:55:22+00:00"
   }
  ],
  "bloqueados": [
-  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/26/entenda-temporal-causou-estragos-regiao-campinas-por-que-evento-pode-ocorrer-de-novo.ghtml",
-  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
-  "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/temporal-causa-alagamentos-e-deixa-onibus-ilhado-com-passageiros-em-campinas.ghtml",
-  "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/fachin-encerra-ano-do-judiciario-com-apelo-contra-guerra-de-liminares-que-marcou-o-stf-nos-ultimos-tempos.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
   "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/03/negritude-junior-ebony-mc-davi-e-garotos-podres-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/17/condenado-por-matar-a-mulher-apos-52-anos-de-casamento-homem-morre-cinco-meses-depois-da-sentenca.ghtml",
   "https://g1.globo.com/fantastico/noticia/2026/11/29/tecnica-enfermagem-agride-idoso-alzheimer.ghtml",
   "https://g1.globo.com/fantastico/noticia/2026/11/24/ferias-para-jogar-e-15-horas-diante-da-tela-lancamento-de-gta-6-vira-evento-entre-gamers.ghtml",
-  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
-  "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/17/condenado-por-matar-a-mulher-apos-52-anos-de-casamento-homem-morre-cinco-meses-depois-da-sentenca.ghtml",
   "https://g1.globo.com/politica/noticia/2026/11/12/fachin-marca-reuniao-com-stj-e-do-tse-para-discutir-a-proposta-de-reforma-do-sistema-de-justica.ghtml",
-  "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
-  "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
   "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/20/manaus-inicia-programacao-natalina-neste-domingo-com-parada-natalina-e-chegada-do-papai-noel-na-ponta-negra.ghtml",
-  "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
+  "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/26/entenda-temporal-causou-estragos-regiao-campinas-por-que-evento-pode-ocorrer-de-novo.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/temporal-causa-alagamentos-e-deixa-onibus-ilhado-com-passageiros-em-campinas.ghtml",
   "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
-  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
   "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/consciencia-negra-espetaculo-no-rio-da-vida-personagens-que-marcaram-a-historia-do-brasil.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
+  "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/fachin-encerra-ano-do-judiciario-com-apelo-contra-guerra-de-liminares-que-marcou-o-stf-nos-ultimos-tempos.ghtml",
+  "https://g1.globo.com/pop-arte/games/noticia/2026/11/19/gta-vi-tem-previsao-de-faturar-r-115-bilhoes-no-primeiro-dia.ghtml",
+  "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/19/festival-da-resistencia-reune-musica-poesia-e-exposicoes-no-dia-da-consciencia-negra-em-campos.ghtml",
   "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/10/nando-reis-ivete-sangalo-ferrugem-e-pixote-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/08/ele-e-muito-covarde-idosa-de-81-anos-agredida-por-lutador-em-predio-no-rio-relata-momentos-de-terror.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
+  "https://g1.globo.com/fantastico/noticia/2026/11/23/gta-especialistas-explicam-como-o-game-virou-fenomeno-mundial.ghtml",
+  "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/11/19/maria-gadu-festivais-de-hip-hop-e-hariel-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+  "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/24/adolescente-procurado-pela-justica-e-apreendido-em-barra-mansa.ghtml",
   "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
-  "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/brasileiro-formado-na-unicamp-comemora-participacao-em-gta-6-realizei-um-sonho.ghtml"
+  "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
+  "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/11/previsao-tempo-parana-tempestade.ghtml",
+  "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
+  "https://g1.globo.com/carros/noticia/2026/11/07/formula-1-veja-5-tecnologias-que-nasceram-nas-pistas-e-hoje-estao-ate-em-carros-populares.ghtml",
+  "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml"
  ]
 }
